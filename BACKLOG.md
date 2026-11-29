@@ -99,6 +99,16 @@ IDUNA (`POST /api/v1/apples`) before the item is considered closed. The Apple is
   - [ ] README Reality + CHANGELOG entries for SHANKPIT and PARENA; file the Apple once IDUNA kanban/Apples are back.
   - [ ] Red Garden Android app built on this wrapper (Sunday Work step 3).
 
+- [ ] **Saturday/Sunday priorities: Deadweight 2, Kikoryu, Red Garden** (founder real-time, 2026-11-29: the Saturday Priorities doc and
+  Sunday Work plan; "CLEAN BUILDS FIRST"). Cards on the kanban (SUN-*, RG-*, KIK-*, CRAFT, FISH, DISCORD, ...). Order for today:
+  clean builds; Iduna SSO for Kikoryu/GFD Android; Bedrock Racers turn radius; DW2 remove skill check; DW2 stronger heuristic bot builds;
+  DW2 ML pipelines (done per founder); OG C ShankPit Android; Knock level builder; city parity. Tomorrow: Red Garden one feature at a time
+  (Gauntlet towers first). Not today: Knock levels into the Kikoryu engine, Town-to-zombie teleport, mining, terrain.
+  - [ ] Sunday order: SHANKPIT native wrapper (no Java: NativeActivity + NDK) -> DW2 web training (API server, IDUNA/Knock control, Emily starts runs from web, fix league stopping at 25 generations, longer runs) -> Red Garden (Android tablet app, ML pipeline matching DW2, human-in-the-loop phase two).
+  - [ ] Kikoryu: split zombie mode (Gauntlet/Battlegrounds vs escape), wire GUI to MUD, Purgatory stub, crafting 3x3 corrections, fishing timeout, survival tools, server-authoritative netcode, auction house with order book.
+  - [ ] Ongoing: unified controls + accessibility, Penelope's identity, Rockboss Studios Discord, Eco War low-poly art (<=100 polys) with the wiki on the Emily repo.
+  - [ ] Open questions: model repository / Git LFS; Deadweight models lost (retrain)?; Red Garden AI models intact?
+
 - [x] **TOP PRIORITY — dispatch the replay-fragility fix to Fable.** Founder instruction,
   2026-07-18, verbatim: "we need to fix the entity graph into memory thing, i dont know what to
   do, log it as the top priority to query fable against tomorrow while we still have fable
