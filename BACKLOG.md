@@ -54364,3 +54364,20 @@ Founder: "Can we start building the affordances for a Goblin, Fox, Dragon GUI in
   - reconnect;
   - first-time name claim from a proper dialog;
   - test on a real phone.
+
+## SECTION 655 — Founder real-time 2026-11-29: GFD gear/level fixes, SHANKPHONE bars, server-authoritative mobs, biome terrain
+
+> "unequip the gear that is too high level when you switch jobs ... set hp and mp to full when you ding a new level up do the card to move the bars down in the shank phone"
+> "we need to sync the mobs up to the real world in kikoryu gui ... we need the server to be the one to do it not the client ... just have the zombie stand in as the model for all of the mobs ... we need to start unifying with SHANKPIT_OG and the nock tools"
+> "the whole thing can be like a roguelike to start we can punt on the nock tools but it needs to be server authoritative put the nock tools stuff as tickets for later"
+> "when i switch zones i should see the mobs with their nameplates etc"
+> "we want to make it biome based ... integrate with the OG shankpit maps system ... upgraded with terrains ... destructable via digging explosions mining etc ... not sure if we need to bring in PAPERCRAFT tech"
+> "use the primatives nock tools gives you feel free to create new materials etc"
+
+- [x] GFD-JOBGEAR: setjob unequips gear above the new job's level; level up refills HP+MP (GoblinFoxDragon ece4977). Kanban 55. (session: shankpit-og-android)
+- [x] SUN-X3: SHANKPHONE GFD tab HP/MP/TP bars at the bottom above the mob buttons (SHANKPIT 0e54f36). Kanban 22. (session: shankpit-og-android)
+- [x] KIK-MOB-1..3: server-authoritative mobs in SURVIVAL: svpos / SVMOBS / SVPOS (GoblinFoxDragon 8245ac7, 61916c0), zombie puppets with nameplates (PARENA 70e827e, 362be1f), SHANKPHONE bundle (SHANKPIT 9d028f3). Kanban 56-58. Verified against a local MUD; not on a device yet. (session: shankpit-og-android)
+- [x] TERR-1: terrain rules, materials, biome strata, a biome for every GFD zone (PARENA 345e8e3, GoblinFoxDragon fb56792); plan PARENA/stdlib/worldmap/TERRAIN.md. Kanban 63. (session: shankpit-og-android)
+- [ ] TERR-2..7 (kanban 64-69, priority): GFD terrain grid + dig/blast/mine, SURVIVAL draws/walks it, OG SHANKPIT level-format terrain, NOCK material fields + textures, Paper Engine buildings, biome by zone id.
+- [ ] Later (backlog cards 59-62, 70): roguelike run structure (KIK-ROGUE), Knock level tools unification (KNOCK-LVL), WoW/FFXI-style netcode + shared engine with SHANKPIT_OG (KIK-NETCODE), real mob models (KIK-MODELS), water/sliding/caves/biome blending (TERR-8).
+- [ ] kik-bars (kanban 54): same ask as SUN-X3 but for the Kikoryu GUI? Confirm with founder.
