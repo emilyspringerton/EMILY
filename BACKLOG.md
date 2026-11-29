@@ -82,6 +82,23 @@ IDUNA (`POST /api/v1/apples`) before the item is considered closed. The Apple is
   - [ ] Verify on first deploy: hostPort on VKE Calico, node firewall for game ports, Envoy WebSocket idle timeout.
   - [ ] Re-file this item's Apple once IDUNA is back.
 
+- [ ] **SHANKPIT_OG — native Android build of the OG C lobby** (founder real-time, 2026-11-29: "we need a new SHANKPIT_OS build
+  of shankpit I WANT THE OG NATIVE SHANKPIT C CLIENT BUILT INTO AN ANDROID APP USE PARENA MODS FIRST NO JAVA JUST GIVE ME A
+  NATIVE ANDROID WRAPPER AROUND WHAT WE HAVE ENSURE IT BUILDS AND RELEASES IN CICD"; "DONT TOUCH THE EXISTING APP THIS IS A
+  NEW APP YOU CAN CALL IT SHANKPIT_OG"). Also Sunday Work step 1: the R&D the Red Garden app reuses. Session shankpit-og-android.
+  - [x] PARENA mod `stdlib/shankpit/touch_rules.prn` (stick/look/fire/jump/crouch regions, dead zone, look delta) -> generated
+    `packages/simulation/touch_rules.c`, host test `make test-touch-rules`. PARENA 1a7f259.
+  - [x] `SHANKPIT/android-og/`: SDL2 + SDL2_ttf + gl4es (fixed-function GL -> GLES2) + the 174 lobby sources as `libmain.so`;
+    arm64; assets unpacked from the APK on first run; separate app id `industrial.einhorn.shankpit.og`. SHANKPIT 6d96ae5.
+    Existing `android/` app and `release.yml` untouched. Local `gradle assembleRelease` produces the APK (checked 2026-11-29).
+  - [x] CI: `.github/workflows/android-og.yml` builds, verifies APK contents, releases `og-v<run>` (not seen green yet).
+  - [ ] Confirm the first `android-og.yml` run is green on GitHub and the `og-v<run>` release has the APK.
+  - [ ] Run the APK on a real device: launch, gl4es rendering, touch feel (LOOK_SENS 1400), audio, asset unpack. Never run on a device yet.
+  - [ ] Stubbed on Android: NOTES editor widget, phone browser. Shader bloom is off under gl4es. arm64 only.
+  - [ ] `regen-touch-rules` Makefile target (README/.prn header mention it; only `scripts/gen_touch_rules.sh` exists).
+  - [ ] README Reality + CHANGELOG entries for SHANKPIT and PARENA; file the Apple once IDUNA kanban/Apples are back.
+  - [ ] Red Garden Android app built on this wrapper (Sunday Work step 3).
+
 - [x] **TOP PRIORITY — dispatch the replay-fragility fix to Fable.** Founder instruction,
   2026-07-18, verbatim: "we need to fix the entity graph into memory thing, i dont know what to
   do, log it as the top priority to query fable against tomorrow while we still have fable
