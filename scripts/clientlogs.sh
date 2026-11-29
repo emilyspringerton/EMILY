@@ -13,9 +13,8 @@ python3 -c '
 import json,sys
 n=int(sys.argv[1]); r=json.load(sys.stdin).get("results",[])
 for e in r[-n:][::-1]:
-    d=e.get("data") or e.get("event") or {}
-    if isinstance(d,str): d=json.loads(d)
-    print("=== %s  %s  v%s  %s" % (e.get("occurred_at") or e.get("time"), d.get("kind"), d.get("version"), d.get("device")))
+    ev=e.get("event",{}); d=ev.get("data") or {}
+    print("=== %s  %s  v%s  %s" % (ev.get("occurred_at"), d.get("kind"), d.get("version"), d.get("device")))
     print(d.get("log","")[:6000])
 if not r: print("(no reports)")
 ' "$N"
