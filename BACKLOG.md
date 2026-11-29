@@ -54381,3 +54381,4 @@ Founder: "Can we start building the affordances for a Goblin, Fox, Dragon GUI in
 - [ ] TERR-2..7 (kanban 64-69, priority): GFD terrain grid + dig/blast/mine, SURVIVAL draws/walks it, OG SHANKPIT level-format terrain, NOCK material fields + textures, Paper Engine buildings, biome by zone id.
 - [ ] Later (backlog cards 59-62, 70): roguelike run structure (KIK-ROGUE), Knock level tools unification (KNOCK-LVL), WoW/FFXI-style netcode + shared engine with SHANKPIT_OG (KIK-NETCODE), real mob models (KIK-MODELS), water/sliding/caves/biome blending (TERR-8).
 - [ ] kik-bars (kanban 54): same ask as SUN-X3 but for the Kikoryu GUI? Confirm with founder.
+- [ ] GEAR-BAG: founder "when the gear is auto removed it needs to go back into inventory currently it is just lost" -- the bag only reached IDUNA on a clean disconnect while the slot cleared at once; fixed GoblinFoxDragon 5693ed3 (persistInventory next to every persistEquipSlot). session: shankpit-og-android
