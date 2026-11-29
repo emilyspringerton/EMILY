@@ -8,9 +8,9 @@
 set -euo pipefail
 URL="${IDUNA_URL:-https://iam.okemily.com}"
 : "${IDUNA_AGENT_NAME:?set IDUNA_AGENT_NAME}" "${IDUNA_AGENT_SECRET:?set IDUNA_AGENT_SECRET}"
-tok=$(python3 -c 'import json,os,sys,urllib.request as u
-r=u.Request(sys.argv[1]+"/api/v1/auth/agent",json.dumps({"agent_name":os.environ["IDUNA_AGENT_NAME"],"agent_secret":os.environ["IDUNA_AGENT_SECRET"]}).encode(),{"content-type":"application/json"})
-print(json.load(u.urlopen(r))["access_token"])' "$URL")
+body=$(python3 -c 'import json,os;print(json.dumps({"agent_name":os.environ["IDUNA_AGENT_NAME"],"agent_secret":os.environ["IDUNA_AGENT_SECRET"]}))')
+# curl, not urllib: the Cloudflare edge in front of IDUNA rejects Python's default user agent (403)
+tok=$(curl -fsS -X POST -H 'content-type: application/json' -d "$body" "$URL/api/v1/auth/agent" | python3 -c 'import json,sys;print(json.load(sys.stdin)["access_token"])')
 api() { curl -fsS -H "Authorization: Bearer $tok" -H 'content-type: application/json' "$@"; }
 case "${1:-}" in
   list) api "$URL/api/v1/kanban/cards${2:+?queue=$2}"; echo ;;
