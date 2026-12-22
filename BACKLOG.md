@@ -54449,6 +54449,6 @@ Founder: "can we give nextown zombies our sandbox city can we add a terrain? ...
 ## SECTION 657 — Founder real-time 2026-12-22: SHANKPIT CI repair; BIG_O city streaming
 
 - [x] CI-BAZEL: "last build has issues" -- shield_regen.h's include only resolved with the Makefile's -I flags (since ed309af). SHANKPIT bdf72d9, Bazel workflow green. No Apple (emily CLI not installed on this box). session: claude-20261222-shankpit-ci
-- [ ] CI-ANDROID: the no-Java APK failed since 8556541: og_sdl.c had no SDL_WarpMouseInWindow. Fix pushed in SHANKPIT bdf72d9; close when the release workflow's android-og job is green. session: claude-20261222-shankpit-ci
+- [x] CI-ANDROID: the no-Java APK failed since 8556541: og_sdl.c had no SDL_WarpMouseInWindow. Fixed in SHANKPIT bdf72d9, android-og job green (2026-12-22). No Apple (emily CLI not installed). session: claude-20261222-shankpit-ci
 - [x] BIGO-STREAM: "can we make the chunking a little more intelligent? right now it snaps in a lot of detailed geometry right in front of your face" -- detail by apparent size, refreshed every 16 m; nothing changes within 60 m; refresh ~1 ms (was 30-140). SHANKPIT cf7be7c, PARENA 20d5490. No Apple (emily CLI not installed). session: claude-20261222-shankpit-ci
 - [ ] BIGO-STREAM-GPU: loft districts now often fill the 2048-box cap; measure frame rate on a real GPU and, if it drops, raise bigo-city-min-angle or bigo-city-facade-size. session: claude-20261222-shankpit-ci
