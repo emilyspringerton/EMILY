@@ -54460,3 +54460,8 @@ Founder: "can we give nextown zombies our sandbox city can we add a terrain? ...
 - [x] BIGO-MEN-DRIVE: "some enemies should drive cars and try to kill you (the men)" -- 1-3 cars from two stars. SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
 - [x] BIGO-XP-PACE: "leveling up in the beginning of the game happens too quikcly" -- first level 20 XP (was 6). SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
 - [ ] BIGO-CAR-HANDS: founder play-test: steering, jump height, crash damage and level pace were tuned by measurement, not by hand; the explosion sound has not been heard. session: claude-20261222-bigo-cars-blow
+
+## SECTION 659 — Founder real-time 2026-12-22: BIG_O pack fires with you; shield packs
+
+- [x] BIGO-PACK-TRIGGER: "the backpack shouldnt auto fire unless you are in the car it should fire when you do". SHANKPIT 9b0cb5a. No Apple (emily CLI not installed). session: claude-20261222-bigo-trigger
+- [x] BIGO-SHIELD-DROPS: "can they sometimes drop shield powerups just like regular shankpit multiplayer queue mode?" -- zombies 4 %, The Men 25 %, giant bugs 40 %. SHANKPIT 9b0cb5a, PARENA 3f423b1. No Apple (emily CLI not installed). session: claude-20261222-bigo-trigger
