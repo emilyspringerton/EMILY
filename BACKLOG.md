@@ -54476,3 +54476,13 @@ Founder: "can we give nextown zombies our sandbox city can we add a terrain? ...
 - [x] CROWS: "the birds can we make them like crows or something instead of the same horde model". SHANKPIT ab8ca74, PARENA f70edf8. No Apple (emily CLI not installed). session: claude-20261222-bigo-cards-strains
 - [x] BIGO-HEAT-HEALS: "it should almost be like shield regen where when you arent 'seen' (cutting off LOS on the birds) your decorum fixes itself ... how the stars work in GTA 3" -- no H key; The Men, crows and gunfire hold it. SHANKPIT ab8ca74, PARENA f70edf8. No Apple (emily CLI not installed). session: claude-20261222-bigo-cards-strains
 - [ ] BIGO-660-HANDS: founder play-test. Tuned by bot and rule, not by hand: GETAWAY, CAR BOMB, CLIMBER DNA (the bot neither drives nor climbs), losing the crows, spray healing online. The bot found SHARK, BORROWED TIME and BREAKER strongest and DEADEYE weakest; left so on the founder's word. session: claude-20261222-bigo-cards-strains
+
+## SECTION 661 — Founder real-time 2026-12-22: BIG_O's apocalypse city as a REDGARDEN 10v10 map
+
+Founder: "we want to make the BIG_O game mode ... and bring it to redgarden 10v10 parity ... what if redgarden was set in this crazy apocalypse city?" Proposal: `REDGARDEN/docs/APOCALYPSE_CITY.md`.
+
+- [ ] RGCITY-CALL: founder's call: build it in REDGARDEN (recommended) or make SHANKPIT's BIG_O multiplayer. session: claude-20261222-redgarden-city
+- [ ] RGCITY-1: the city map behind a switch: 3 x 3 blocks, solid buildings, bots and waves that walk streets. session: claude-20261222-redgarden-city
+- [ ] RGCITY-2: the horde as a third team, with its own packet. session: claude-20261222-redgarden-city
+- [ ] RGCITY-3: DNA strands turn your lane waves into strains. session: claude-20261222-redgarden-city
+- [ ] RGCITY-4: cards from XP without a pause, then The Men as the comeback. session: claude-20261222-redgarden-city
