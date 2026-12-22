@@ -54452,3 +54452,11 @@ Founder: "can we give nextown zombies our sandbox city can we add a terrain? ...
 - [x] CI-ANDROID: the no-Java APK failed since 8556541: og_sdl.c had no SDL_WarpMouseInWindow. Fixed in SHANKPIT bdf72d9, android-og job green (2026-12-22). No Apple (emily CLI not installed). session: claude-20261222-shankpit-ci
 - [x] BIGO-STREAM: "can we make the chunking a little more intelligent? right now it snaps in a lot of detailed geometry right in front of your face" -- detail by apparent size, refreshed every 16 m; nothing changes within 60 m; refresh ~1 ms (was 30-140). SHANKPIT cf7be7c, PARENA 20d5490. No Apple (emily CLI not installed). session: claude-20261222-shankpit-ci
 - [ ] BIGO-STREAM-GPU: loft districts now often fill the 2048-box cap; measure frame rate on a real GPU and, if it drops, raise bigo-city-min-angle or bigo-city-facade-size. session: claude-20261222-shankpit-ci
+
+## SECTION 658 — Founder real-time 2026-12-22: BIG_O cars blow up, jump, corner; The Men drive; slower levels
+
+- [x] BIGO-CAR-BLOW: "make it so cars can blow up if you shoot them or if you drive them into things with too much force" -- hull damage from shots, blasts and crashes; explosion with chain reaction and sound. SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
+- [x] BIGO-CAR-FEEL: "lower the gravity when you are in a car so car jumps work better ... it needs to be a little more curvy curvy" -- sprung cars only; race cars untouched. SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
+- [x] BIGO-MEN-DRIVE: "some enemies should drive cars and try to kill you (the men)" -- 1-3 cars from two stars. SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
+- [x] BIGO-XP-PACE: "leveling up in the beginning of the game happens too quikcly" -- first level 20 XP (was 6). SHANKPIT c970273, PARENA 8c96ec9. No Apple (emily CLI not installed). session: claude-20261222-bigo-cars-blow
+- [ ] BIGO-CAR-HANDS: founder play-test: steering, jump height, crash damage and level pace were tuned by measurement, not by hand; the explosion sound has not been heard. session: claude-20261222-bigo-cars-blow
