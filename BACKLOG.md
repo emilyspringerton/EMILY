@@ -54481,8 +54481,20 @@ Founder: "can we give nextown zombies our sandbox city can we add a terrain? ...
 
 Founder: "we want to make the BIG_O game mode ... and bring it to redgarden 10v10 parity ... what if redgarden was set in this crazy apocalypse city?" Proposal: `REDGARDEN/docs/APOCALYPSE_CITY.md`.
 
-- [ ] RGCITY-CALL: founder's call: build it in REDGARDEN (recommended) or make SHANKPIT's BIG_O multiplayer. session: claude-20261222-redgarden-city
-- [ ] RGCITY-1: the city map behind a switch: 3 x 3 blocks, solid buildings, bots and waves that walk streets. session: claude-20261222-redgarden-city
-- [ ] RGCITY-2: the horde as a third team, with its own packet. session: claude-20261222-redgarden-city
-- [ ] RGCITY-3: DNA strands turn your lane waves into strains. session: claude-20261222-redgarden-city
-- [ ] RGCITY-4: cards from XP without a pause, then The Men as the comeback. session: claude-20261222-redgarden-city
+- [x] RGCITY-CALL: founder 2026-12-22: the shooter, in SHANKPIT ("your horder fights my horde"). See SECTION 662. No Apple (emily CLI not installed). session: claude-20261222-redgarden-city
+- [x] RGCITY-1 (DROPPED, superseded by SECTION 662): the city map behind a switch: 3 x 3 blocks, solid buildings, bots and waves that walk streets. session: claude-20261222-redgarden-city
+- [x] RGCITY-2 (DROPPED, superseded by SECTION 662): the horde as a third team, with its own packet. session: claude-20261222-redgarden-city
+- [x] RGCITY-3 (DROPPED, superseded by SECTION 662): DNA strands turn your lane waves into strains. session: claude-20261222-redgarden-city
+- [x] RGCITY-4 (DROPPED, superseded by SECTION 662): cards from XP without a pause, then The Men as the comeback. session: claude-20261222-redgarden-city
+
+## SECTION 662 — Founder real-time 2026-12-22: BIG_O WAR, "your horder fights my horde", three teams
+
+Founder: "how do we evolve it into a multi player pvp wehere your horder fights my horde ... so there are 3 teams nueuteral and the pvpers it can be a bit like dota and bring in the rules of REDGARDEN". Plan: `SHANKPIT/docs/BIGO_WAR_NORTHSTAR.md`.
+
+- [x] BIGOWAR-1: the rules in PARENA, the headless war, tests, simulator. No Apple (emily CLI not installed). session: claude-20261222-bigo-war
+- [ ] BIGOWAR-2: two people online: mode 113, server owns the war and the city, war packet, bodies drawn and shot, cores, HUD, bots in empty seats. Then play it. session: claude-20261222-bigo-war
+- [ ] BIGOWAR-DNA: in the simulator hunting one colour loses to taking anything; make the colour worth the walk. session: claude-20261222-bigo-war
+- [ ] BIGOWAR-3: cards without the pause, the pack, Ultimates, heat, per player. session: claude-20261222-bigo-war
+- [ ] BIGOWAR-4: teams up to 10v10, more avenues, the best of REDGARDEN. session: claude-20261222-bigo-war
+- [ ] BIGOWAR-5: trained bots, the slow decisions first. session: claude-20261222-bigo-war
+- [ ] GOLDEN-DOCS-662: resync GOLDEN_DOCS with BIGO-WAR-NORTH (the repo is not on this box). session: claude-20261222-bigo-war
