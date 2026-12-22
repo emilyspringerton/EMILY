@@ -54498,3 +54498,15 @@ Founder: "how do we evolve it into a multi player pvp wehere your horder fights 
 - [ ] BIGOWAR-4: teams up to 10v10, more avenues, the best of REDGARDEN. session: claude-20261222-bigo-war
 - [ ] BIGOWAR-5: trained bots, the slow decisions first. session: claude-20261222-bigo-war
 - [ ] GOLDEN-DOCS-662: resync GOLDEN_DOCS with BIGO-WAR-NORTH (the repo is not on this box). session: claude-20261222-bigo-war
+
+## SECTION 663 — Founder real-time 2026-12-22: APOCALYPSE_CITY, the shooter with REDGARDEN's heroes; a HUD more like WoW
+
+Founder: "i want a hybrid of both games i want the shooter but lets bring in the heroes too! adding 3 additional abilities is already supported in our UI system in sure ... go ahead and add this to SHANKPIT as a second game mode after play call it APOCALPSE_CITY". Then, with a WoW screenshot: "can you make the hud nicer? like less overlapping text more like wow?" Plan: `SHANKPIT/docs/BIGO_WAR_NORTHSTAR.md`.
+
+- [x] APOC-1: the mode, offline against a bot: eight heroes, three abilities each on Q E F, waves, cores, second menu tile, `--apoc`, tests. SHANKPIT 445414f, PARENA 052d5fb. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
+- [x] APOC-HUD: the WoW-like HUD (portrait, minimap, tracker, icon buttons) in PLAY and APOCALYPSE_CITY. SHANKPIT 445414f, PARENA 052d5fb. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
+- [ ] APOC-HANDS: founder play-test: is it fun, is the rival fair, are ten minutes too long (cores rarely break in bot matches). session: claude-20261222-apocalypse-city
+- [ ] APOC-BALANCE: enough bot matches to compare the heroes; THE MORRIGAN, MICHAEL and GUNNR look strong, DOC WHEEL and BELETH weak. session: claude-20261222-apocalypse-city
+- [ ] APOC-LOOKS: bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
+- [ ] APOC-NET: the same as BIGOWAR-2, now with heroes: the server owns the match, bots in empty seats. session: claude-20261222-apocalypse-city
+- [ ] HUD-OTHERS: the same HUD for QUEUE, STORY and the rest, if the founder likes it. session: claude-20261222-apocalypse-city
