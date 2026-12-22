@@ -54527,3 +54527,11 @@ Founder: "we need to bring back the old backpack system - allow the new one to s
 - [x] BIGO-STRAINS-READ: strains you can tell apart at a glance, and DNA that says where it came from and what it does. SHANKPIT 2c8796e, PARENA 1d2fd25. No Apple (emily CLI not installed). session: claude-20261222-bigo-scientists
 - [x] BIGO-BODIES: The Men and each enemy type get their own model through the skins system, no mannequin. SHANKPIT 2c8796e, PARENA 1d2fd25. No Apple (emily CLI not installed). session: claude-20261222-bigo-scientists
 - [x] BIGO-SCIENTIST: enemy scientists, driven through the actor API, each with a zombie horde of their own. Bots only: the actor API is not networked yet. SHANKPIT 2c8796e, PARENA 1d2fd25. No Apple (emily CLI not installed). session: claude-20261222-bigo-scientists
+
+## SECTION 666 — Founder real-time 2026-12-22: BIG_O is not a stealth game: heat comes out, The Men are a hard enemy
+
+Founder: "take out the whole the men part this isnt a stealth game it turns out / the men can just be a hard enemy that comes and tries to silence you / not this stealth based system"
+
+- [ ] BIGO-NO-HEAT: heat, stars, witnesses, the crows' eyes and the "stay out of sight" clock removed from a BIG_O run (rules, host, HUD, tests, docs). session: claude-20261222-bigo-men-hunt
+- [ ] BIGO-MEN-HUNT: The Men come for you in squads on the run's clock, know where you are, shoot, and drive in later; the pack, your zombies and the Ultimates fight them like any enemy. session: claude-20261222-bigo-men-hunt
+- [ ] BIGO-CARDS-NO-HEAT: PUBLIC ENEMY and GRAVEDIGGER, whose price or power was heat, get one that is about The Men instead. session: claude-20261222-bigo-men-hunt
