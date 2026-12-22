@@ -54511,3 +54511,10 @@ Founder: "i want a hybrid of both games i want the shooter but lets bring in the
 - [ ] APOC-LOOKS: bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
 - [ ] APOC-NET: the same as BIGOWAR-2, now with heroes: the server owns the match, bots in empty seats. session: claude-20261222-apocalypse-city
 - [ ] HUD-OTHERS: the same HUD for QUEUE, STORY and the rest, if the founder likes it. session: claude-20261222-apocalypse-city
+
+## SECTION 664 — Founder real-time 2026-12-22: BRAWLPIT starts minimized
+
+Founder: "ok SHANKPIT starts with brawlpit on top can we start with brawlpit minmized".
+
+- [x] BP-MIN: BRAWLPIT loads paused behind the world, Shift+M opens it (level manager state LOADING_MIN). SHANKPIT fc58d12, PARENA 1865ac1. No Apple (emily CLI not installed). session: claude-20261222-brawlpit-minimized
+- [x] ZOMBIES-FLAG: `--zombies` opened the CUSTOMIZE page since the one-button menu; it starts the sandbox again. SHANKPIT fc58d12. No Apple (emily CLI not installed). session: claude-20261222-brawlpit-minimized
