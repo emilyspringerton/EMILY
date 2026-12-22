@@ -54518,3 +54518,12 @@ Founder: "ok SHANKPIT starts with brawlpit on top can we start with brawlpit min
 
 - [x] BP-MIN: BRAWLPIT loads paused behind the world, Shift+M opens it (level manager state LOADING_MIN). SHANKPIT fc58d12, PARENA 1865ac1. No Apple (emily CLI not installed). session: claude-20261222-brawlpit-minimized
 - [x] ZOMBIES-FLAG: `--zombies` opened the CUSTOMIZE page since the one-button menu; it starts the sandbox again. SHANKPIT fc58d12. No Apple (emily CLI not installed). session: claude-20261222-brawlpit-minimized
+
+## SECTION 665 — Founder real-time 2026-12-22: BIG_O: the old backpack back, strains you can tell apart, own bodies, enemy SCIENTISTS with hordes
+
+Founder: "we need to bring back the old backpack system - allow the new one to still exist like these more powerful options; bring back the early progression of the backpack system; i dont understand how the new system works with dropping the DNA we need enemies of those colors (zombie variants of the horde) that have those abilities I think we already do but we cant tell they. make sure we have separate character models for the men dont use the manechin use the shankpit skins system make sure we have separate models for the different enemy types and we need to add an enemy type scientist they are an actor level api in shankpit its basically this is the multiplayer is there are enemy scientists that have their own zombie hordes".
+
+- [ ] BIGO-PACK-OLD: the D2 backpack (weapons, power-ups, levels) and its early progression back; the cards stay as the rarer, more powerful options. session: claude-20261222-bigo-scientists
+- [ ] BIGO-STRAINS-READ: strains you can tell apart at a glance, and DNA that says where it came from and what it does. session: claude-20261222-bigo-scientists
+- [ ] BIGO-BODIES: The Men and each enemy type get their own model through the skins system, no mannequin. session: claude-20261222-bigo-scientists
+- [ ] BIGO-SCIENTIST: enemy scientists, driven through the actor API, each with a zombie horde of their own. session: claude-20261222-bigo-scientists
