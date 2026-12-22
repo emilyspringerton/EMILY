@@ -54505,6 +54505,7 @@ Founder: "i want a hybrid of both games i want the shooter but lets bring in the
 
 - [x] APOC-1: the mode, offline against a bot: eight heroes, three abilities each on Q E F, waves, cores, second menu tile, `--apoc`, tests. SHANKPIT 445414f, PARENA 052d5fb. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
 - [x] APOC-HUD: the WoW-like HUD (portrait, minimap, tracker, icon buttons) in PLAY and APOCALYPSE_CITY. SHANKPIT 445414f, PARENA 052d5fb. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
+- [x] APOC-HUD-HEALTH: "notice where the player's health is etc" -- your frame left of the crosshair, the rival's on the right, both modes. SHANKPIT e22086f. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
 - [ ] APOC-HANDS: founder play-test: is it fun, is the rival fair, are ten minutes too long (cores rarely break in bot matches). session: claude-20261222-apocalypse-city
 - [ ] APOC-BALANCE: enough bot matches to compare the heroes; THE MORRIGAN, MICHAEL and GUNNR look strong, DOC WHEEL and BELETH weak. session: claude-20261222-apocalypse-city
 - [ ] APOC-LOOKS: bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
