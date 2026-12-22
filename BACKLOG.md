@@ -54535,3 +54535,10 @@ Founder: "take out the whole the men part this isnt a stealth game it turns out 
 - [x] BIGO-NO-HEAT: heat, stars, witnesses, the crows' eyes and the "stay out of sight" clock removed from a BIG_O run (rules, host, HUD, tests, docs). SHANKPIT 5f3445f, a5909b8; PARENA d41aba4, 4d3dc96. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
 - [x] BIGO-MEN-HUNT: The Men come for you in squads on the run's clock, know where you are, shoot, and drive in later; the pack, your zombies and the Ultimates fight them like any enemy. SHANKPIT 5f3445f, a5909b8; PARENA d41aba4, 4d3dc96. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
 - [x] BIGO-CARDS-NO-HEAT: PUBLIC ENEMY and GRAVEDIGGER, whose price or power was heat, get one that is about The Men instead. SHANKPIT 5f3445f, a5909b8; PARENA d41aba4, 4d3dc96. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
+
+## SECTION 667 — Founder real-time 2026-12-22: "check the build"; and COLD BLOOD without the hiding
+
+Founder: "check the build". And "ok" to: should COLD BLOOD's hiding come out, leaving only the ambush shot?
+
+- [ ] WIN-NEAR: the Windows client has not built, and nothing was released, since APOCALYPSE_CITY (445414f): a variable named `near` in `apoc.c`. session: claude-20261222-bigo-men-hunt
+- [ ] BIGO-COLD-AMBUSH: COLD BLOOD no longer hides you; hold fire three seconds and the next shot is an ambush. session: claude-20261222-bigo-men-hunt
