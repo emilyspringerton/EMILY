@@ -54552,3 +54552,9 @@ Founder: "hero looks do a full treatment clone down REDGARDEN and work on those 
 - [x] HERO-SHANKPIT (SHANKPIT 8d396cb; also in the SKINS menu; Windows client links; seen under Xvfb, not played by hand; No Apple (emily CLI not installed).): the same file as skins in SHANKPIT: in the match, on the pick screen, in the portraits. session: claude-20261223-hero-bodies
 - [x] HERO-LOWPOLY: founder real-time 2026-12-23, "LOW POLY / ULTRA LOW POLY": the eight rebuilt at 278 to 394 triangles (were 1,800 to 4,500), budget 400 in the test. REDGARDEN a68eb2d, SHANKPIT 88e3fea. No Apple (emily CLI not installed). session: claude-20261223-hero-bodies
 - [ ] HERO-REST (ultra low poly too, under HERO_TRIS): REDGARDEN's other heroes are still two or three boxes each (Tyler has his skinned mesh). session: claude-20261223-hero-bodies
+
+## SECTION 669 — Founder real-time 2026-12-23: APOCALYPSE_CITY is shelved until BIG_O is sorted out
+
+Founder: "ok for now we are going to shelve apocalypse city until we get BIG_O sorted out so go ahead and remove the other button again". On hold with it: APOC-HANDS, APOC-BALANCE, APOC-NET (663), BIGOWAR-2, HERO-REST (668). BIG_O comes first.
+
+- [x] APOC-SHELVE: the menu is one button, PLAY; the mode stays in the code behind `--apoc`, its tests keep running. SHANKPIT 6bbb0ec. No Apple (emily CLI not installed). session: claude-20261223-shelve-apoc
