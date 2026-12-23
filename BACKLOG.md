@@ -54558,3 +54558,17 @@ Founder: "hero looks do a full treatment clone down REDGARDEN and work on those 
 Founder: "ok for now we are going to shelve apocalypse city until we get BIG_O sorted out so go ahead and remove the other button again". On hold with it: APOC-HANDS, APOC-BALANCE, APOC-NET (663), BIGOWAR-2, HERO-REST (668). BIG_O comes first.
 
 - [x] APOC-SHELVE: the menu is one button, PLAY; the mode stays in the code behind `--apoc`, its tests keep running. SHANKPIT 6bbb0ec. No Apple (emily CLI not installed). session: claude-20261223-shelve-apoc
+
+## SECTION 670 — Founder real-time 2026-12-23: BIG_O: biomatter; E with the hammer raises your own horde
+
+Founder: "ok we need a generic resource biomatter that allows us to raise our own zombie horde give an affordance of E when you are on 8 the hammer to build a spawner make it require bricks (resource must be harvested) and biomatter and then it spawns zombies for you depending on what DNA you have collected"
+
+Founder, on the first version (a spawner you built from bricks and biomatter): "no fuck that stop", then "when you hit e with the hammer it just raises your hoarde and it's power depends on the DNA that you have collected (that part of the design is the same is h)". So nothing is built, and there are no bricks.
+
+- [x] BIGO-HORDE: biomatter off the dead (walk over it); hammer out, E raises your horde there and then; the DNA you have collected decides which strains rise and how strong they are. session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [x] BIGO-HORDE-AI: founder, on seeing it: "the horde needs their own AI to fight the city horde". Each of yours picks its own fight by its strain, keeps off your view, goes round buildings; the city horde turns and fights them back. session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [x] BIGO-THROW: founder: "like give us hollywood quality emergent gameplay / RED zombies should be able to pick up allied zombies and THROW them into the opponents horde (the enemy horde can do that too)". One system for both sides: lift, throw, land; what is thrown decides what the landing does; kill the thrower or the thrown and it goes wrong. session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [x] BIGO-HORDE-KEYS: founder: "make it so that works with 1 and 8 (spawning zombies)": E raises the horde with weapon 1 in hand as well as the hammer. session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [x] BIGO-JETPACK: founder: "make it so the rocket launcher also gives you a jet pack so when you have the rocket launcher right click to use the jet pack (try to make it similar in resource depletion to as phara in overwatch but multiply the resource by 1.618 to give a little bit extra". session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [x] BIGO-TITAN-CAR: founder: "make it so if a titan catches you in a car it picks up the car and throws it!" session: claude-20261223-bigo-horde DONE 2026-12-23: SHANKPIT d282a53, PARENA fcb253e. No Apple (emily CLI not installed).
+- [ ] BIGO-HORDE-HANDS: founder play-test: price, size of the horde, how strong DNA makes it. session: claude-20261223-bigo-horde
