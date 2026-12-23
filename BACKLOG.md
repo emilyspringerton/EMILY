@@ -54508,7 +54508,7 @@ Founder: "i want a hybrid of both games i want the shooter but lets bring in the
 - [x] APOC-HUD-HEALTH: "notice where the player's health is etc" -- your frame left of the crosshair, the rival's on the right, both modes. SHANKPIT e22086f. No Apple (emily CLI not installed). session: claude-20261222-apocalypse-city
 - [ ] APOC-HANDS: founder play-test: is it fun, is the rival fair, are ten minutes too long (cores rarely break in bot matches). session: claude-20261222-apocalypse-city
 - [ ] APOC-BALANCE: enough bot matches to compare the heroes; THE MORRIGAN, MICHAEL and GUNNR look strong, DOC WHEEL and BELETH weak. session: claude-20261222-apocalypse-city
-- [ ] APOC-LOOKS: bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
+- [x] APOC-LOOKS (done in SECTION 668, SHANKPIT 8d396cb; No Apple (emily CLI not installed).): bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
 - [ ] APOC-NET: the same as BIGOWAR-2, now with heroes: the server owns the match, bots in empty seats. session: claude-20261222-apocalypse-city
 - [ ] HUD-OTHERS: the same HUD for QUEUE, STORY and the rest, if the founder likes it. session: claude-20261222-apocalypse-city
 
@@ -54547,6 +54547,7 @@ Founder: "check the build". And "ok" to: should COLD BLOOD's hiding come out, le
 
 Founder: "hero looks do a full treatment clone down REDGARDEN and work on those models and then port them over to shankpit using the skins system check TYLER hero bible for the lore". Lore: `TYLER/multiverse_heroes.md`, `TYLER/just_a_duck.md`. Closes APOC-LOOKS (SECTION 663).
 
-- [ ] HERO-BODIES: one model file for THE UNICORN, THE DUCK, DOC WHEEL, THE MORRIGAN, GARY, BELETH, MICHAEL, GUNNR: shapes, joints, walk, aim, cast poses, each from its entry in the bible. session: claude-20261223-hero-bodies
-- [ ] HERO-REDGARDEN: REDGARDEN's arena draws them, with team colour still readable. session: claude-20261223-hero-bodies
-- [ ] HERO-SHANKPIT: the same file as skins in SHANKPIT: in the match, on the pick screen, in the portraits. session: claude-20261223-hero-bodies
+- [x] HERO-BODIES (REDGARDEN 615f1eb, `tests/test_hero_bodies.c` 141, `tools/hero_sheet.c` draws them without a GPU; No Apple (emily CLI not installed).): one model file for THE UNICORN, THE DUCK, DOC WHEEL, THE MORRIGAN, GARY, BELETH, MICHAEL, GUNNR: shapes, joints, walk, aim, cast poses, each from its entry in the bible. session: claude-20261223-hero-bodies
+- [x] HERO-REDGARDEN (REDGARDEN 615f1eb; the rim says cyan you, blue ally, red enemy; Windows client links; not run on a phone; No Apple (emily CLI not installed).): REDGARDEN's arena draws them, with team colour still readable. session: claude-20261223-hero-bodies
+- [x] HERO-SHANKPIT (SHANKPIT 8d396cb; also in the SKINS menu; Windows client links; seen under Xvfb, not played by hand; No Apple (emily CLI not installed).): the same file as skins in SHANKPIT: in the match, on the pick screen, in the portraits. session: claude-20261223-hero-bodies
+- [ ] HERO-REST: REDGARDEN's other heroes are still two or three boxes each (Tyler has his skinned mesh). session: claude-20261223-hero-bodies
