@@ -54542,3 +54542,11 @@ Founder: "check the build". And "ok" to: should COLD BLOOD's hiding come out, le
 
 - [x] WIN-NEAR: the Windows client has not built, and nothing was released, since APOCALYPSE_CITY (445414f): a variable named `near` in `apoc.c`. CI green, released as v0.415.0. SHANKPIT 5db456e. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
 - [x] BIGO-COLD-AMBUSH: COLD BLOOD no longer hides you; hold fire three seconds and the next shot is an ambush. SHANKPIT 6f52103, PARENA 22b2a70. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
+
+## SECTION 668 — Founder real-time 2026-12-23: the heroes get bodies, in REDGARDEN and in SHANKPIT
+
+Founder: "hero looks do a full treatment clone down REDGARDEN and work on those models and then port them over to shankpit using the skins system check TYLER hero bible for the lore". Lore: `TYLER/multiverse_heroes.md`, `TYLER/just_a_duck.md`. Closes APOC-LOOKS (SECTION 663).
+
+- [ ] HERO-BODIES: one model file for THE UNICORN, THE DUCK, DOC WHEEL, THE MORRIGAN, GARY, BELETH, MICHAEL, GUNNR: shapes, joints, walk, aim, cast poses, each from its entry in the bible. session: claude-20261223-hero-bodies
+- [ ] HERO-REDGARDEN: REDGARDEN's arena draws them, with team colour still readable. session: claude-20261223-hero-bodies
+- [ ] HERO-SHANKPIT: the same file as skins in SHANKPIT: in the match, on the pick screen, in the portraits. session: claude-20261223-hero-bodies
