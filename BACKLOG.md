@@ -54540,5 +54540,5 @@ Founder: "take out the whole the men part this isnt a stealth game it turns out 
 
 Founder: "check the build". And "ok" to: should COLD BLOOD's hiding come out, leaving only the ambush shot?
 
-- [ ] WIN-NEAR: the Windows client has not built, and nothing was released, since APOCALYPSE_CITY (445414f): a variable named `near` in `apoc.c`. session: claude-20261222-bigo-men-hunt
-- [ ] BIGO-COLD-AMBUSH: COLD BLOOD no longer hides you; hold fire three seconds and the next shot is an ambush. session: claude-20261222-bigo-men-hunt
+- [x] WIN-NEAR: the Windows client has not built, and nothing was released, since APOCALYPSE_CITY (445414f): a variable named `near` in `apoc.c`. CI green, released as v0.415.0. SHANKPIT 5db456e. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
+- [x] BIGO-COLD-AMBUSH: COLD BLOOD no longer hides you; hold fire three seconds and the next shot is an ambush. SHANKPIT 6f52103, PARENA 22b2a70. No Apple (emily CLI not installed). session: claude-20261222-bigo-men-hunt
