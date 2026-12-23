@@ -54577,5 +54577,5 @@ Founder, on the first version (a spawner you built from bricks and biomatter): "
 
 Founder: "can we steal some of the music from GFD it should start playing the meadow theme and then when it gets going transition to the zombie night music it should be in PARENA shakpit survival". It is: `PARENA/stdlib/shankpit_survival/sv_music.prn`, tracks 2 (Meadow) and 6 (Zombie Night, with its chase stem).
 
-- [ ] BIGO-MUSIC: a run starts on Meadow; when it gets going it crossfades into Zombie Night, and the chase stem comes in with the horde. The same PARENA music Hamr World plays, on Windows, Linux and Android. session: claude-20261223-bigo-music
+- [x] BIGO-MUSIC: a run starts on Meadow; when it gets going it crossfades into Zombie Night, and the chase stem comes in with the horde. The same PARENA music Hamr World plays, on Windows, Linux and Android. session: claude-20261223-bigo-music DONE 2026-12-23: SHANKPIT a260bc5, PARENA eb4e78a. No Apple (emily CLI not installed).
 - [ ] BIGO-MUSIC-EARS: founder listens: the moment it changes, and how loud it is under the guns. session: claude-20261223-bigo-music
