@@ -54579,3 +54579,9 @@ Founder: "can we steal some of the music from GFD it should start playing the me
 
 - [x] BIGO-MUSIC: a run starts on Meadow; when it gets going it crossfades into Zombie Night, and the chase stem comes in with the horde. The same PARENA music Hamr World plays, on Windows, Linux and Android. session: claude-20261223-bigo-music DONE 2026-12-23: SHANKPIT a260bc5, PARENA eb4e78a. No Apple (emily CLI not installed).
 - [ ] BIGO-MUSIC-EARS: founder listens: the moment it changes, and how loud it is under the guns. session: claude-20261223-bigo-music
+
+## SECTION 672 — Founder real-time 2026-12-23: the guns are silent
+
+Founder: "also the guns right now arent making their noises for soem reason". A shot's sound was only played from a server's snapshot, so every offline mode, BIG_O included, was mute.
+
+- [x] GUN-SOUNDS: your guns, the launcher and its rockets heard in BIG_O and the other offline modes; your own gun in both ears. session: claude-20261223-gun-sounds DONE 2026-12-23: SHANKPIT 493432a. No Apple (emily CLI not installed).
