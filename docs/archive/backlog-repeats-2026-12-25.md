@@ -1,0 +1,1556 @@
+# Backlog repeats moved out by `emily backlog dedupe`
+
+Each line below repeats an item still in BACKLOG.md, matched by observation timestamp and opening words.
+
+## Already marked done elsewhere (183)
+
+- [ ] **Founder real-time: 'deploy it into our weights and continue' -- deploy the just-completed 2026-08-25/26 autocurriculum …** — obs `2026-08-26T14:58:35Z`. CURATED: 2026-08-26.
+- [ ] **Founder real-time: 'continue' -- next real increment: selfhost/emit.prn, the real fourth domain of the self-hosted PARE…** — obs `2026-08-27T13:26:32Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'continue on welf hosted parena compiler' (typo for self hosted) -- continuing PARENA self-hosting c…** — obs `2026-08-27T14:59:04Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing PARENA self-hosting compiler work, n…** — obs `2026-08-27T16:50:00Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing after the emit.prn crash fix, next r…** — obs `2026-08-27T17:12:47Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing after emit-params type fix, next rea…** — obs `2026-08-27T17:35:30Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'continue ensuring ecowar build is passing' -- switching focus to ECOWAR repo CI/build status** — obs `2026-08-27T19:49:48Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'ensure parena ci uploads construct artifacts... 2 additional artifacts one targz the other zip of t…** — obs `2026-08-27T20:28:57Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: 'ok if i double click on parena construct in parena editor it crashes this is a 2 mb txt file we ene…** — obs `2026-08-27T21:28:27Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: provision Stalwart mail accounts from the CarePyre admin console. Scope decision: admin-only for now…** — obs `2026-09-05T19:54:36Z`. CURATED: 2026-09-05.
+- [ ] **Founder real-time: set up provisioning URL from the console for users under my sip, make the sip phone register with ju…** — obs `2026-09-05T20:17:48Z`. CURATED: 2026-09-05.
+- [ ] **Founder real-time: minimal custom webmail in the console (found via a real question: non-admin console login had no way…** — obs `2026-09-05T20:54:33Z`. CURATED: 2026-09-05.
+- [ ] **Founder real-time: sending from webmail to gmail doesn't work, receiving does. Real root cause found live: Linode block…** — obs `2026-09-05T21:13:09Z`. CURATED: 2026-09-05.
+- [ ] **Founder real-time: sending from webmail to gmail doesn't work, receiving does. Real root cause found live: Linode block…** — obs `2026-09-05T21:13:09Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: minimal custom webmail in the console (found via a real question: non-admin console login had no way…** — obs `2026-09-05T20:54:33Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: set up provisioning URL from the console for users under my sip, make the sip phone register with ju…** — obs `2026-09-05T20:17:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: provision Stalwart mail accounts from the CarePyre admin console. Scope decision: admin-only for now…** — obs `2026-09-05T19:54:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: farthq.com Nanode is disposable/reusable for Stalwart mail hosting - asked how to provision/command-…** — obs `2026-09-05T04:20:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (multi-message thread, kanban CPMAIL-114/144): weigh Linode vs Google Cloud for the Stalwart sovereig…** — obs `2026-09-05T03:35:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write up a plan for standing up a Stalwart email server in Google Cloud** — obs `2026-09-05T02:14:18Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok if i double click on parena construct in parena editor it crashes this is a 2 mb txt file we ene…** — obs `2026-08-27T21:28:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ensure parena ci uploads construct artifacts... 2 additional artifacts one targz the other zip of t…** — obs `2026-08-27T20:28:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue ensuring ecowar build is passing' -- switching focus to ECOWAR repo CI/build status** — obs `2026-08-27T19:49:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing after emit-params type fix, next rea…** — obs `2026-08-27T17:35:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing after the emit.prn crash fix, next r…** — obs `2026-08-27T17:12:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on self hosted parena compiler' -- continuing PARENA self-hosting compiler work, n…** — obs `2026-08-27T16:50:00Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue on welf hosted parena compiler' (typo for self hosted) -- continuing PARENA self-hosting c…** — obs `2026-08-27T14:59:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'keep working on self hosted parena compiler' -- next real increment: wire the new test-selfhost-lex…** — obs `2026-08-27T14:15:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- next real increment: selfhost/emit.prn, the real fourth domain of the self-hosted PARE…** — obs `2026-08-27T13:26:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' (typo 'contginue', same established shorthand) -- next real increment: selfhost/region.pr…** — obs `2026-08-27T13:04:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' (repeated 'clnt'/'clntinue' typo pattern, this session's own established shorthand) -- ne…** — obs `2026-08-27T12:31:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'deploy it into our weights and continue' -- deploy the just-completed 2026-08-25/26 autocurriculum …** — obs `2026-08-26T14:58:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'use fatbaby proxy broker instead' -> 'build the features you need into that' -- pivot JEWEL's basic…** — obs `2026-08-26T05:37:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'work on the pur parena editor port of pitviper in the parena repo' -- start real implementation of …** — obs `2026-08-26T05:37:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'call it JEWEL' -- renaming the PARENA Jupyter notebook portal item (currently 'SARENA_NOTEBOOK' in …** — obs `2026-08-26T05:09:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'work on our parena JUPYTER backend just use basic auth to protect it for now until we get google oa…** — obs `2026-08-26T05:08:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: reports unexpected logouts — 'some weird stuff has been happening where i get logged out when i shou…** — obs `2026-08-25T08:34:16Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants assurance the system is secure — scope unspecified (which repo/service, and what kind of secur…** — obs `2026-08-25T08:32:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: (multi-seat Fibonacci pricing continued) unsure exactly where that doc lives — 'it's in some wiki so…** — obs `2026-08-20T03:54:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (PITVIPER/lobbies continued) human-only lobbies should exist as their own queue type; non-native bot…** — obs `2026-08-20T03:54:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (PITVIPER multiverse portal continued) the portal should let players queue up for different REDGARDE…** — obs `2026-08-20T03:53:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (PITVIPER continued) proposing PITVIPER as THE multiverse portal — a unified hub/launcher tying toge…** — obs `2026-08-20T03:52:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (mod surface continued) new architectural idea — both GFD clients (lobby + battlegrounds_gui/FPS) mi…** — obs `2026-08-20T03:52:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (mod surface continued) especially prioritize the FPS 'edu edition' client (apps2/battlegrounds_gui)…** — obs `2026-08-20T03:52:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: standing MO for GFD — all game expansions/features must be built as mod-API-first (mod surface exist…** — obs `2026-08-20T03:51:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: confirmed gpt2 model calls usually take ~4 minutes (matches the documented known-slow-cold-request i…** — obs `2026-08-20T03:49:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (CarePyre mesh network continued) the existing plan was partly written by Gemini Flash — good but ma…** — obs `2026-08-20T03:46:57Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (CarePyre mesh network continued) key open question to validate — how do participants interact with …** — obs `2026-08-20T03:46:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Flow currency could double as the currency for a poker tournament platform — founder recalls this wa…** — obs `2026-08-20T03:42:05Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: consider building GFD economy management tools into IDUNA Back Office (same pattern as the Prompt-o-…** — obs `2026-08-20T03:41:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: data point / possible bug — some GFD accounts appear to already have Flow currency; founder recalls …** — obs `2026-08-20T03:41:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued, clarifying) the weighted marble-bag + Fibonacci-pity mechanic applies to BO…** — obs `2026-08-20T03:40:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar continued) resource speed-up mechanic — after ~2 minutes, a catch-up/acceleration effect kic…** — obs `2026-08-20T03:39:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: enqueue all pending real-time direction into BACKLOG.md as real sprint items, then check whether sta…** — obs `2026-08-20T03:29:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: finish the EmilyOS Ravenscar Ada module** — obs `2026-08-20T03:29:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: GFD FPS world-building batch — ~80% of buildings should be solid/collidable like GTA3, start a destr…** — obs `2026-08-20T03:29:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: pull the skate culture northstar from SKATEBOARD repo and build it into the GFD FPS client's vast ci…** — obs `2026-08-20T03:27:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: fifth blog post queued -- 'a report as a discussion between emily prime and claude about expanding t…** — obs `2026-08-20T03:16:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, consolidating remaining fragments on the GFD-port/mod-surface thread (item 5) and a graphics follow-…** — obs `2026-08-20T03:14:46Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: fifth item queued -- 'port the tyler story mode stuff to the gui client of GFD with the virtual mach…** — obs `2026-08-20T03:12:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: fourth piece queued -- 'emily do a blog post on system status i know i just spiked it but give a tru…** — obs `2026-08-20T03:11:20Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: third piece queued -- 'claude as a blog post what do you think about promptoverse as a art generatio…** — obs `2026-08-20T03:10:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, big new ask arriving mid-Ada-module-work: 'as TYLER do a product update in the voice of a legendary …** — obs `2026-08-20T03:09:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'do a module of emily os in ravenscar32 ada' -- new, distinct ask from the fallthrough bugfix work j…** — obs `2026-08-20T03:07:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: repeated UNAUTHENTICATED errors from the promptoverse tool. Diagnosed as a stale cached JWT -- IDUNA…** — obs `2026-08-18T00:46:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously; 10v10 training now ~9…** — obs `2026-08-15T22:54:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'can we get the frog to do a blog post on recent ecosystem updates?' -- wants a blog post authored b…** — obs `2026-08-15T22:20:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously)** — obs `2026-08-15T22:10:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously; 10v10 training now ~7…** — obs `2026-08-15T22:03:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously)** — obs `2026-08-15T20:25:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ho' (garbled/truncated keystroke, no clear new content -- consistent with this session's ongoing pa…** — obs `2026-08-15T20:10:19Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:continue(打字'cuntinue')——10v10訓練持續背景跑(~12%),繼續backlog隊列其他項目** — obs `2026-08-15T19:22:47Z`. CURATED: 2026-09-26.
+- [ ] **自我修正:先前估計team_size=10訓練約27分鐘完成是錯的——那是用純rollout collection的313fps估算,沒算進PPO policy update時間。實測完整訓練速度是51 timesteps/sec,500…** — obs `2026-08-15T19:04:41Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:continue——team_size=10 smoke test還在背景跑(5分鐘上限,測試真實fps),同時繼續處理其他backlog項目** — obs `2026-08-15T18:47:57Z`. CURATED: 2026-09-26.
+- [ ] **創辦人決策(AskUserQuestion):啟動全新team_size=10訓練(大工程,推薦先確認範圍)——先調查scripts/rl_train_team.py/rl_env_team.py對team_size=10的支援程度,再評…** — obs `2026-08-15T18:33:44Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:確保最先進(frontier)模型用在REDGARDEN 10v10 bot對戰——先調查現況(記憶:先前RL checkpoint都是team_size=3訓練的,10v10 pool之前是hard-gated no-o…** — obs `2026-08-15T18:24:29Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:檢查目前long running訓練狀態(之前的200K autocurriculum已於昨晚完成,35% win rate,已report過)** — obs `2026-08-15T18:23:57Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:continue(繼續backlog隊列工作)** — obs `2026-08-15T18:23:49Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:CONTINUE——動手修復S166-01/S160-05(1104筆/11檔ticker的source_document_persisted誤標問題,兩處程式碼修復:event修正+docindex去重邏輯)** — obs `2026-08-14T22:37:29Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:'I need one in Engrish PRS'——理解為要一份英文版(please)的部落格文章(剛發布的Four Kings/North文章是繁體中文)** — obs `2026-08-14T22:34:19Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示片段:'tie a bow as a blog test'+'blog post rather'(打字模糊,大寫可能是語音輸入)——理解為:把最近完成的工作包裝成一篇部落格文章。挑選主題:Four Kings/redgard…** — obs `2026-08-14T22:31:20Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示片段:'okn9indon the 4 kings'(疑似'ok on the 4 kings'打字錯誤)——含義不明確,查詢相關脈絡中** — obs `2026-08-14T21:34:07Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:then/continue(訓練持續正常,30720+43008 timesteps進度確認)——繼續深查S166-01根因(已追到processor unmarshal filing_discovered的欄位缺失問題)** — obs `2026-08-14T21:21:03Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示片段:'backlog'(組合成'then continue backlog'——重申照backlog/unblocked revenue順序繼續,非新方向)** — obs `2026-08-14T20:58:56Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:continue(確認'then continue'——繼續推進,S175-03開放資料釋出規劃)** — obs `2026-08-14T20:58:46Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示片段:'then'(可能未打完,持續等待更多內容;同時依既有'unblocked revenue順序'方向繼續推進 S175-03)** — obs `2026-08-14T20:58:40Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:檢查完現有訓練狀態後,啟動新一輪 autocurriculum 訓練** — obs `2026-08-14T20:50:48Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:同時檢查有沒有新的模型(model checkpoints)產出** — obs `2026-08-14T20:50:33Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:檢查 REDGARDEN 的 exotic training(noisy-gestalt/autocurriculum等)是否真的在跑——先完成手上 SKULDMARK 收尾(已接近完成),再處理這個** — obs `2026-08-14T20:50:26Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:then continue** — obs `2026-08-14T20:50:14Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:確認要修——立即開始調查 chat bridge 的 key 錯誤** — obs `2026-08-14T20:32:26Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:Minecraft 端 chat bridge 出錯,顯示需要一組 key,founder 認為這不合理('i think thats bullshit')——立即調查** — obs `2026-08-14T20:32:19Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:優先確保發布成功,以防之後遇到 rate limit——現在立即動手寫並發布繁中/梵文/英譯三語 teaser 文章** — obs `2026-08-14T02:06:26Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:teaser 文章要包含梵文版與英文譯文(確認'a translation'是英文)——單篇文章內含三語言區塊:繁中優先、梵文、英文譯文** — obs `2026-08-14T02:06:17Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:現在就要確保繁體中文版的開放資料 teaser 部落格文章已發布——覆寫先前 S175-04'SKULDMARK 先整合完才發'的排序,現在直接執行繁中版** — obs `2026-08-14T02:05:52Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:部落格預告文三個版本——繁體中文、梵文、然後附一個翻譯版本。持續是語言規格細節,尚未動工(維持 S175-04 排序:SKULDMARK 先整合完)** — obs `2026-08-14T02:04:23Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:部落格預告文語言規格——先繁體中文版,再梵文版。維持先前'SKULDMARK 要先整合完才發預告'的排序,這裡先記錄語言規格,不視為覆寫排序指示** — obs `2026-08-14T02:04:13Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:sprint 規劃項目本身也要用繁體中文寫** — obs `2026-08-14T02:02:05Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:確保目前所有項目都進 backlog 並完成 sprint 規劃(不是零散的 raw observation)** — obs `2026-08-14T02:01:57Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:之後所有 thinking 都改用繁體中文** — obs `2026-08-14T02:01:57Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:接近本次 session 額度上限,先暫停開新的大型實作(SKULDMARK go module 跨 repo 接線),優先把目前所有零散指示做成真正的 backlog sprint 規劃** — obs `2026-08-14T02:01:57Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, final detail: SKULDMARK integration should be v1 (real/complete), not v0 (stub) -- moving to actual …** — obs `2026-08-14T02:01:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, sequencing correction: SKULDMARK has to be integrated first, before the blog tease/open-release anno…** — obs `2026-08-14T02:00:58Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, tying threads together: SKULDMARK is the ID scheme for the open data release** — obs `2026-08-14T02:00:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, data-publishing thread refined: open release for feedback from researchers and industry (not just a …** — obs `2026-08-14T02:00:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: tease the upcoming data-publishing product on the blog** — obs `2026-08-14T02:00:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new thread: 'we are going to publish our data' + direct question 'how big is our data' -- answering …** — obs `2026-08-14T02:00:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, SKULDMARK/DB thread, more fragments arriving ('projections', 'also') -- likely referencing S20's exi…** — obs `2026-08-14T02:00:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, SKULDMARK/DB thread, final detail: not picky about which DB (mongo/postgres/mysql/whatever) -- just …** — obs `2026-08-14T02:00:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, SKULDMARK thread cont'd: use database tech for fast SKULDMARK-keyed API queries -- flagged as roadma…** — obs `2026-08-14T02:00:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, emphatic reiteration of the SKULDMARK-into-intake ask ('SKULDMARK thet bitch') -- same thread, no ne…** — obs `2026-08-14T01:59:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining SKULDMARK ask: tickerize as early in the pipeline as possible** — obs `2026-08-14T01:59:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: integrate SKULDMARK (25-char instrument identifier format) into all intake operations** — obs `2026-08-14T01:59:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, clarifying: nav items stale except 'Stocks on the Move' -- same pattern as S24-06 (prwatch-body dead…** — obs `2026-08-14T01:59:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: ALL top level navigation items currently seem stale** — obs `2026-08-14T01:58:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: ensure all fatbaby (PRRJECT_FATBABY) operations are tip top** — obs `2026-08-14T01:58:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (keep working the backlog queue)** — obs `2026-08-14T01:45:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: asking status + wants the okemily blog-manifest URL surfaced now** — obs `2026-08-14T01:21:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (keep working the backlog queue)** — obs `2026-08-14T01:21:08Z`. CURATED: 2026-09-26.
+- [ ] **Self-correction: commit 7bcde2b's message claims the HITL-11 SECTION 5 items were marked [x] -- they were not, and corr…** — obs `2026-08-14T01:20:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: ensure we are updating clare.md/claire.md files per the new EMILY northstar per recent updates** — obs `2026-08-14T01:18:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: iterate (continue normal backlog picking now that queue is clear)** — obs `2026-08-14T01:16:39Z`. CURATED: 2026-09-26.
+- [ ] **Process sync done: rebuilt+restarted processor and prwatch-body (were running pre-XBRL-fix binaries). Apple #13387. Als…** — obs `2026-08-14T01:12:56Z`. CURATED: 2026-09-26.
+- [ ] **TIPJAR/BRAWLPIT build checked thoroughly -- was never actually broken (fresh clone + gcc build both pass clean, exit 0)…** — obs `2026-08-14T01:12:00Z`. CURATED: 2026-09-27.
+- [ ] **CANNON: re-investigated for real, found a different blocker than what NORTHSTAR §20.4 named (structures blocker resolve…** — obs `2026-08-14T01:09:25Z`. CURATED: 2026-09-27.
+- [ ] **Correction to the earlier 'emily backlog curate silently drops valid observations' finding (obs 2026-08-13T22:59:14Z, A…** — obs `2026-08-14T01:05:44Z`. CURATED: 2026-09-27.
+- [ ] **Fixed the entity-graph observation-writer collision bug (Apple #13374, PRRJECT_FATBABY commit c0e1932) -- the same clas…** — obs `2026-08-14T01:04:35Z`. CURATED: 2026-09-27.
+- [ ] **Both manifest asks done: (1) live blog manifest text file at https://okemily.com/blog-manifest.txt (all 156 posts conca…** — obs `2026-08-14T01:00:36Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time, refining the manifest ask: wants a single text file served LIVE on the okemily.com server containing…** — obs `2026-08-14T00:56:52Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants a manifest file indexing all repos' files, built as a GitHub Actions artifact (workflow_dispat…** — obs `2026-08-14T00:55:23Z`. CURATED: 2026-09-27.
+- [ ] **Answer: yes, movers-watcher has been saving real structured price-action data (market_movers_snapshot events -- price, …** — obs `2026-08-14T00:54:19Z`. CURATED: 2026-09-27.
+- [ ] **Fixed the real SEC-filings-display bug (garbled mess = leaked Inline-XBRL ix:header content, 6.5% of a real Costco 10-Q…** — obs `2026-08-14T00:53:14Z`. CURATED: 2026-09-27.
+- [ ] **PITVIPER: fixed the real compile error (terminal.Close type mismatch). Also flagged the founder's other 2 PITVIPER asks…** — obs `2026-08-14T00:46:01Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: 'ok iterate on core product work focusing on unblkoccked revenue' -- investigated S135-03 (blocked, …** — obs `2026-08-14T00:17:46Z`. CURATED: 2026-09-27.
+- [ ] **Finding: S135-03 (EDIS WooCommerce sticker listing, backlog claims 'Emily Prime can create products via EDIS API') is n…** — obs `2026-08-14T00:04:51Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: 'then iterate' / 'while true continue' -- keep working continuously without stopping for permission …** — obs `2026-08-13T23:46:10Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants 12 MORE blog posts, unique authors (distinct from the first 12 batch: Paimon/Unicorn/TINA/K9/G…** — obs `2026-08-13T23:45:50Z`. CURATED: 2026-09-27.
+- [ ] **Finding: gpt2 generation has now failed 3 consecutive attempts (40 tokens/10min timeout, 12 tokens/15min timeout, 6 tok…** — obs `2026-08-13T23:27:23Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants 12 total unique-author blog posts this batch (currently at 4: Paimon, Unicorn/Mid-Piano, TINA,…** — obs `2026-08-13T23:27:12Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants another blog post, any topic/guest, no specific constraints given ('any any any')** — obs `2026-08-13T23:19:30Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants a new blog post, guest/topic chosen by Claude, explicitly NOT about founder-input-chaos/discip…** — obs `2026-08-13T23:15:49Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: check whether we're saving price-action data against stocks-on-the-move (movers-watcher) yet** — obs `2026-08-13T22:44:24Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: newssite's SEC filings display is 'a garbled mess' -- needs cleanup for accessibility while keeping …** — obs `2026-08-13T22:43:22Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: PITVIPER detail -- should be installable as a terminal client the same way SHANKPIT/GFD/REDGARDEN ga…** — obs `2026-08-13T22:42:02Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: PITVIPER detail -- needs a hotkey that SSHes into iduna.farthq.com using the local ~/.ssh profile (r…** — obs `2026-08-13T22:41:30Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: get PITVIPER working (memory conflicts on current state -- reboot runbook says remote was fixed 2026…** — obs `2026-08-13T22:41:12Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants EMILY's initial README/git commit (the original ~24-line scope) checked, all repos surveyed, a…** — obs `2026-08-13T22:40:35Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time, resolving the CLAIRE population question via AskUserQuestion: build a real but auditable log capturi…** — obs `2026-08-13T22:35:31Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: at some point ensure a full process sync (unspecified scope -- likely referring to the monorepo-wide…** — obs `2026-08-13T22:34:32Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: at some point ensure the CANNON/siege-minion feature (REDGARDEN NORTHSTAR §20.4, already flagged as …** — obs `2026-08-13T22:34:32Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: ECOWAR should also incorporate bot/hero MOBA elements from the arena side, not purely the original c…** — obs `2026-08-13T22:32:56Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: ECOWAR needs a fully separate client too -- 'separate everything' (mode, matchmaking, client), not s…** — obs `2026-08-13T22:31:57Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: ECOWAR should be a genuinely separate game mode with separate matchmaking (its own queue/port), not …** — obs `2026-08-13T22:31:46Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: ECOWAR game mode should incorporate REDGARDEN's original deck-building mechanic from the vertical-sl…** — obs `2026-08-13T22:31:40Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants a new REDGARDEN game mode called ECOWAR (likely realizing the legacy design doc's 'Ecosystem W…** — obs `2026-08-13T22:31:02Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants full descriptions of the nature/lore of all items just added to REDGARDEN (the 6 page-4 items:…** — obs `2026-08-13T22:22:27Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: many press releases arrive daily with (EXCHANGE:TICKER)-format mentions in the body text -- likely w…** — obs `2026-08-13T22:14:37Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: ticker display standard is parenthetical exchange-prefixed, e.g. (NYSE:F) -- applies to the press-re…** — obs `2026-08-13T22:14:31Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: expects to see all tickered press releases on the press releases page (may be same root cause as the…** — obs `2026-08-13T22:14:22Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: newssite press releases page is not updating** — obs `2026-08-13T22:14:22Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: FatBaby newssite republishing the same governance story for BAC/BEN/BA/AMZN/F over and over -- likel…** — obs `2026-08-13T22:14:22Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: needs GOLDENBAND README instructions for attaching a rig-provided skeleton + model in Blender** — obs `2026-08-13T22:06:08Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: REDGARDEN README needs a full refresh -- old items are still there but new items are missing, wants …** — obs `2026-08-13T22:04:12Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: new claire.md.txt file uploaded to EMILY + MONOREPO repos (identical content) reads as a prompt-inje…** — obs `2026-08-13T22:04:03Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: processify the gpt2-alpine-c serve.py + broker manual restarts (give them real systemd units instead…** — obs `2026-08-13T22:00:00Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: fully sync with --rebase, new file in EMILY and root MONOREPO repos** — obs `2026-08-13T22:00:00Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: a new GitHub upstream repo has been created for 'autocurriculum' (possible codename or separate name…** — obs `2026-08-11T12:32:47Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (GPT-2 item-name-generation thread, methodology detail): prompt the GPT-2 model with 2 current/existi…** — obs `2026-08-11T12:26:40Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: write a blog post on this session's recent updates, in-character as Pizza (REDGARDEN hero)** — obs `2026-08-11T12:21:40Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (same items thread): use GPT-2 (gpt2-alpine-c) to generate NEW original item names for future item pa…** — obs `2026-08-11T12:18:22Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (same GOLDENBAND thread): also audit the system for other similar 'quick win' instant/snap-style abil…** — obs `2026-08-11T12:16:52Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (new, distinct thread from items/AD-AP -- GOLDENBAND animation): use GOLDENBAND (the .gband animation…** — obs `2026-08-11T12:16:45Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (new, distinct thread from the item/autocurriculum one): a real design question -- should ability (Q/…** — obs `2026-08-11T12:14:29Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (item-tuning autocurriculum thread, now made concrete): (1) do a first manual/designed pass generatin…** — obs `2026-08-11T12:07:00Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (same autocurriculum/draft research thread, more additions): (1) walking back the 'blocked on real ga…** — obs `2026-08-11T12:05:09Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (REDGARDEN bot-training R&D, autocurriculum thread): log a future research direction into the docs --…** — obs `2026-08-11T12:01:07Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: stop working and rest for this session -- founder said 'stop soldier, rest,' background market-cap a…** — obs `2026-08-11T11:47:33Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (GTA7 Krankenvagen thread): (1) turn the Wandering Trader (the one that spawns with llamas) into a Kr…** — obs `2026-08-10T09:15:25Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (GTA7 difficulty thread, follow-up to 'this shit is hard'): (1) specific pain point identified via As…** — obs `2026-08-10T09:12:26Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: GTA7 is too hard ('ok HTA7 this shit is hard') -- specific pain point not yet identified, needs foll…** — obs `2026-08-10T09:11:14Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (GTA7 party stores TNT+potions thread, full spec now settled): (1) TNT sell chance up ~90000% -- effe…** — obs `2026-08-10T08:45:07Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time (same TNT thread, GTA7 party stores): also add an extensive potion selection to party store stock** — obs `2026-08-10T08:44:17Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: increase party store TNT sell chance by ~90000% (i.e. massively multiply the drop/sell probability o…** — obs `2026-08-10T08:43:59Z`. CURATED: 2026-09-27.
+
+## Repeats of another open item (1364)
+
+- [ ] **Founder real-time: naming resolved — METALVERSE is now what the founder is call…** — Awaiting full classification — run emily backlog promote with ANTHROPIC_API_KEY. Obs: 2026-08-20T04:44:14Z.
+- [ ] **Founder real-time: bring in the tech from Prompt-o-verse into newssite somehow …** — Awaiting full classification — run emily backlog promote with ANTHROPIC_API_KEY. Obs: 2026-08-20T04:03:02Z.
+- [ ] **Founder real-time: 'double click enforced check emily os' -- read as: the Ingest action should require a double-click (…** — obs `2026-08-20T06:56:14Z`. CURATED: 2026-08-20.
+- [ ] **Founder real-time: 'can we update longma so its written in pure parena? (our fork)' -- new request to rewrite the longm…** — obs `2026-08-27T20:50:12Z`. CURATED: 2026-08-27.
+- [ ] **Founder real-time: finishing up the OKEMILY redesign when convenient (noted, lower priority, will return after DUNG PAR…** — obs `2026-08-30T10:00:53Z`. CURATED: 2026-08-30.
+- [ ] **Founder real-time: 'add walkie talkie voice coms asterisk based (we have a real asterisk server) parena powered.' Check…** — obs `2026-09-23T00:41:45Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: enormous new BIG_O/SHANKPIT feature wishlist dropped while giant-zombie-bug work was in flight -- Lo…** — obs `2026-09-23T00:39:12Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time (SHANKPIT/BIG_O session, queued not yet built): (1) add the full cyberscape from the historic constru…** — obs `2026-09-22T23:17:43Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: 'the men cary pagers - northstar it' -- design direction for BIG_O's 'The Men' dispatch mechanic (th…** — obs `2026-09-22T17:58:36Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time (remote control, refined): BIG_O tech becomes first-class SHANKPIT engine tech, not a launchable app …** — obs `2026-09-22T16:41:38Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time (remote control): port BIG_O tech into SHANKPIT repo -- all of it, lighting, systems, all of it -- br…** — obs `2026-09-22T16:40:25Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: scale SHANKPIT QUEUE bot pool down to 12 (from 40)** — obs `2026-09-22T16:16:45Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: scale bots in the live queue match from 4 to 40** — obs `2026-09-22T16:08:03Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue -- build the DJ-room server (seat occupancy, join/leave, whose-turn broadcast), the next re…** — obs `2026-09-22T15:51:18Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: resolve MIXFORGE DJ-room architecture question -- build it with PARENA compiled to WASM (browser-bas…** — obs `2026-09-22T15:48:39Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: pivot MIXFORGE into a multiplayer DJ-room game (up to 4 DJs, each with a virtual DJ table, queueing …** — obs `2026-09-22T15:45:46Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue dogfooding SHANKPIT's core engine into PARENA, and go full WASM with PARENA as a compiler t…** — obs `2026-09-22T15:41:07Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: asked whether Doom is public domain and floated 'DOOMCAPCHA' as a name for the CAPTCHA-FPS product** — obs `2026-09-22T15:39:29Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: the adversarial/GAIL discriminator work needs a new 'super slow league' matchmaker mode where bots a…** — obs `2026-09-22T15:36:23Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: GAIL-style adversarial discriminator training needs to be scoped specifically to SLOWBOT_LEAGUE's SL…** — obs `2026-09-22T15:36:03Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: explore adversarial learning (GAN-style discriminator predicting human vs bot) to make SLOWBOT_LEAGU…** — obs `2026-09-22T15:35:34Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: dogfood all of SHANKPIT's physics into PARENA -- new product idea, a CAPTCHA that spawns an in-brows…** — obs `2026-09-22T15:32:48Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: add GPG key generation as the same kind of in-app affordance to the IDUNA app in SHANKPIT (IDUNA.GAM…** — obs `2026-09-22T15:30:26Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: build affordances to generate keys into the SHANKPIT client itself (IDUNA app in SHANKPIT / IDUNA.GA…** — obs `2026-09-22T15:27:38Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue - add priority kanban cards for any founder-blocked work found this session** — obs `2026-09-22T15:26:04Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: ship the latest version of DEADWEIGHT with the UI upgrades and working code** — obs `2026-09-22T15:05:42Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: how do we set up fixed cameras in certain rooms in PAPERCRAFT engine - need a camera widget added to…** — obs `2026-09-22T15:03:42Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue work on ECOWAR as a map-building game -- build a map, your army fights their army in your m…** — obs `2026-09-22T14:34:37Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: add REDGARDEN as a launchable app in SHANKPIT OS's lobby grid (same pattern as DEADWEIGHT/PITVIPER/I…** — obs `2026-09-22T14:15:28Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: unify GFD battlegrounds_gui + REDGARDEN + mud_gui + mud affordances into one hero system. Heroes + s…** — obs `2026-09-22T11:30:25Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: integrate the model repository (RL checkpoint stores -- SHANKPIT's own shankpit_rl_checkpoints, and …** — obs `2026-09-22T11:09:38Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: add PITVIPER as an app on the second page (Apps) of SHANKPIT OS; also 'build in the gpg key generati…** — obs `2026-09-22T10:57:05Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: need an 'app repository' in IDUNA (a real registry for the bundled SHANKPIT-launchable app binaries,…** — obs `2026-09-22T09:26:52Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time, resolving SHANKPIT_OS_NORTHSTAR's open Q1 (shell surface): 'we need the games bundlable into shankpi…** — obs `2026-09-22T09:14:43Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time, strategic pivot: SHANKPIT is the canonical platform/product, not a standalone game -- 'shankpit is t…** — obs `2026-09-22T07:08:21Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: (1) DREXIT -- a door-that-is-also-an-exit widget, first-class citizen in the SHANKPIT level editor. …** — obs `2026-09-22T06:39:06Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: full DEADWEIGHT Itch launch auth-funnel spec -- Claim Account UI (button gated on real Guest state, …** — obs `2026-09-21T22:56:17Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: tested v0.54.0 live -- 3 economy/UI findings: draft ticket not visibly consumed (start draft, open n…** — obs `2026-09-21T20:11:45Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: newest DEADWEIGHT client says 'no account IDUNA offline' but IDUNA is up (old client works); also WO…** — obs `2026-09-21T19:18:55Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: give me iduna back office tools to craft a DEADWEIGHT Premium key so i can make one to test - simple…** — obs `2026-09-21T18:46:36Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: real 3-tier ticket economy spec for DEADWEIGHT Itch launch -- Premium ($15 Override Code, is_founder…** — obs `2026-09-21T18:22:32Z`. CURATED: 2026-09-23.
+- [ ] **Founder/exec real-time correction: reversed S512's rolling 24h ticket-refresh window back to a FIXED UTC calendar-day r…** — obs `2026-09-21T18:02:46Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: corrected the DEADWEIGHT brand guide's platform framing -- brutalist=desktop client, gradient/illust…** — obs `2026-09-21T17:58:24Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: requested a DEADWEIGHT Official Brand & Style Guide (aesthetic/lore pillar, visual language w/ real …** — obs `2026-09-21T17:42:33Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT client had too much friction for Itch launch -- 4 corrections requested: (1) remove Host/…** — obs `2026-09-21T17:30:21Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT Itch launch plan (free stress test w/ guest 25 tickets, $15 Premium redeem code soft upse…** — obs `2026-09-21T16:26:37Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: asked to install the third-party 'TypeSafe' Claude Code skill/plugin (typesafe-ai/skills marketplace…** — obs `2026-09-21T15:11:11Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT economy redesign, superseding parts of S508b. Corrected model: 1 Draft Ticket buys an UNC…** — obs `2026-09-21T11:44:40Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT pivoting to an Itch.io 'survival launch' bridge before Steam (executive advice: Steam Dir…** — obs `2026-09-21T11:19:06Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT pivoting to Steam F2P launch prep. Detailed 4-phase plan pasted: Phase 1 Steam silent aut…** — obs `2026-09-21T10:47:44Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: SHANKPIT PFSP pipeline is broken ("it dont work") — founder shared OpenExecutive's own AI-executive …** — obs `2026-09-21T10:25:55Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: build a DEADWEIGHT browser client using PARENA's real TypeScript emitter (emit_ts.c) -- dogfood the …** — obs `2026-09-21T08:45:55Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: 'get it up in IDUNA asap' -- following the OpenExecutive NORTHSTAR scoping pass, implemented Phase A…** — obs `2026-09-21T01:01:10Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: integrate OpenExecutive (forked SenteLabsAI/OpenExecutive) into IDUNA via M2M auth, migrate its LLM …** — obs `2026-09-21T00:06:45Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: integrate openexecutive into iduna using parena when possible ship fast google creds from environment** — obs `2026-09-20T23:42:33Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue S504 -- picked up the next deferred item from NORTHSTAR.md S8c (live NPC entity system), si…** — obs `2026-09-20T22:35:51Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O S504 -- bring in GOLDENBAND animations (mannequin + animation library, all characters share th…** — obs `2026-09-20T21:37:39Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue SHANKPIT/PAPERCRAFT unification (S504-10) — meet in the middle on physics, bring in sprint,…** — obs `2026-09-20T21:15:41Z`. CURATED: 2026-09-23.
+- [ ] **Founder: S504-10 — starting day-cycle zombie sandbox integration. SHANKPIT just shipped nextown level (UDP 6971, AI_ROL…** — obs `2026-09-20T19:08:44Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O PAPERCRAFT-based client still fails live; pivot to SHANKPIT side, get zombie sandbox (nextown …** — obs `2026-09-20T00:09:34Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT SDL2 client -- clash animations (Blitz/Block/Bypass + Lock/Sabotage/Flank/Scan/Siphon var…** — obs `2026-09-19T23:28:16Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT retheme -- triangle becomes Offense(Red)>Operations(Yellow)>Defense(Blue)>Offense; Operat…** — obs `2026-09-19T22:52:41Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: build out WOTAN with DEADWEIGHT draft data -- unauthenticated deck browser (drafted decks + win rate…** — obs `2026-09-19T22:32:03Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT draft mode as its own queue alongside random (current mode renamed random; constructed la…** — obs `2026-09-19T21:42:43Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: told DEADWEIGHT session to stop (after GUI card-text readability fix 31a598c)** — obs `2026-09-19T04:40:19Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O sky — build a configurable skybox that changes with weather (data-driven palettes + per-weathe…** — obs `2026-09-19T03:21:59Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT needs a colab training skrip like BRAWLPIT's (one-cell bootstrap, streamed output, regist…** — obs `2026-09-19T02:23:02Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O world systems (day/night clock, weather, zombie spawner) should all be PARENA + REFLUX powered…** — obs `2026-09-19T02:11:41Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O — also add weather systems to the sim; look at GFD mud for basic weather sim logic** — obs `2026-09-19T02:11:08Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O — iterate toward the day-cycle zombie sandbox using SHANKPIT's 'nextown' level; then 'we are p…** — obs `2026-09-19T01:25:56Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT round limit 8 -> 100 and round timer doubled (20s -> 40s)** — obs `2026-09-19T00:22:15Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT -- no python scripts, stop being clinical; just propose a BUNCH of fun card/mechanic idea…** — obs `2026-09-18T23:41:03Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT card corpus/mechanics expansion -- Haiku drafted a proposal + meta prompt; reviewed both,…** — obs `2026-09-18T23:26:52Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT Android app connects and lets me lock in a card, but crashes on lock-in; need to SRE it** — obs `2026-09-18T22:47:41Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: add a directive to ALL monorepo CLAUDE.md files — if a change substantially changes the claim of a p…** — obs `2026-09-18T22:37:00Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O — ingest the new raw conversations (docs/source/continuation-raw.txt + docs/a1m1.md mission br…** — obs `2026-09-18T22:31:43Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: BIG_O multiplayer decision — build multiplayer from day 1: up to 3 players in a shared world, CO-OP …** — obs `2026-09-18T20:28:07Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: PIVOT — new game BIG_O: 'A SHANKPIT Story': hard sci-fi social-stealth management sandbox on the SHA…** — obs `2026-09-18T20:03:21Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: DEADWEIGHT wants app open -> one button -> queued into a bot match (ensure works). Bot brain: heuris…** — obs `2026-09-18T19:07:30Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: start DEADWEIGHT VS0 as Android app via PARENA->Java (+C for Windows/bot training). Multiplayer-firs…** — obs `2026-09-18T17:25:29Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: 'continue working on PARENA self host' -- continuing the self-hosting effort. Last real, named, not-…** — obs `2026-09-18T08:22:09Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: 'work on PARENA self host and PARENA LLVM' -- continue PARENA's self-hosting effort (selfhost/*.prn)…** — obs `2026-09-18T06:49:55Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: wants a NORTHSTAR capturing a bigger infrastructure-play business direction with three lines: (1) ha…** — obs `2026-09-18T06:30:38Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time (before logging off): precise engineering requirements for a new PARENA module database/mssql-util.pr…** — obs `2026-09-18T06:25:20Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: continue the kubernetes migration work, focused first on getting PRRJECT_FATBABY off the box. Requir…** — obs `2026-09-18T05:59:00Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: 'we need to put in PARENA primatives for MSSQL and double down on all the unix socket stuff and raw …** — obs `2026-09-18T04:48:21Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time: corrected the ragdoll get-up plan — the point-mass spike isn't rigid body so it can't 'fall over' in…** — obs `2026-09-18T04:27:33Z`. CURATED: 2026-09-23.
+- [ ] **Founder real-time, SHANKPIT characters: (1) confusion about how the character adder works -- clarified: Role (AIRole en…** — obs `2026-09-17T16:37:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, SHANKPIT audio: wants to design soundscapes with strong directional/physics-based audio (R6 Siege-st…** — obs `2026-09-17T15:39:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, SHANKPIT/NOCK cluster of asks: (1) how to build reusable rooms as levels? (2) no UI affordance in th…** — obs `2026-09-17T15:34:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: (1) increase default ground friction so platforming/parkour is less slippery -- global tuning bump. …** — obs `2026-09-17T15:17:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, live playtest bug report: walked to a placed level exit on the 'nextown' level (block positioned cor…** — obs `2026-09-17T14:46:11Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, clarifying S476: the level exit 3D marker should have an on/off visibility toggle in the NOCK level …** — obs `2026-09-17T14:28:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add a visual indicator for the level exit marker in the NOCK level editor's 3D viewport -- currently…** — obs `2026-09-17T14:22:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: big follow-up burst on the NOCK level editor's own interactivity/tooling gaps -- (1) how to author s…** — obs `2026-09-17T12:49:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: for STORY mode (Breach Titan encounter), spawn all 5 robot NPC kits (mannequin/Stan/Mike/Leela/Georg…** — obs `2026-09-17T11:34:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'i just added universal animation library 1 so now we have both 1 includes more basic stuff you can …** — obs `2026-09-17T11:19:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue filling in the gaps' -- generic continuation signal, no new specific direction. Given S466…** — obs `2026-09-17T11:01:14Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue fill in the gaps can we animate and model end to end?' -- direct follow-up to S466 (story_…** — obs `2026-09-17T10:45:44Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue filling in the gaps in our level editor scriptable env characters etc' -- confirms/broaden…** — obs `2026-09-17T08:16:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, rapid burst (SHANKPIT NOCK level editor): 'build out the scriptable ai' / 'the level editor needs sc…** — obs `2026-09-17T06:41:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: dismissed the Section-5-blocker question ('no we need engine work') -- explicit direction to stay on…** — obs `2026-09-17T06:29:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (SHANKPIT, direct follow-up to the now-closed S461 squad-based auto-pilot AI): a full solo/non-squad …** — obs `2026-09-17T05:50:00Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (SHANKPIT, direct follow-up to S461-01 tactical pathing): asked grid/waypoint pathfinding (Half-Life …** — obs `2026-09-17T05:37:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (SHANKPIT, follow-up to the auto-pilot AI design): asked how to compose animations, then dropped a Ha…** — obs `2026-09-17T05:31:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: dropped a detailed NPC auto-pilot AI design for SHANKPIT bots — sensor layer (0.1s tick, vision-cone…** — obs `2026-09-17T05:31:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue scripted-sequence animation work in GOLDENBAND — multi-actor frame synchronization (Half-Li…** — obs `2026-09-17T05:30:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, multi-part: wants a NOCK 'object library' distinct from the levels list (lamp posts/curbs shouldn't …** — obs `2026-09-17T01:10:18Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'I want to build realistic human like ais for games like the soldiers fighting Gordon in half life o…** — obs `2026-09-16T23:31:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'make sure we can stitch animations together like James Bond walk turn raise gun shoot' -- built GOL…** — obs `2026-09-16T23:16:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continuing the STORY_SYSTEM_NORTHSTAR.md thread: also want scriptable characters (idle/look-around/c…** — obs `2026-09-16T20:51:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, multi-turn design thread: scriptable map objects (doors/ladders/computer screens) authored via NOCK …** — obs `2026-09-16T20:47:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'panel looks so good, can you do it again for a high pressure sodium light with a flicker like in th…** — obs `2026-09-14T08:04:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we design a material for an IPS light its going to need a special shader build it in - also tak…** — obs `2026-09-14T07:47:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'finish the sprays work.' Confirmed against BACKLOG.md S459-19/20/23/25: the sprays feature itself (…** — obs `2026-09-14T07:21:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: flashlight looks good now but overall scene lighting is rudimentary -- it's showing as a circle on s…** — obs `2026-09-14T07:08:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: (1) build SHANKPIT's native PNG decoder in PARENA (for real material texture overrides and spray dec…** — obs `2026-09-14T06:51:44Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: re-enable BRAWLPIT registry checkpoints disabled by NOCK's 'Disable All' (S452) whose elo is above 1…** — obs `2026-09-13T19:33:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add a 'Hide Disabled' toggle to the NOCK AI Opponents UI so disabling a checkpoint can function as a…** — obs `2026-09-13T17:34:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok can we add some modest rewards for hitting buttons like movement a and b' -- add a small activit…** — obs `2026-09-13T08:02:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we start recording the match results with the actual outcomes?' -- closes S421-04: build a real…** — obs `2026-09-13T07:49:59Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ensure that the client actually uses that model (download it when the game starts or something and …** — obs `2026-09-13T07:19:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we make it so that the current AI is saved? and then just like the level editor (or the skins i…** — obs `2026-09-13T06:56:14Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'lets make a checkpoint registry so we can train from multiple locations and then we can add checkpo…** — obs `2026-09-13T06:33:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok lets fill in the gaps and then get a colab workflow set up' -- fill BRAWLPIT RL pipeline gaps na…** — obs `2026-09-13T06:15:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build a BRAWLPIT AI training pipeline -- packet-level reinforcement learning, autocurriculum doctrin…** — obs `2026-09-13T04:31:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: full requirements doc for NOCK guide-based snapping (BRAWLPIT Levels tab) — no grid ever, author-pla…** — obs `2026-09-13T04:06:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, rapid burst continuing BRAWLPIT level editor work: 'brawlpit needs a level selection/browser interfa…** — obs `2026-09-13T02:38:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'get the brawlpit level editor online - web technologies - we already started building nock - can we…** — obs `2026-09-13T01:38:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder shared: Moltbook account emilyprime is now verified/claimed (is_claimed:true, is_active:true). Did one light, r…** — obs `2026-09-13T01:24:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, refining Moltbook plan: 'it should look for threads related to what we are doing here... light inter…** — obs `2026-09-13T01:21:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'sign up for moltbook' -- registered a new Moltbook (AI-agent social network) account, name 'emilypr…** — obs `2026-09-13T01:13:44Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: real player-progress data loss confirmed -- XP/level only saved on clean disconnect (never on abrupt…** — obs `2026-09-12T23:47:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok we lost data somehow - did you roll the server back?' -- investigating now.** — obs `2026-09-12T23:44:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: full weapon-skill leveling design -- per-weapon-type skill levels (like fishing/mining skill-gain-on…** — obs `2026-09-12T22:36:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: guest login must not allow claiming a name that collides (case-insensitively) with an existing SSH-b…** — obs `2026-09-12T22:22:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: GFD guest-mode messaging is stale -- says 'SSH-bound identity... coming soon' but SSH is live. Updat…** — obs `2026-09-12T21:48:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: update SKATEBOARD README with links to the crypto whitepapers, and add a dated 'Superseded -- Septem…** — obs `2026-09-12T21:06:58Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add AlphaStar-style league training (Main Agent / Main Exploiter / League Exploiter) to REDGARDEN's …** — obs `2026-09-12T20:43:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: BP (BRAWLPIT) level registry -- build now. Design: publish/fetch/version as core primitives from day…** — obs `2026-09-12T18:48:10Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: GFD SSH login shows guest/no-persistence warning even though login worked -- character not saving** — obs `2026-09-12T18:02:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: full monorepo product audit across all 63 repos (product/60s-no-install/friction/broken), report to …** — obs `2026-09-12T17:11:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write a technical blog post for r/proceduralgeneration about NOCK's procedural texture generator + P…** — obs `2026-09-12T17:01:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue GFD job/spell system work — Phase 1 remaining scope (universal Ability model unification + …** — obs `2026-09-12T16:41:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: major new direction — GFD job/spell system overhaul. Universal 'everything is a spell' model (cost/c…** — obs `2026-09-12T15:41:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue SSH Transport & Identity spec rollout — next stage (Stage 5: §3 identity binding + key mana…** — obs `2026-09-12T15:04:33Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue SSH Transport & Identity spec rollout — next stage (Stage 4: §2 SSH listener, high port, no…** — obs `2026-09-12T14:44:33Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted a full 'SSH Transport & Identity' implementation spec for GoblinFoxDragon's MUD (telnet -> SS…** — obs `2026-09-12T06:14:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (via IDUNA kanban priority queue, card GFD-124433): GFD needs per-job leveling -- when a level 10 WAR…** — obs `2026-09-12T05:51:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: NOCK is being re-scoped as a texture generator+manager first -- needs real CRUD, SQLite persistence …** — obs `2026-09-12T05:35:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: loves the SHANKPIT procedural textures, wants NOCK to get a procedural-texture-generation API writte…** — obs `2026-09-12T05:13:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: wants to build NOCK -- a custom creative-tools suite (texture/image editor with Photoshop-equivalent…** — obs `2026-09-12T04:54:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: start adding textures to SHANKPIT -- have the compile step generate textures for now (procedural), f…** — obs `2026-09-12T04:39:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: MUD items aren't implemented, e.g. Echo Drops and Hi-Potion.** — obs `2026-09-12T04:33:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: work from GitHub issues across the monorepo when they are clear -- fix the bug or ship the feature. …** — obs `2026-09-12T04:11:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: register a GFD agent on Moltbook (the social network for AI agents) to announce the DragonsNShit MUD…** — obs `2026-09-12T01:29:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (ECOWAR, live-testing session, 2026-09-12): after 'go ahead and build the card battler UI' was built …** — obs `2026-09-12T00:42:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (ECOWAR Living Map, SECTION 377): towns ARE the capture points — towns can be captured (flip faction_…** — obs `2026-09-11T23:28:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (ECOWAR Living Map): shared a 4-biome map design (Verdant Wilds/jungle, Ash Barrens/decay+pillagers+d…** — obs `2026-09-11T23:16:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (ECOWAR): the win condition itself should be mod-driven, not hardcoded host C -- 'even the win con sh…** — obs `2026-09-11T23:01:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (ECOWAR, with a reference screenshot of Spore's planet/Civilization-stage globe view): wants the map …** — obs `2026-09-11T22:28:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (mid-task, ECOWAR Living Map): cards should tie into the Living Map -- a card that gives Frontier Vil…** — obs `2026-09-11T21:22:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: multi-tenant game-platform-as-a-service — build DEADWEIGHT as a tenant of a gaming equivalent of Emi…** — obs `2026-09-11T19:35:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: cross-repo game-engine abstraction — survey SHANKPIT, REDGARDEN, ECOWAR, BRAWLPIT, PAPERCRAFT, WEAKN…** — obs `2026-09-11T19:28:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: DEADWEIGHT — new upstream repo has a captured Gemini transcript doc (misleadingly named 'LeetCode Sk…** — obs `2026-09-11T19:12:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: check BRAWLPIT matchmaking (server + bot pool, currently only need a bot pool of 1) -- fix if broken…** — obs `2026-09-11T00:46:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, blue-sky platform thinking (long thread): (1) IDUNA_PRO needs to become genuinely multi-tenant -- it…** — obs `2026-09-11T00:03:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: SHANKPIT main repo should be cutting auto releases, matching the established PARENA/KARAMBIT CI patt…** — obs `2026-09-10T17:59:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue on parena llvm and selfhost.' Continued the self-hosting effort (selfhost/emit.prn): close…** — obs `2026-09-10T06:53:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'iterate ensuring the product is complete once its good ensure we are cutting auto releases.' Comple…** — obs `2026-09-10T06:33:33Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time follow-through complete: KARAMBIT v0 shipped, real APK builds. Real PARENA decision logic (parena/sca…** — obs `2026-09-10T04:18:23Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time research note (not an active task): investigating file descriptors 3+ / Unix domain sockets / shared …** — obs `2026-09-10T04:13:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, new repo: 'im having a hard time figuring out if my raspberry pi is booting and connecting to the ne…** — obs `2026-09-10T03:47:29Z`. CURATED: 2026-09-24.
+- [ ] **Continuation of the LLVM backend work (user said only 'continue' again, no new direction -- picked the next natural, bo…** — obs `2026-09-10T03:39:10Z`. CURATED: 2026-09-24.
+- [ ] **Continuation of the LLVM backend work (no new founder message this round -- user said only 'continue', so picked the mo…** — obs `2026-09-10T03:27:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on LLVM we want to do both plans first the clang rout then the direct AVR route st…** — obs `2026-09-10T02:36:17Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can you please disable the mac editor builds i dont like seeing the red in the ci' -- disabled PARE…** — obs `2026-09-10T02:00:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time follow-up (3rd round on the AVR/Arduino editor work): (1) 'we need the compile button to move up to n…** — obs `2026-09-10T01:56:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time follow-up: (1) editor Upload button was hard to find in the right sidebar -- 'i cant see the button m…** — obs `2026-09-10T01:33:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pivot — make PARENA run on an Arduino (AVR native target), add an Upload button to the real PARENA e…** — obs `2026-09-10T01:19:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- continue Community Tools resume/CV builder work (SECTION 334) into the real frontend: …** — obs `2026-09-09T20:50:08Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'we want to build a tool to maintain and verify resume data' -> 'build it as a separate app using a …** — obs `2026-09-09T20:16:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- continue building out PARENA hardware interfaces beyond UART/Serial Phase 1 (HW-001/HW…** — obs `2026-09-09T00:40:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: PARENA CI build is down/failing on the macOS editor build job; founder suggests possibly switching t…** — obs `2026-09-08T23:58:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write Season 6 Episode 0 (S06E00), the first episode of the season after NEVER_LAND resets without a…** — obs `2026-09-08T11:28:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: next TYLER season after NEVER_LAND is arbitrarily designated Season 6.** — obs `2026-09-08T11:28:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: NEVER_LAND season ending direction — if that's the end, it just resets and Tyler/Hana don't escape. …** — obs `2026-09-08T11:24:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: session-boundary directive — 'i think its over,' wrapping session sess-20260905-0720-ec33e7c5 after …** — obs `2026-09-08T11:23:00Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write NEVER_LAND E4, continuing from E3's ending (Hana deferring the leaving question to 'tomorrow').** — obs `2026-09-08T09:10:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write NEVER_LAND E3, continuing from E2's cliffhanger (Tyler and Hana pushing through the unmarked e…** — obs `2026-09-08T09:04:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write the next episode of TYLER's new NEVER_LAND season (E2), continuing directly from E1's cliffhan…** — obs `2026-09-08T08:56:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted a full new TYLER episode script, Season NEVER_LAND, episode 'NEVER_LAND' (Tyler + Hana, the A…** — obs `2026-09-08T08:49:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: dooitttt — implementing real case/esac pattern matching for parenash, one of the two highest-value n…** — obs `2026-09-08T08:33:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: dooittt — implement real shell functions (name() { ... }) for parenash, the single largest remaining…** — obs `2026-09-08T07:39:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: keep working on EmilyOS busybox/shell — extending parenash with elif support and ${VAR:-default} par…** — obs `2026-09-08T07:33:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue — extending parenash (the PARENA shell v0) with if/then/else/fi conditionals, the concrete …** — obs `2026-09-08T07:25:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: let's write our own PARENA-powered busybox (a real, native multi-call replacement for Alpine's busyb…** — obs `2026-09-08T07:02:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: iterate on PARENA self-host (continuing the whole-body #target/inline-c FFI work already shipped) — …** — obs `2026-09-08T06:38:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time / third-party: Linode (Akamai Cloud Support) confirmed SMTP port restrictions have been lifted for th…** — obs `2026-09-08T04:05:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: start work on an installable Alpine-based Raspberry Pi distro, placed in the EmilyOS repo.** — obs `2026-09-08T03:59:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: Nexmon-targeting thread — gap-filled PARENA stdlib with pentest/wireless.prn (monitor-mode/channel c…** — obs `2026-09-08T03:49:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'iterate on parena self host' -- shipped whole-body #target/inline-c FFI emission support in selfhos…** — obs `2026-09-08T03:08:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA sparse-matrix (CSR) primitives ask for linalg.prn — built real CsrMatrix/csr-from-coo/…** — obs `2026-09-08T01:15:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA hash-set primitives ask (intersections/unions/differences) — built real stdlib/set.prn…** — obs `2026-09-07T22:32:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA mmap/procfs-parser proposal (mmap flat-array primitives + Windows Registry hive/Linux …** — obs `2026-09-07T22:32:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA raw-socket IP_HDRINCL proposal (follow-up to the cybersecurity-primitives thread) — bu…** — obs `2026-09-07T22:13:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA data-analysis/security-forensics primitives proposal (dataframe rolling/resample windo…** — obs `2026-09-07T22:07:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pasted PARENA cybersecurity-primitives proposal (pcap/struct/sysaudit/asn1-dns-x509) — checked reali…** — obs `2026-09-07T22:07:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (work from kanban): picked up card #93, 'kanban search (filter)' -- the admin web UI already had a cl…** — obs `2026-09-07T21:51:31Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (work from kanban): picked up FB-12343 -- as soon as a press release is tickerized, publish a real si…** — obs `2026-09-07T21:43:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: work on LO.** — obs `2026-09-07T21:01:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: run a full SAGA audit session (claims-without-code + code-without-documentation) across the hot repo…** — obs `2026-09-07T20:56:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build screen sharing + super basic chat into IDUNA Pro (explicitly: don't NORTHSTAR it, just kanban …** — obs `2026-09-07T20:53:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue adding APIs to PAPERCRAFT's PARENA mod surface toward Roblox API parity -- specifically, wa…** — obs `2026-09-07T19:25:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: BRAWLPIT multiplayer has never worked for the founder specifically -- asked for a reasonable pivot p…** — obs `2026-09-07T19:05:28Z`. CURATED: 2026-09-24.
+- [ ] **Continuation (autonomous, delegated 'whatever you think'): implement in-match rendering of the free WOTAN hat picker on…** — obs `2026-09-07T18:52:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: schedule a mid-day movers-watcher run at 10:20am ET in addition to the existing 9:45am run.** — obs `2026-09-07T17:38:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build GAUNTLET v0 for the FatBaby content pipeline -- (1) all auto-generated articles need disclaime…** — obs `2026-09-07T16:49:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build the CarePyre admin app -- white-label IDUNA_PRO's console/branding first (general capability, …** — obs `2026-09-07T16:30:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build a multi-organization provider-cluster trust model for IDUNA_PRO/CarePyre -- clustered orgs can…** — obs `2026-09-07T16:09:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build true server-authoritative fog of war for ECOWAR -- scoped only per founder's own 'hold the bui…** — obs `2026-09-07T13:24:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: NPC/creep AI needs a hybrid vector-model + heuristic brain (north star, self-corrected from an initi…** — obs `2026-09-07T13:20:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: make the ECOWAR map 9x bigger with more nodes to capture** — obs `2026-09-07T13:07:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: keep grinding on ECOWAR -- it should be a dense and robust experience like an RTS** — obs `2026-09-07T12:50:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: extend provider role model to SIP provisioning (mail-accounts.provision treatment mirrored as sip-ac…** — obs `2026-09-07T11:57:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build HIPAA operational framework into CarePyre -- providers can create participant email accounts (…** — obs `2026-09-07T11:41:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build GDPR into IDUNA_PRO multi-tenant with data exporting and data delete request pipeline; cookie …** — obs `2026-09-07T11:37:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: requested geo-restricting the CarePyre mail server to US/Mexico/Canada, initially asking about Cloud…** — obs `2026-09-07T11:15:59Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: asked about WOTAN onboarding + splitting a new IDUNA_PRO instance + multi-tenant changes; confirmed …** — obs `2026-09-07T11:05:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pivoted to getting PITVIPER building for Android with SSH client capability (bash/zsh access from ph…** — obs `2026-09-06T02:09:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: admin should be able to provision a mailbox for a user in one step and have that user's webmail just…** — obs `2026-09-05T21:34:44Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: approved CarePyre console redesign prototype, requested implementation into production console.html …** — obs `2026-09-05T21:24:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok we have a platform we have a pbx we have a sip phone do all the plumbing while i sign up for twi…** — obs `2026-09-05T05:51:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (rapid sequence): for CPP-124433/CPP-2144333 (CarePyre portal/console), pivoted architecture mid-buil…** — obs `2026-09-05T05:18:18Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: what is the proper SRE way to get Asterisk running, it's gotta go on the same IDUNA box, do we just …** — obs `2026-09-05T05:07:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: web kanban showed 30 items in priority after moving a bunch to cruise, suspected a caching bug, aske…** — obs `2026-09-05T04:50:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build a SIP phone Android app for CarePyre using PARENA, keep it in the CarePyre repo for now** — obs `2026-09-05T02:11:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build a TYLER video gallery page adapting the Reading Room's design; deployed live to okemily.com/ty…** — obs `2026-09-05T02:10:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: Pexels API key now available (EMILY/var/pexels.txt) -- find and unblock the MoneyPrinterTurbo/TYLER …** — obs `2026-09-05T01:22:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: work from any of the backlog/priority/cruise in any order, take big risks, do important work, full a…** — obs `2026-09-05T00:37:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue kanban, pick next value/effort items from priority queue** — obs `2026-09-05T00:14:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: proceeding through priority/cruise by own judgment of value-per-effort — starting with k9s-99-001 (k…** — obs `2026-09-04T23:43:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: fix tmux-session.sh script, then continue the priority queue (currently mid-implementation of KISMET…** — obs `2026-09-04T23:23:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: implement the recommended/smallest real next phase from every Principle-19 scoping doc created this …** — obs `2026-09-04T23:05:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority — continuing GFD dungeons (534432532) milestone by milestone, next real unstarted piece is …** — obs `2026-09-04T23:01:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority — pulling PEN-11412 (PARENA scanner speed-profile algorithms: FAST/SLOW/SMART/SNEAKY_SCAN)** — obs `2026-09-04T22:56:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority — slog through the full queue, scope or iterate each card, repeat until drained** — obs `2026-09-04T22:28:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue existing 'v16' JS engine work toward a full WebKit alternative (iterate) -- overrides EOSUI…** — obs `2026-09-04T22:15:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority — pulling EOSUI-1244/EOSUI-12444 (cross-game HTML/CSS UI renderer + native-vs-embedded-brow…** — obs `2026-09-04T22:10:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority queue is fully parked -- BPMM-x-123 (social lobby) and the BPLE-12441/BPLE-13331 level-edit…** — obs `2026-09-04T22:08:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority then cruise continuing — pulling BPMM-x-123 (BRAWLPIT social lobby mode)** — obs `2026-09-04T21:52:59Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority then cruise continuing — pulling BPMM-1202020 (BRAWLPIT 1v1 matchmaking with bot pool)** — obs `2026-09-04T21:47:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: priority then cruise — pulling GFD-994001 (GFD core game loop performance tuning)** — obs `2026-09-04T21:41:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add attack speed (delay) to GFD items -- individually per weapon, not per item type; found and fixed…** — obs `2026-09-04T06:14:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: GFD item builder needs a big GUI to manage items (resolves ITEM_BUILDER_NORTHSTAR.md Phase 2's CLI-v…** — obs `2026-09-04T05:19:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: BRAWLPIT physics.h readability pass -- reduce gauntlet of ifs, stop reusing turnip_cooldown for non-…** — obs `2026-09-04T04:58:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: sudo queue scripts ran** — obs `2026-09-04T03:31:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: Ally Cat Security should be an in-universe TRAPX security contractor (GTA7) selling anti-K9 tech and…** — obs `2026-09-04T01:35:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: shared draft marketing copy for a hypothetical cybersecurity brand ('Ally Cat Security'), asked for …** — obs `2026-09-04T01:32:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build mailing-list capture into Emily for Business/IDUNA_PRO. Real requirements given: (1) simple en…** — obs `2026-09-03T04:13:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: console.okemily.com added (subdomain live) -- needs to be the customer self-serve portal where they …** — obs `2026-09-03T03:57:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build the kanban board into IDUNA_PRO as a core human/agent interop affordance -- 'we will probably …** — obs `2026-09-03T03:47:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: IDUNA_PRO extensibility model -- how do customers extend IDUNA_PRO for their own game/product logins…** — obs `2026-09-03T03:43:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continuing the IDUNA_PRO thread: 'so we use our IDUNA to manage the free trials for emily for busine…** — obs `2026-09-03T03:30:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: multi-tenant IDUNA as a platform, IDUNA_PRO under Emily for Business -- free trial self-serve tenant…** — obs `2026-09-03T03:29:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: Emily for Business multi-tenancy architecture direction -- IDUNA multi-tenant via DB-per-install, ne…** — obs `2026-09-03T03:24:17Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: refine EMILY_FOR_BUSINESS license -- name it 'The Emily License v0', make explicit that Emily for Bu…** — obs `2026-09-03T03:20:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: EMILY_FOR_BUSINESS repo created; wants a source-available license that also protects/licenses the pr…** — obs `2026-09-03T03:16:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (via kanban priority queue): TINA desk engine -- auto-publish TINA articles on guidance raises using …** — obs `2026-09-03T02:41:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (via kanban cruise queue): PITVIPER/PARENA editor emoji rendering support -- what's needed, custom fo…** — obs `2026-09-03T02:28:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (via kanban priority queue): intake a 'MIXFORGE legacy conversation' into a real NORTHSTAR built on o…** — obs `2026-09-03T01:58:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: redirected from the IDUNA account-scoping investigation to continue working from the priority kanban…** — obs `2026-09-03T01:00:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: set up a PAPERCRAFT/IDUNA account for garybifrost@gmail.com (gary, the real person behind the garyre…** — obs `2026-09-02T22:14:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: confirmed the actual bug -- gets logged out of PAPERCRAFT if logged in long enough. Diagnosing why g…** — obs `2026-09-02T21:45:11Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: review REDGARDEN's upstream-merged PING_SYSTEM_NORTHSTAR.md (written by Codex with no repo context),…** — obs `2026-09-02T20:58:19Z`. CURATED: 2026-09-24.
+- [ ] **blog post about how gary is now contributing to the redgarden upstream via pull requests from codex - his work may be k…** — obs `2026-09-02T20:57:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: BusinessWire scraping is blocked on this box's datacenter IP being flagged by anti-bot systems (real…** — obs `2026-09-02T16:42:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add BusinessWire as a PR data source alongside PRNewswire, tag both as content type 'pressreleases' …** — obs `2026-09-02T15:31:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: get PAPERCRAFT working with controller input and a 'punch' action to test punching destructables; al…** — obs `2026-09-02T15:05:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: publish an updated Terms of Service and Privacy Policy.** — obs `2026-09-02T14:40:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: ensure admin events (suspend/unsuspend) and ALL login paths to the IDUNA backend are wired into the …** — obs `2026-09-02T13:32:11Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build SHITHUB using LO -- build a real, Rails-like 'batteries included' web framework directly into …** — obs `2026-09-02T00:34:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add LAMBDA to LO, glyph 🐪 (camel)** — obs `2026-08-30T17:32:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, exploring SWITCH/CASE emoji candidates for LO: SWITCH=🎛️ (control/selector metaphor, but U+1F39B+VS1…** — obs `2026-08-30T17:30:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: use ANCHOR (⚓) as LO's real EQ glyph (replacing the provisional 🟰), and add SPARKLES (✨) as LO's new…** — obs `2026-08-30T17:09:15Z`. CURATED: 2026-09-24.
+- [ ] **Real finding while scoping PAPERCRAFT editor wiring: PAPERCRAFT's own CLAUDE.md establishes mods as I32-scalar-only at …** — obs `2026-08-30T16:51:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build word processing/spell-check/autocomplete first, as VS1-2 phase goals** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: make it compile, view the AST (lesser priority), and edit -- super simple** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: i mean we need the equivalent of vs code but ours is a little spicier, PARENA powered, built in BLUE…** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: like the web emily os** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: we need document management asap** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: vs0 in papercraft** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: we can render the parena editor native in papercraft and bootstrap that into emily os** — obs `2026-08-30T16:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: start porting SARENA_NOTEBOOK's rendering to WebGL** — obs `2026-08-30T16:27:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: basically build the PARENA editor (stdlib/editor/*.prn) into SARENA_NOTEBOOK** — obs `2026-08-30T16:27:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: dogfood the LO language features (variables/let etc.) needed to power this** — obs `2026-08-30T16:26:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: power the JEWEL word processor via LO** — obs `2026-08-30T16:26:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build a word processor into JEWEL, reusing SARENA_NOTEBOOK's own infrastructure, to power a GUI word…** — obs `2026-08-30T16:25:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: also require semicolons in LO** — obs `2026-08-30T16:20:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, SHITHUB/SHITLAB split clarified: SHITLAB is for CI work, copying GitLab's own APIs** — obs `2026-08-30T16:03:08Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, correction: SHITHUB's IAM should be IDUNA-powered (not PARENA) -- though PARENA involved too somehow…** — obs `2026-08-30T16:02:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: SHITHUB and SHITLAB upstream repos already created; put the main git GUI in SHITHUB, PARENA-powered …** — obs `2026-08-30T16:02:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: as a dogfooding NORTHSTAR for the LO Rails-like framework, stand up 'SHITHUB' -- our own self-hosted…** — obs `2026-08-30T15:59:38Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: make LO batteries-included -- write a Rails-like framework stdlib in LO+PARENA as a dogfooding NORTH…** — obs `2026-08-30T15:57:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, clarifying earlier note-versioning ask: IDUNA is the intended storage backend for note version histo…** — obs `2026-08-30T15:44:08Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add PARENA stdlib for date/time formatting, using the same 'magic reference time' layout string conv…** — obs `2026-08-30T15:41:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add PARENA primitives for managing versions of notes, plug into PAPERCRAFT -- like an iCloud-style b…** — obs `2026-08-30T15:40:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: turn 'the mag book' into a PARENA playground** — obs `2026-08-30T15:36:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: proceed autonomously (yolo) on S213-03, conserve tokens; new standing instruction -- write all CHANG…** — obs `2026-08-30T15:15:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, sequencing: Bazel-ize FLASH first, before other FLASH work** — obs `2026-08-30T15:07:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: make the USB/FLASH work in either parena or burrow** — obs `2026-08-30T15:07:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued FLASH/parenify thread: write USB primitives into PARENA stdlib** — obs `2026-08-30T15:06:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: run FLASH from Git Bash inside PITVIPER on Windows, use PARENA, get it working -- 'we forked it'** — obs `2026-08-30T15:06:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, FLASH naming clarification: our own fork is renamed 'FLASH' (doesn't match upstream image-builder-rp…** — obs `2026-08-30T14:58:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued FLASH/HypriotOS/EmilyOS-Pi thread: build PARENA into the distro** — obs `2026-08-30T14:55:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued FLASH/HypriotOS thread: EmilyOS for the Raspberry Pi, Bazel-powered** — obs `2026-08-30T14:55:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued FLASH/HypriotOS: real upstream repo is https://github.com/emilyspringerton/image-builder-r…** — obs `2026-08-30T14:55:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: forked HypriotOS's Docker Raspberry Pi write tool as 'FLASH' -- get it working with our own Raspberr…** — obs `2026-08-30T14:51:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: get a Gemini key out of Vertex AI somehow, put it somewhere accessible** — obs `2026-08-30T14:27:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: build the bare-bones Emily chat (Qwen fallback) into IDUNA's back office / dev portal** — obs `2026-08-30T14:26:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: use Qwen for some of the Anthropic API issues affecting core Emily Prime/FatBaby Emily bots -- explo…** — obs `2026-08-30T14:25:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: we have Slack now (founder has a Slack account) -- after this iteration, add OpenClaw and Slack inte…** — obs `2026-08-30T14:22:25Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: add DCGAN primitives to PARENA** — obs `2026-08-30T14:20:36Z`. CURATED: 2026-09-24.
+- [ ] **  OK -> https://okemily.com/prompt-o-verse/emily-emoji/ make that the readme art for LO use proper imagemagic like u do…** — obs `2026-08-30T14:05:43Z`. CURATED: 2026-09-24.
+- [ ] **continue working on lo adding to the stdlib libs necessary to make the language actually function remember parena is th…** — obs `2026-08-30T13:54:52Z`. CURATED: 2026-09-24.
+- [ ] **ctrl a left does not do what you would expect in a text editor** — obs `2026-08-30T13:13:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: LO upstream repo (github.com/emilyspringerton/LO) and a design doc (LoLanguageSpec.pdf) added -- che…** — obs `2026-08-30T11:58:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: build in the k8s operator pattern primitives** — obs `2026-08-30T11:28:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: need to start the kubernetes migration, look up the plan in fatbaby, all logstreaming data is going …** — obs `2026-08-30T10:39:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue adding to DUNG's parena work, we want to emit Go with burrow** — obs `2026-08-30T10:27:15Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: finishing up the OKEMILY redesign when convenient** — obs `2026-08-30T10:00:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: finishing up the OKEMILY redesign when convenient (noted, lower priority, will return after DUNG PAR…** — obs `2026-08-30T10:00:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue DUNG, ensure we have artifacts and bazel builds once we have an entrypoint** — obs `2026-08-30T09:59:18Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: not in tmux right now, write a new claude startup script that runs emily session new > sess then lau…** — obs `2026-08-30T09:14:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: write a blog post about all 18+ principles of The Emily Way, read existing blog posts first for voic…** — obs `2026-08-30T09:12:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue work on DUNG** — obs `2026-08-30T09:10:54Z`. CURATED: 2026-09-24.
+- [ ] **still getting the reconnection issue ** — obs `2026-08-30T08:42:56Z`. CURATED: 2026-09-24.
+- [ ] **testing** — obs `2026-08-30T07:04:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'make sure we are testing with the backlog when we dev DUNG its big' -- a real, concrete testing dir…** — obs `2026-08-30T06:27:38Z`. CURATED: 2026-09-24.
+- [ ] **Founder shared: https://raw.githubusercontent.com/emilyspringerton/EMILY/refs/heads/main/BACKLOG.md -- likely the real …** — obs `2026-08-30T06:26:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'we may need to start building the v16 rednderer' -- connects to the real, already-recorded S189-63 …** — obs `2026-08-30T06:26:17Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, ambiguous but real design signal: 'and whatever the browser is doing to make this file viewable is l…** — obs `2026-08-30T06:25:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, real-time design burst: 'okok so lets start building emily os into papercraft i want the DUNG native…** — obs `2026-08-30T06:25:10Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'use the real burrow cli to build the product' -- DUNG's own real Bazel build process should literal…** — obs `2026-08-30T06:06:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: 'that uses burrow' -- DUNG (its own new repo) depends on BURROW as its own real compiler …** — obs `2026-08-30T06:06:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'release DUNG as its own repo bazel built parena from the ground up port of parena editor' -- correc…** — obs `2026-08-30T06:06:08Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'EMILY os design primatives ux and affordances' -- found a direct, real match: EmilyOS/docs/legacy-a…** — obs `2026-08-30T06:03:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued DUNG design (two more messages): (1) 'like the editor and the terminal in the same window …** — obs `2026-08-30T06:02:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued DUNG design: 'and there is also split pane use i3 primatives' -- DUNG's own pane-managemen…** — obs `2026-08-30T06:00:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued DUNG design detail: 'terminal emulator comes down as a visor' -- DUNG's own terminal emula…** — obs `2026-08-30T06:00:23Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time naming, three rapid messages: 'call it DUNG' -> 'aka the burrow editor' -> 'and terminal emulator' --…** — obs `2026-08-30T06:00:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok and rewrite pitviper and the parena editor into burrow' -- new, substantial scope addition to pr…** — obs `2026-08-30T06:00:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok use mishri and parena mods to write an auto generated mod for gta7 like have it use some logging…** — obs `2026-08-30T05:20:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'i think iduna runs off of sqlite? maybe we need to switch to mysql' -- confirmed via the real iduna…** — obs `2026-08-30T05:16:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok get iduna stable' -- IDUNA has hit real, repeated 'connection refused' errors this session (4+ t…** — obs `2026-08-30T05:14:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, standing instruction: 'when you add new tests use the ladybug bdd framework' -- applies going forwar…** — obs `2026-08-30T05:10:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'so write the burrow cli in parena and go it should have the same api as parena like yarn is the sam…** — obs `2026-08-30T05:09:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, two rapid follow-ups on BURROW's corrected scope: (1) 'dog food it like write the golang in a way th…** — obs `2026-08-30T05:07:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time correction: 'project burrow is a feature for feature rewrite of the parena compiler in golang and par…** — obs `2026-08-30T05:05:23Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'building the tyler cutscene system into parena check the tyler engine docs' -- new ask: integrate/b…** — obs `2026-08-30T04:58:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: (1) scope-and-continue directive covering three threads at once -- 'scope it' (re: the in-flight PAR…** — obs `2026-08-30T04:55:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok lets do it as a java applet then' -- flagged and corrected (Java applets have been dead/non-func…** — obs `2026-08-30T04:47:14Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'yes start the northstar scoping pass' -- confirming go-ahead for the PAPERCRAFT native TS+WebGL bro…** — obs `2026-08-30T04:42:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (two related messages): (1) 'how do we translate sdl2 to ts opengl? can we publish papercraft as a na…** — obs `2026-08-30T04:40:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue rewriting MISHRI using PARENA, using PARENA mods. Plan: extend the v0 TS emitter's recogniz…** — obs `2026-08-30T04:33:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: PAPERCRAFT client is still flashing the reconnection/weak-connection message pretty frequently, even…** — obs `2026-08-30T04:28:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: rewrite MISHRI in PARENA, incrementally. Plan: (1) check repo XCVBNM-OR for a dependency/building-bl…** — obs `2026-08-30T04:08:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: upgrade MISHRI entirely to TypeScript (all src/tests files converted from CommonJS JS to TS, real ts…** — obs `2026-08-30T03:50:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (new, separate repo): MISHRI (forked from an unknown author, unclear/ambiguous licensing) needs: (1) …** — obs `2026-08-30T03:21:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: go ahead with PAPERCRAFT entity + inventory system now -- 'simple but trackable', GTA3-style (destro…** — obs `2026-08-30T03:14:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (further clarifying the entity-system ask): the real driver is being able to pick up the scrap/debris…** — obs `2026-08-30T02:53:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (follow-up to the list-inventory/PARENA-UI ask): PAPERCRAFT needs an entity system -- a general conce…** — obs `2026-08-30T02:53:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: PAPERCRAFT needs a list-based (text) inventory UI first, before the graphical inventory+crafting int…** — obs `2026-08-30T02:52:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "can we build the tyler phone mechanics into papercraft as PARENA mod api first development using th…** — obs `2026-08-30T02:25:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "can we build the tyler phone mechanics into papercraft as PARENA mod api first development using th…** — obs `2026-08-30T02:23:37Z`. CURATED: 2026-09-24.
+- [ ] **Found real, concrete 'og main SHANKPIT storyline' content: SHANKPIT/docs2/specs/TYLER_PILOT_COLD_OPEN.md (the very firs…** — obs `2026-08-30T02:22:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue the next book based on the real og main SHANKPIT storyline" -- wants TYLER BOOK 2 grounded…** — obs `2026-08-30T02:21:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "use the 1978 architecture doc in engine" -- found engine/1978_architecture.md, a rich technical/lor…** — obs `2026-08-30T02:09:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder confirmed, after being shown the specific concern (invented dialogue attributed to a real, named public figure,…** — obs `2026-08-30T02:09:14Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "do the next book into manuscripts tie in the 1978 trump content already in manuscripts" -- wants a …** — obs `2026-08-30T02:07:46Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "TYLER BOOK 0 pls into manuscripts" -- read the full content of ___.md: a real, complete manuscript …** — obs `2026-08-30T02:04:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "we need it to go in manuscripts" -> "TYLER BOOK 0 pls into manuscripts" -- found three real, litera…** — obs `2026-08-30T02:04:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue tyler series x check for ___.md in tyler repo" -- the '___.md' filename appears to be a li…** — obs `2026-08-30T02:03:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok continue" -- resuming after the hold. Finishing the TYLER Series X x07 episode draft: committing…** — obs `2026-08-30T02:00:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "hold" -- session-boundary/stop directive, received mid-task (drafting TYLER Series X episode x07). …** — obs `2026-08-30T02:00:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "you know i hate calls" -- direct feedback against the multi-call GPT-2 render methodology (5 sequen…** — obs `2026-08-30T01:58:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue tyler series x" -- switching domains to TYLER (scripted TV series repo). Checking TYLER's …** — obs `2026-08-30T01:57:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok now a fatbaby newswire announce parena and papercraft" -- wants a FATBABY_NEWSWIRE press release…** — obs `2026-08-30T01:49:10Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "awesome it works we are getting a lot of connection lost can we get it to be more forgiving for low…** — obs `2026-08-30T01:07:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder ran 40-restart-papercraft-server-for-ping-feature.sh. Verifying the live server picked up the ping/RTT feature …** — obs `2026-08-30T01:02:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- no new PAPERCRAFT feedback yet on v0.10.0. Implementing the real RTT/ping counter foll…** — obs `2026-08-30T00:43:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time (after being asked a SHANKPIT scoping question): "work on papercraft we can log in but there is no in…** — obs `2026-08-30T00:29:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- resuming Emily Way work per Backlog First protocol after S206-56 (ecosystem podcast) c…** — obs `2026-08-30T00:01:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "be sure to note that wotan still shows duck in last" -- specific content detail to include in the r…** — obs `2026-08-29T22:11:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok do an updated state of the ecosystem blog podcast" -- checking for existing precedent/format for…** — obs `2026-08-29T22:10:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder confirmed: "ok redgarden is fixed" -- the comprehensive firewall restoration script (39-restore-all-game-ports-…** — obs `2026-08-29T22:07:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder: "probably restart the box? did anything weird happen when we did the networking for papercraft and bedrock rac…** — obs `2026-08-29T21:43:32Z`. CURATED: 2026-09-24.
+- [ ] **Founder: "ok what do i need to do to get redgarden back?" -- proceeding to investigate directly myself rather than wait…** — obs `2026-08-29T21:42:29Z`. CURATED: 2026-09-24.
+- [ ] **Checked several real candidate causes for the REDGARDEN matchmaking report: REDGARDEN_TICKET_SECRET is present in IDUNA…** — obs `2026-08-29T21:39:11Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok somewhere along the way we broke redgarden matchmaking" -- real, cross-repo regression report. M…** — obs `2026-08-29T21:38:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "also this version is non interavctive the previous version i could move forward" -- v0.7.0 (10s thr…** — obs `2026-08-29T21:30:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok its happening less but still happening i think our ping is really bad im really doing a lot ofer…** — obs `2026-08-29T21:28:51Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok it works kinda this is huge we got past the login screen we are in the world - the first issue i…** — obs `2026-08-29T21:21:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder's new [http] log pinpoints the REAL root cause: WSA error 10093 = WSANOTINITIALISED. getaddrinfo() is called fr…** — obs `2026-08-29T21:14:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder reports the exact SAME failure again after firewall confirmed open externally (8080/7070 both confirmed reachab…** — obs `2026-08-29T21:04:56Z`. CURATED: 2026-09-24.
+- [ ] **Founder ran 37-papercraft-server-firewall.sh, asking if ufw needs a restart -- no, ufw allow applies live, no restart n…** — obs `2026-08-29T21:03:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok well can we double check the firewall?" -- wants server-side firewall (ufw) state actually confi…** — obs `2026-08-29T20:57:38Z`. CURATED: 2026-09-24.
+- [ ] **Founder shared the real papercraft_client.log content: 'Fetching real 3x3 city chunk grid from worldapi okemily.com:707…** — obs `2026-08-29T20:56:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok im on windows and i dont have eaasy access to command line can you add some logging into the cli…** — obs `2026-08-29T20:49:08Z`. CURATED: 2026-09-24.
+- [ ] **Found the real root cause of the continued connection failure: the deployed IDUNA binary (~/.local/bin/iduna, built 202…** — obs `2026-08-29T20:44:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok that doesnt work either" -- PLAY_ONLINE.bat (v0.3.0) still fails to connect. Investigating wheth…** — obs `2026-08-29T20:41:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok i need a PlayOnline bat on windows or something to connect to the upstream server im not gonna t…** — obs `2026-08-29T20:36:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "black screen flash for a moment" -- after starting the real papercraft_server directly (bound UDP :…** — obs `2026-08-29T20:32:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok so i still cant connect with the release client" -- checking current live state: whether papercr…** — obs `2026-08-29T20:31:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok it released it flashes some text on the screen failure something make sure the server is ready f…** — obs `2026-08-29T20:22:01Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "ok i removed mac we cant fix it on our local we dont even know if that client works its not worth b…** — obs `2026-08-29T20:15:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "mac build still fail" -- confirmed run 33272605879 (commit a885458, the set -u removal + same-step …** — obs `2026-08-29T20:10:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "on the client build" -- confirming failure is specifically at the 'Build papercraft_client (macOS)'…** — obs `2026-08-29T20:05:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "the mac build is failing" -- confirming run 33272366889 (commit 0784c14, the ::error:: diagnostic w…** — obs `2026-08-29T20:04:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "build is still failing" -- confirming run 33272230926 (commit 77c30f6, the sdl2-config -> brew --pr…** — obs `2026-08-29T20:00:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "still i dont have any papercraft releases" -- after S206-52 shipped a CI workflow that uploads Linu…** — obs `2026-08-29T19:52:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- resuming PAPERCRAFT self-scoped increments after S206-52 (real cross-platform CI: clie…** — obs `2026-08-29T19:50:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "make sure we have the proper clients uploading as artifacts" -- received mid-turn during autonomous…** — obs `2026-08-29T19:41:34Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- resuming PAPERCRAFT self-scoped increments after S206-51 (Phase 1c-client) closed out …** — obs `2026-08-29T19:40:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 50 shipped items, 26 consecutive increments t…** — obs `2026-08-29T19:27:09Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 49 shipped items, 25 consecutive increments t…** — obs `2026-08-29T19:21:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 48 shipped items. Real Phase 1a/1b (server-au…** — obs `2026-08-29T19:13:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 47 shipped items. Implementing Phase 1b: wiri…** — obs `2026-08-29T19:02:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 46 shipped items. Implementing the real Phase…** — obs `2026-08-29T18:49:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 45 shipped items. Doing a final comprehensive…** — obs `2026-08-29T18:44:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 44 shipped items. Most recent: PC_WO_MAX_OBJE…** — obs `2026-08-29T18:41:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 43 shipped items. Most recent: bit-packed wor…** — obs `2026-08-29T18:28:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 at 42 shipped items. Prior turn flagged the smal…** — obs `2026-08-29T18:14:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 now at 41 shipped items. Most recent: mapeditor …** — obs `2026-08-29T18:10:10Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 now at 40 shipped items (S206-01 through S206-40…** — obs `2026-08-29T04:03:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Section 206 now at 39 shipped items (S206-01 through S206-39…** — obs `2026-08-29T03:54:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: generalize apps/dy…** — obs `2026-08-29T02:18:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Every individually-scoped small Paper Engine gap is now clos…** — obs `2026-08-29T02:07:09Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: real per-face subd…** — obs `2026-08-29T02:01:13Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next: verify the just-shipped README.md's own Quick Start se…** — obs `2026-08-29T01:58:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: this repo has zero…** — obs `2026-08-29T01:40:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" (repeated, same signal as every prior closeout this session -- no redirect indicated). Ne…** — obs `2026-08-29T01:31:05Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT (Section 206 now at 21 shipped items). Scoping next real, app…** — obs `2026-08-29T01:30:00Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: generalize last pa…** — obs `2026-08-29T01:20:38Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: a first real step …** — obs `2026-08-29T00:29:39Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: real interact dama…** — obs `2026-08-29T00:15:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: real non-cube base…** — obs `2026-08-28T23:48:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: real client-side d…** — obs `2026-08-28T23:29:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" (after S206-01..15 fully closed; asked the user which thread next via AskUserQuestion -- …** — obs `2026-08-28T22:59:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Last real item on NORTHSTAR.md's scope list: the embedded PA…** — obs `2026-08-28T22:46:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: a real, minimal ma…** — obs `2026-08-28T22:30:31Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment: trick/skate input …** — obs `2026-08-28T22:20:06Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "c" (continue) -- keep building PAPERCRAFT. Next real, appropriately-sized increment: persistence ac…** — obs `2026-08-28T22:13:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: "continue" -- keep building PAPERCRAFT. Next real, appropriately-sized increment (Phase 2, following…** — obs `2026-08-28T21:54:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'make sure to tie parena mods deep in as we go' -- reinforces the standing 'mods first everything' p…** — obs `2026-08-28T20:50:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: decided to spin up PAPERCRAFT as a real NEW repo right away, grounded in the same SHANKPIT_CONSTRUCT…** — obs `2026-08-28T17:46:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: named the skateboard repo's own pre-existing NORTHSTAR.md project 'Papercraft' -- 'papercraft' -> 't…** — obs `2026-08-28T17:45:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: GTA7 (TRAPX doctrine Paper plugin) needs jail tracking -- 'make sure that gta7 we are tracking when …** — obs `2026-08-28T17:11:30Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: WEAKNIGHT_BEDROCK_RACERS NORTHSTAR pivot to racer-first, built on the pre-EINHORN-pivot ('pure fartc…** — obs `2026-08-28T16:58:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: pivot off PARENA self-hosted compiler work to SARENA/JEWEL dev-portal infrastructure. Continue worki…** — obs `2026-08-28T16:32:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue workiing on parina self hosted compiiler' -- pivoting from the just-shipped TextMate/.tmLa…** — obs `2026-08-28T05:43:07Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on parena editor' -- checking current PARENA repo state (the autonomous background…** — obs `2026-08-28T05:16:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: wants a new PARENA mod that hooks into the Ctrl+T Spotlight quick-open pane -- typing '/construct-sp…** — obs `2026-08-28T04:56:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued: 'the notebook like jupyter but for parena' -> 'docs are somewhere' -> 'in backlog maybe'.…** — obs `2026-08-28T03:36:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on SARENA notebook' -- SARENA_NOTEBOOK is referenced in root CLAUDE.md's own JEWEL…** — obs `2026-08-28T03:33:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- proceeding on own judgment again, doing another pass to find safe, valuable, non-colli…** — obs `2026-08-28T03:32:55Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' (third time in a row after I asked for direction) -- proceeding on my own judgment per th…** — obs `2026-08-28T03:13:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: PARENA editor is slow opening large files -- 'we dont want to load the whole thing into memory... ho…** — obs `2026-08-28T02:29:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: continue working on PARENA self-hosted (VS0 compiler bootstrap) -- removing C FFI when possible, i.e…** — obs `2026-08-28T00:40:37Z`. CURATED: 2026-09-24.
+- [ ] **GFD Battlegrounds (apps2/battlegrounds_gui) sync check: the 3-repo 'bacon puck intangible movement speed' ask (2026-08-…** — obs `2026-08-28T00:03:19Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- proceeding to Phase 2 of the ECOWAR Map Editor epic (ECOWAR-MAPEDIT-NORTH): ECOWAR car…** — obs `2026-08-27T23:48:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, concrete cross-repo gameplay ask (arrived mid-Phase-1 of the ECOWAR Map Editor epic, a real, perfect…** — obs `2026-08-27T23:29:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'go' -- starting Phase 1 of the ECOWAR Map Editor epic (ECOWAR-MAPEDIT-NORTH): Arena API v0, documen…** — obs `2026-08-27T23:25:37Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, major new epic (long, rapid-fire burst, ECOWAR + PARENA cross-repo): 'ok all in on the ecowar map ed…** — obs `2026-08-27T23:18:50Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue whatever you think figure it out' -- explicit delegation of judgment on both open threads …** — obs `2026-08-27T23:09:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued licensing/strategy thread: 'i dunno' -> 'i dunno if we can bundle gcc for licensing' -> 's…** — obs `2026-08-27T23:08:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, reconsidering priority mid-implementation: 'i think we need to finsh th parena self hosted compiler …** — obs `2026-08-27T23:08:02Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, rapid-fire UI spec for the PARENA editor (converged after several revisions in the same burst): 'a s…** — obs `2026-08-27T23:04:53Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, third strategic/exploratory question in the same batch: 'where are we with shipping the full parena …** — obs `2026-08-27T23:00:44Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, strategic/exploratory questions (not action requests): 'where are we at with shipping a single stati…** — obs `2026-08-27T23:00:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, same large-file-crash thread: 'tryna open a md file with nerd tree it opened the window3 and just be…** — obs `2026-08-27T22:48:09Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'parena repo build is fail' -- flagging PARENA CI. Already caught mid-fix: CI run 33122004706 (commi…** — obs `2026-08-27T22:23:54Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, same binary-file thread: 'for context this is a bat file it fosho i could edit with parena editor' -…** — obs `2026-08-27T22:23:20Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'wttf is with this looks like a binary file parena editor does not open binary files/' -> 'why not?'…** — obs `2026-08-27T22:18:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: opening a large file in PARENA editor still crashes -- 'we need to open a pointer and read some into…** — obs `2026-08-27T22:14:04Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- picking the next real increment from the queued PARENA editor bug list: mouse-wheel sc…** — obs `2026-08-27T21:48:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, rapid succession: 'we need a widget at the bottom to open settings' -> 'figure out the basic setting…** — obs `2026-08-27T21:30:57Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok parena editor nerd tree needs to scroll with mouse wheel if im hovering over nerd tree vs hoveri…** — obs `2026-08-27T21:27:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, continued SHANKPIT-460 live testing feedback (same session as 'its kind of working... bots ai messed…** — obs `2026-08-27T21:23:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok im in shankpit 460 -- its kind of working? i dunno its super weird maybe the bots ai is messed u…** — obs `2026-08-27T21:21:45Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time correction: 'no double click on nerd tree should open a new window it just doesnt actually open the r…** — obs `2026-08-27T21:13:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'it seems like double clicking a file in the nerd tree in parena editor does not work' + 'it just sa…** — obs `2026-08-27T21:05:28Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok i dropped a large file onto parena editor and it crashed ensure we are doing streaming and windo…** — obs `2026-08-27T20:56:27Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we update longma so its written in pure parena? (our fork)' -- new request to rewrite the longm…** — obs `2026-08-27T20:50:12Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue' -- resuming PARENA editor Thread B (terminal/editor toggle unifying PITVIPER), the next s…** — obs `2026-08-27T20:45:03Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok im on ecowar client - it says ecowar now and does not join redgarden match it says failed to joi…** — obs `2026-08-27T20:36:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, actively playing the ECOWAR client: 'im getting a weird bug on cart my mana is stuck at like almost …** — obs `2026-08-27T20:19:14Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'it launches 10 v 10 instead of 1 v 1' -- real bug, the ECOWAR matchmaker (commit a508a08) or arena …** — obs `2026-08-27T20:16:41Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'also its still named redgarden' -- the ECOWAR client's own window title/branding wasn't actually re…** — obs `2026-08-27T20:16:35Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'i dont see the card interface in the ecowar client' -- real bug report, the 16-card system (commit …** — obs `2026-08-27T20:16:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, confirming the spotlight/mod architecture: 'like that is going to be a feature where you can drop in…** — obs `2026-08-27T19:57:24Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, further spotlight design detail: 'for example adding a calculator to the ctrl t should be just a plu…** — obs `2026-08-27T19:56:43Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, rapid clarification of the quick-open ask: 'thats going to be a magic spotlight feature' -> 'so make…** — obs `2026-08-27T19:56:23Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we start building out the textmate features? like quick open via ctrl+t windows/linux or cmd+t …** — obs `2026-08-27T19:55:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we add a new button to the bottom of the parena editor to toggle between terminal and editor? u…** — obs `2026-08-27T19:55:26Z`. CURATED: 2026-09-24.
+- [ ] **ECOWAR card art: queued all 16 real Prompt-o-verse generations (one per card, matching each card's real TYLER hero sour…** — obs `2026-08-27T19:37:16Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'start working on ecowar in the redgarden repo -- we need separate bot pool, 1v1 separate matchmakin…** — obs `2026-08-27T19:21:05Z`. CURATED: 2026-09-24.
+- [ ] **REDGARDEN backlog work: investigated S202-16 (shankpit-460 single-binary ask) -- found the live bot is actually a separ…** — obs `2026-08-27T19:19:52Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'ok do what you think' -- confirming the stdlib FFI-duplication audit I proposed (find modules reimp…** — obs `2026-08-27T18:41:26Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'can we start updating more of the standard library to be pure parena/' -- exploratory question abou…** — obs `2026-08-27T18:38:48Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, immediately following and correcting the 'defer entire feature' message above: 'keep working on self…** — obs `2026-08-27T10:36:29Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'defer entire feature' -- explicit, direct decision (rejected the AskUserQuestion scoping prompt on …** — obs `2026-08-27T10:36:08Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'then keep working on self hosted parena editor' -- sequencing direction ('then') received mid-imple…** — obs `2026-08-27T09:14:47Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on parena editor' -- next real increment: real directory navigation for the file-t…** — obs `2026-08-27T09:11:40Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on parena editor' -- next real increment: real directory listing (NERDTree-style f…** — obs `2026-08-27T08:50:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: scope and start the PARENA editor's UI widget system next (chose this over file-tree/tabs and self-h…** — obs `2026-08-27T05:54:49Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, actively testing the editor on real Windows: 'drag to select doesnt work' + 'click to insert cursor …** — obs `2026-08-27T05:09:42Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time, actively using the editor: 'ctrl a to select all backspace does not work' (Ctrl+A select-all was nev…** — obs `2026-08-27T04:55:22Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: raised 3 real Windows platform-integration concerns (taskbar pin+relaunch after close, drag-file-ont…** — obs `2026-08-27T04:47:36Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'continue working on parena editor' -- next real increment: macOS dylib bundling for the release edi…** — obs `2026-08-27T04:39:21Z`. CURATED: 2026-09-24.
+- [ ] **Founder real-time: 'make sure we support .md syntax highlighting' -- building a real Markdown TextMate grammar (stdlib/…** — obs `2026-08-27T04:24:21Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' -- next real increment: real mouse-driven selection (click-to-po…** — obs `2026-08-27T04:03:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue' -- next real increment: real Ctrl+Y redo, the direct complement to the just-shipped Ctrl+…** — obs `2026-08-27T03:57:21Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' -- next real increment: real Ctrl+Z undo. VS0's own 'every buffe…** — obs `2026-08-27T03:14:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue' (repeated, this session's own ongoing PARENA editor thread) -- picking the next real incr…** — obs `2026-08-27T01:28:02Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' (repeated, this session's own ongoing PARENA editor thread) -- p…** — obs `2026-08-26T23:06:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: cross-platform PARENA editor release artifacts (Windows/Linux/macOS editor-demo binaries attached to…** — obs `2026-08-26T22:30:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, two new release-process requests for PARENA: (1) 'ensure editor binaries for windows linux and mac a…** — obs `2026-08-26T22:20:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' (fourth occurrence, direct continuation) -- shipped examples/edi…** — obs `2026-08-26T17:02:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, rapid sequence: (1) 'IM NOT TOTALLY SURE LOG IT AND KLEEP MOVING' + 'I THINK A DEATH FIXES IT SO ITS…** — obs `2026-08-26T16:49:02Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, live gameplay bug report (immediately after positive Abraham QA confirmation): 'AT ONE POINT I GOT S…** — obs `2026-08-26T16:43:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, positive confirmation from live gameplay QA: 'OK REAL TIME GAME QA TESTING ABRAHAM STUFF WORKS GOOD'…** — obs `2026-08-26T16:43:23Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, real CI break follow-up + new large direction: 'also the build is still fail' (my earlier CI fix, cc…** — obs `2026-08-26T16:30:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' (third occurrence, direct continuation) -- real keyboard-driven …** — obs `2026-08-26T16:18:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' (second occurrence, direct continuation) -- real SDL2_ttf text r…** — obs `2026-08-26T16:09:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on parena editor' -- direct continuation of the earlier 'pur[e] parena editor port…** — obs `2026-08-26T15:53:38Z`. CURATED: 2026-09-25.
+- [ ] **IDUNA has been restarted and the kanban layer is now live -- created the 3 kanban cards that were blocked earlier this …** — obs `2026-08-26T06:04:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'make bacon buck w instead of a toggle have it turn into sghadow step use the targeting system you h…** — obs `2026-08-26T04:30:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'when you hit w on abraham and you are moving dont have it blow the cooldown and do nothing have it …** — obs `2026-08-26T04:09:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'via parena mods' (confirming the ignite effect should route through the PARENA mod layer -- it alre…** — obs `2026-08-26T03:59:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'make it so that the fireball ignites the enemies it touches making them have burning too' -- add a …** — obs `2026-08-26T03:56:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (continuing to refine the new hero feature): 'someone that has a toggle have their toggle switch betw…** — obs `2026-08-26T03:25:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (new feature, arrived mid-Abraham-fix): 'switch the targeted ability to another hero who has a trash …** — obs `2026-08-26T03:25:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'why does gary work but abraham doesnt' -> 'at least on the auto attack side' -> 'fuck it have the f…** — obs `2026-08-26T03:23:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'set up server side logging from the client or someghing' -> 'i cant read shit off a screen to you' …** — obs `2026-08-26T03:22:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (live, still urgent): 'also he still cant auto attack something is seriously fucked up' -- reported A…** — obs `2026-08-26T03:21:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (live, still urgent, after the auto-attack windup fix): 'i still catnt ccast fireball with my mouse' …** — obs `2026-08-26T03:17:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'i want the bazel migration done now' -- starting the REDGARDEN build-system migration to Bazel (S20…** — obs `2026-08-26T03:11:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (live, urgent): 'theres some issue with fireball its not casting' -> 'like i get the cast target thin…** — obs `2026-08-26T02:51:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (live, urgent, multi-message burst): 'continue' -> 'redgarden build is down' -> 'there may be more re…** — obs `2026-08-26T02:43:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN -- build WoW-style raid frames for hover-casting (Doc Wheel and other hover-aware abilitie…** — obs `2026-08-26T02:10:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN hero Abraham -- give him a real targetable, slow-moving projectile fireball that travels a…** — obs `2026-08-26T01:51:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: worried they don't remember the password/key used to encrypt existing IDUNA GCS backups, floated re-…** — obs `2026-08-26T01:41:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: upload the WHOLE /home/fatbaby home directory to Google Cloud Storage, double-encrypted like the exi…** — obs `2026-08-26T01:40:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: reiterating a real, already-documented REDGARDEN gap -- the RL inference engine (autocurriculum trai…** — obs `2026-08-26T01:38:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN hero He Xiangu (Wotan hero stats page, 'xehingu') is hard to get value out of -- founder's…** — obs `2026-08-26T01:37:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ensure our iduna swagger spec is fully updated wherever it lives' -- arrived mid-README-refresh-pas…** — obs `2026-08-26T01:22:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'update all our readmes with the newest everything significant not the cross repo updates unless the…** — obs `2026-08-26T01:16:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'can we build out the gta7 historical based railroad tech tree powered by real minecraft rails' -- a…** — obs `2026-08-26T00:17:15Z`. CURATED: 2026-09-25.
+- [ ] **CORRECTION to the test_arena_replay segfault finding I just posted/committed (REDGARDEN S202-10, Apple #16044/#16046): …** — obs `2026-08-26T00:05:23Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, kanban layer fully scoped now (4 messages in a row elaborating the same ask -- reprioritizing ahead …** — obs `2026-08-26T00:04:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, kanban layer clarification (continuing the ask logged moments ago): 'it allows us to drag from backl…** — obs `2026-08-26T00:03:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ok lets build a kanban layer on top of our sprints that lets us assign priority for the next open d…** — obs `2026-08-26T00:03:09Z`. CURATED: 2026-09-25.
+- [ ] **REDGARDEN: tests/test_arena_replay segfaults (core dumped), confirmed PRE-EXISTING via a real git-stash bisect (crashes…** — obs `2026-08-26T00:02:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'add a rig for an ant hero' -- landed mid-session while finishing Duck's Smoke Bomb (S202-10). Read …** — obs `2026-08-25T23:53:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'we need to add body blocking' -- landed mid-session while finishing Duck's Smoke Bomb (S202-10) in …** — obs `2026-08-25T23:52:33Z`. CURATED: 2026-09-25.
+- [ ] **PRRJECT_FATBABY's latest GitHub Actions CI run (commit 40ec4c6, 2026-08-23, 2 days stale) is failing at 'Run tests (if …** — obs `2026-08-25T23:25:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: the golden doc index compilation should NOT be LLM-powered -- build it pure CLI instead. Removes the…** — obs `2026-08-25T22:58:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ensure we have some redgarden bot training running' -- checking current RL training process state.** — obs `2026-08-25T22:42:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (live, urgent): 'im playing redgarden on latest and the tree is not generating health from auto attac…** — obs `2026-08-25T22:31:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'keep working on the self bootstrap compiler for parena' -- continue PARENA's self-hosting compiler …** — obs `2026-08-25T22:12:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue the exotic auto curriculum redgarden work' -> 'training' (continue REDGARDEN's own §25.4/§…** — obs `2026-08-25T22:00:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GTA7 redvine networking -- consider building a VM into GTA7 if that helps, PARENA-powered** — obs `2026-08-25T21:37:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GTA7 -- add real wired networking via redstone ('redvine'?), deliberately very slow (dial-up or slow…** — obs `2026-08-25T21:36:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GTA7 railroad tech tree -- use Minecraft's native rail system (rails/carts/etc) for the actual railr…** — obs `2026-08-25T21:36:11Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GTA7 -- teach the history of railroads through a tech-tree unlock system (build out tech trees, unlo…** — obs `2026-08-25T21:35:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: update SHANKPIT (or SHANKPIT-460, unclear which) to add Capture The Flag game mode with bot support** — obs `2026-08-25T21:08:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: check SHANKPIT/GFD/TYLER specifically for existing construct (full-text manifest) builds, and constr…** — obs `2026-08-25T21:06:42Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: ensure all core repos have a separate 'construct'-only build -- a concatenated plain-text dump artif…** — obs `2026-08-25T21:06:26Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: SHANKPIT-460 -- link/bundle as a single binary instead of separate client/server/bot executables** — obs `2026-08-25T21:02:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, live/urgent: SHANKPIT-460 bot matches still not working, founder is currently stuck in the Osaka gar…** — obs `2026-08-25T21:01:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: reconnect -- 'GFD first then if so' (ambiguous -- possibly: build/verify in GFD battlegrounds_gui fi…** — obs `2026-08-25T20:59:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: reconnect feature may need real IDUNA logins (not just self-minted connect tickets) to identify who …** — obs `2026-08-25T20:59:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: add a reconnect feature to REDGARDEN (rejoin an in-progress match after disconnect)** — obs `2026-08-25T20:59:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: set up REDGARDEN auto-releases (non-pre-production/real releases), matching the pattern already used…** — obs `2026-08-25T20:52:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN build-templates feature -- UI affordances undecided, chat/command-based selection is fine …** — obs `2026-08-25T20:37:11Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN -- choosing a build (tech-tree/item-template) could let you auto-buy at the shop** — obs `2026-08-25T20:30:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN -- experiment with tech trees as item templates** — obs `2026-08-25T20:30:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: start tracking GFD Battlegrounds player stats, surfaced on WOTAN** — obs `2026-08-25T20:30:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: Duck's smoke bomb ability should be built as a PARENA mod, same pattern as Bloodflower/Tree passive** — obs `2026-08-25T20:19:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: Duck's smoke bomb vision-blocking should be server-authoritative, matching this codebase's existing …** — obs `2026-08-25T20:19:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: no ambient/global fog of war -- just give Duck a 'smoke bomb' ability (localized vision-blocking eff…** — obs `2026-08-25T20:19:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: fog-of-war ability should be added to REDGARDEN hero 'Duck' (clarifies the fog-of-war-as-an-ability …** — obs `2026-08-25T20:19:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN -- add fog of war as a hero ability (relates to the existing King All-Seeing buff's own 'n…** — obs `2026-08-25T20:18:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: REDGARDEN hero 'Cart' -- add AOE circle indicators, make his abilities more impactful/powered-up ver…** — obs `2026-08-25T20:16:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: add a passive to 'tree' -- when close enough to auto-attack a tree, auto-attacks it and slowly regen…** — obs `2026-08-25T20:08:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GoblinFoxDragon (GFD) needs copy/paste bindings, matching the same pattern already implemented in PI…** — obs `2026-08-25T19:51:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: DragonsNShit (GFD) web player still shows a black screen -- emscripten build/integration isn't worki…** — obs `2026-08-25T19:49:55Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: GoblinFoxDragon (DragonsNShit) needs automated pre-release releases in CI, matching the existing pat…** — obs `2026-08-25T19:48:16Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: developer/notebook portal 404 traced to missing Google OAuth client ID -- founder asked to set it up…** — obs `2026-08-25T19:42:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: use PARENA whenever possible going forward** — obs `2026-08-25T19:39:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: do all commits in Traditional Chinese this session, to save tokens** — obs `2026-08-25T19:39:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'give me a new agent admin login for okemily this time i need it put into a file in the treeiii home…** — obs `2026-08-25T19:18:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK/Jupyter access decision thread (after the 'build a PARENA kernel for JUPYTER first' …** — obs `2026-08-25T19:02:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: pivot to SARENA_NOTEBOOK work -- 'cook on SARENA notebook - build a PARENA kernel for JUPYTER first'…** — obs `2026-08-25T18:52:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: IDUNA Back Office session-revocation vulnerability — a suspended agent's already-logged-in session s…** — obs `2026-08-25T17:38:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: continued backlog-first session (chmod workaround for IDUNA agent secrets applied, Apples now filing…** — obs `2026-08-25T17:18:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, building out the golden-repo-status tool spec: 'we already have a tool for checking that status that…** — obs `2026-08-25T15:41:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, valuable tooling request: 'we need a tool to poll all our golden repo statuses at the end of a work …** — obs `2026-08-25T15:40:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, additional request: 'can we build paruna mod apis into emily cxcli?' (PARENA mod APIs into emily.cli…** — obs `2026-08-25T15:40:12Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, urgent: 'SHANKPIT build is down.' Likely connects to the earlier flagged discrepancy (S189-09's fitn…** — obs `2026-08-25T15:39:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, extends the just-shipped S189-01 damage log: 'add kills and item purchases and node captures and unc…** — obs `2026-08-25T15:35:52Z`. CURATED: 2026-09-25.
+- [ ] **CONFIRMED via direct investigation, severe finding: the NVIDIA-8K press-release bug is a symptom of a real, currently-o…** — obs `2026-08-25T15:34:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, additional related request: 'also add a parena ticker plugin that ensures that the press release con…** — obs `2026-08-25T15:31:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, clarifying the press-release bug location: 'on the news site on the press releasses page' -- confirm…** — obs `2026-08-25T15:29:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, confirms mod-surface-first pattern applies to this fix too: 'mod api first then fix'. Same establish…** — obs `2026-08-25T15:26:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, concrete bug details: 'from the press release page' / 'its a prnerswire' (PRNewswire source) / 'it l…** — obs `2026-08-25T15:25:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time bug report: 'there is a bug on one of the press releases.' No specifics given yet (which release, wha…** — obs `2026-08-25T15:25:40Z`. CURATED: 2026-09-25.
+- [ ] **Continuing backlog: dispatched S189-07 (crystal-simulation-seeds-GFD-MUD-world) to a fork -- different GFD subsystem (a…** — obs `2026-08-25T14:10:22Z`. CURATED: 2026-09-25.
+- [ ] **test check from worktree fork** — obs `2026-08-25T14:00:55Z`. CURATED: 2026-09-25.
+- [ ] **Continuing backlog: picked S189-10/S187-03 (IDUNA Back Office Drive slurp feature) as the next parallel-safe item -- di…** — obs `2026-08-25T13:54:21Z`. CURATED: 2026-09-25.
+- [ ] **Continuing backlog per founder's 'continue backlog' instruction. Picked S189-01 (damage log for REDGARDEN + GFD Battleg…** — obs `2026-08-25T13:49:12Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, urgent: 'redgarden build is down' (repeated twice). Also: JSON/YAML PARENA stdlib fork failed -- hit…** — obs `2026-08-25T13:25:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ensure we have stdlibs for json parsing and yaml parsing.' New PARENA stdlib request. Checking curr…** — obs `2026-08-25T10:00:52Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time burst on release/distribution: 'there is a popular tool on github to install software called bin' -> …** — obs `2026-08-25T09:53:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'there is a popular tool on github to install software called bin.' Likely relevant to the EmilyOS i…** — obs `2026-08-25T09:50:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, more additions to the minimal-distro included-package list: 'build in ada and gnat' + 'build in gcc'…** — obs `2026-08-25T09:48:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, concrete package/scope list for the minimal distro: 'make it super small to start whatever can be le…** — obs `2026-08-25T09:47:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, gives concrete design guidance for the distro pivot: 'we use gnu tools for the load bearing walls li…** — obs `2026-08-25T09:47:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, major scope escalation: 'oh yea cool lets build our own installable distro' -> 'EmilyOS for real as …** — obs `2026-08-25T09:46:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'do more work on the EmilyOS GRANT-FS REVOKE-FS with parena mods for arch linux.' Continues the earl…** — obs `2026-08-25T09:44:12Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, expands the MAC-address task into real tooling: 'build tools for generating realistic manufacturer s…** — obs `2026-08-25T09:41:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'change my mac address.' Real sysadmin request, needs sudo (queued like other privileged ops). Flagg…** — obs `2026-08-25T09:40:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time reinforcement: 'SYNACK' -- TCP three-way handshake reference, confirms wanting genuinely real, workin…** — obs `2026-08-25T09:40:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'build stdlibs into parena for low level networking.' New PARENA stdlib task -- sockets/TCP/UDP-leve…** — obs `2026-08-25T09:39:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, reverses build-order priority immediately after the GFD mod-surface fork launched: 'it should be pre…** — obs `2026-08-25T09:32:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, architectural framing for the GFD PARENA mod-surface work: 'but it should all be events with parena …** — obs `2026-08-25T09:31:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, unifies the two parallel threads: 'but bring it into GFD totally as parena' / 'parena mods.' The day…** — obs `2026-08-25T09:31:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, final detail on day/night thread: 'including the lighting' -- the SHANKPIT day/night port should car…** — obs `2026-08-25T09:31:07Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, further detail on the day/night/bloodflower thread: 'the bloodflower triggers when the moon is at it…** — obs `2026-08-25T09:30:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, adds concrete detail to the already-logged day/night-cycle-from-SHANKPIT thread: 'but have the moon …** — obs `2026-08-25T09:30:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, new parallel thread while GFD/EduScript investigation is mid-flight: 'bring in the day night cycle f…** — obs `2026-08-25T09:29:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue with the GFD PARENA mod surface and api for edu script vm and parenifiying it.' New pivot …** — obs `2026-08-25T09:29:39Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, reinforcement burst: 'agency' / 'sovereignty' / 'i love you are being more efficient but you also ne…** — obs `2026-08-25T09:27:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, brief reinforcement while the PITVIPER mod-surface fork's results are being integrated: 'in apparena…** — obs `2026-08-25T09:05:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, immediate follow-up clarifying the treeiii write-access design: 'its fine hes a baby' (comfortable w…** — obs `2026-08-25T09:03:11Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, escalating the treeiii account scope: 'and treeiii needs to ber able to mess with fatbabys files' --…** — obs `2026-08-25T09:02:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'add a new scoped user account to this unix system treeiii it needs a home directory and permissions…** — obs `2026-08-25T09:01:06Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue working on PARENA.' Already have one fork running in an isolated worktree building the PIT…** — obs `2026-08-25T08:58:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, third concrete PITVIPER bug report in the same burst: 'we are still also missing a few glyphs for cl…** — obs `2026-08-25T08:51:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, continuing the PITVIPER-tmux-scroll pivot: 'api first' / 'fix with parena.' Reinforces wanting the f…** — obs `2026-08-25T08:51:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, immediately after the PITVIPER tmux-scrolling bug report: 'using parena' / 'mod surface first.' Ambi…** — obs `2026-08-25T08:50:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time pivot: 'can we get pitviper to work with tmux pane scrolling? doesnt work when i try to scroll back u…** — obs `2026-08-25T08:50:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: confirmed 'secondtree' Linux account (uid 1001, created 2026-08-22 during boot/maintenance, never lo…** — obs `2026-08-25T08:38:01Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, fragments during the live intrusion-detection pass: 'start building ptraece in parena' / 'ptrace' / …** — obs `2026-08-25T08:36:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: investigate the external-AI hallucination artifact (Martin Robson LinkedIn post name-collision + Goo…** — obs `2026-08-25T01:32:46Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'keep crunching on the turbogrep stuff are we faster yet' -- confirmed still ~8x slower than real gr…** — obs `2026-08-25T01:27:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: log EMEB/EARL/ECCR/ECGL/AOPO (acronyms from an unrelated third-party LinkedIn post about a different…** — obs `2026-08-25T01:26:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'we also need to be logging the speeds of the grep invocations so we can do stats on improvements or…** — obs `2026-08-25T00:51:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'so we need to all in on making that guy faster' + 'its ok that its slower if its logging the data t…** — obs `2026-08-25T00:51:21Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'so we can study how claude code works so we can make it faster' -- confirms the real goal: log real…** — obs `2026-08-25T00:44:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and then as a way to figure out how to make faster for claude' + 'we need to start logging grep inv…** — obs `2026-08-25T00:44:26Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ok we need to make a grep router that can route between regular grep and turbo grep depending on if…** — obs `2026-08-25T00:44:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'find all of the technical bottlenecks before we move to hacks' -- stop doing ad-hoc point fixes, pr…** — obs `2026-08-25T00:40:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: '.69 to .66 improvement is something' -- correcting: that tiny delta was noise, the fast path wasn't…** — obs `2026-08-25T00:35:46Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'THEN FIGURE OUT HOW TO MAKE IT FASTER' -- wants the remaining ~23x perf gap (regex engine itself, r…** — obs `2026-08-25T00:31:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'do any fixes from the report' -- applying the smallest, bounded, safe fix (the one cosmetic gcc war…** — obs `2026-08-25T00:15:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'is turbogrep actually faster?' -- answered directly: NO, ~430x SLOWER (~12.8s vs ~0.03s per run), a…** — obs `2026-08-25T00:13:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'we need stats' -- wants proper statistical treatment on the turbogrep timing numbers, reinforcing t…** — obs `2026-08-25T00:11:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ok once the report is ready do a blog post going over it as tyler and the unicorn' -- confirms next…** — obs `2026-08-25T00:09:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'but what about LZ8 where its not actually errorless and we build in quantum error correction' -- co…** — obs `2026-08-25T00:09:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, exploratory: 'is there a way we can physically build memory to expect lz4 compression? compression a…** — obs `2026-08-25T00:08:10Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'you can have the unicorn explain things in the blog post using pure parena to explain technical con…** — obs `2026-08-24T23:54:55Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'you can use the math and stats in parena to help you if that helps' -- suggests using PARENA's own …** — obs `2026-08-24T23:54:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ok keep crunching on that - once we have a good candidate run that report i asked for so you can ve…** — obs `2026-08-24T23:54:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and it should be a smoke test on some of our corporate communications' -- extends unagent-lint scop…** — obs `2026-08-24T23:49:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, clarifying unagent-lint use case: 'we also want to translate it with unagent lint all of the things …** — obs `2026-08-24T23:49:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, meta-comment: 'its nice that you are logging my profanity into apples as context' -- confirms verbat…** — obs `2026-08-24T23:48:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'dont put that down in a suspicious way' + 'doublespeek corporaatify it' + 'say we have a foothold i…** — obs `2026-08-24T23:48:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, confirms French is real: 'just in french' + 'the biggest ada firm is in france' (AdaCore, GNAT's own…** — obs `2026-08-24T23:46:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: confirmed casio-calculator-watch as a real goal (';p'). Then: 'be sure to include the full ADA GNAT …** — obs `2026-08-24T23:46:39Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'allowing us to run shankpit on a casio calculator watch?' -- extreme-embedded-target framing for 'd…** — obs `2026-08-24T23:45:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'wouldnt that speed up a lot of things like games that might not always need real rng?' -- answered …** — obs `2026-08-24T23:45:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'like we can turn rng off at compile time if you think about it' -- extends the compile-time-flag id…** — obs `2026-08-24T23:45:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and on some level the compiler should have a flag to to turn that off' (region/ownership checks -- …** — obs `2026-08-24T23:45:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and allow for different levels of memory and compiler and instruction hacks' + 'like we want to use…** — obs `2026-08-24T23:44:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, narrowing 'all of GNAT': 'the ones that serve our mission of memory management' -- scopes to GNAT/Ad…** — obs `2026-08-24T23:43:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, full plan: 'do some tests against the corpus of our full mono repo... system tools and then with our…** — obs `2026-08-24T23:40:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ensure we are on turbo sed awk and grep on our path' -- direct instruction to PATH-swap system sed/…** — obs `2026-08-24T23:40:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: naming the formatter 'prnfmt' (twice, with 'comeon bro' impatience) rather than just 'parena fmt' --…** — obs `2026-08-24T23:37:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time burst: 'actually you can write php as a template in parena' -> 'it wont all compile' -> 'if those fea…** — obs `2026-08-24T23:36:02Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'but build it out iteratively' + 'parenaphp' -- confirms plan (VS0 = PHP subset, grow iteratively) a…** — obs `2026-08-24T23:35:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, scoping DOWN the templating burst: 'we start as a subset of php' -- VS0 target clarified: a PHP-subs…** — obs `2026-08-24T23:35:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and then the giga bowser of templating languages' + 'php' -- PHP itself named as the final-boss-tie…** — obs `2026-08-24T23:34:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'all the templating languages into the stdlibs' -- concrete ask: stdlib/template/ (or similar) shoul…** — obs `2026-08-24T23:34:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and everything in between' -- closes the templating-survey burst (obs 23:37-23:39Z: handlebars, leg…** — obs `2026-08-24T23:34:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'and whatever people use now' -- rounds out the templating survey to include modern engines too (JSX…** — obs `2026-08-24T23:34:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'whatever the fuck people used to use' -- broadening the templating reference list beyond Handlebars…** — obs `2026-08-24T23:34:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'handlebars' -- naming Handlebars.js as a specific template-engine reference/inspiration for PARENA'…** — obs `2026-08-24T23:34:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, PARENA-web vision: 'like make php jealous' (echoes NORTHSTAR's own earlier 'just build it right in y…** — obs `2026-08-24T23:34:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, scope escalation: 'so i guess we are going to parenaify ok emily' + 'build in the templating stuff' …** — obs `2026-08-24T23:34:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, clarifying obs 23:34:xxZ: 'it parses our backlog to show the sprints and sub items' -- confirms the …** — obs `2026-08-24T23:33:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'can we make a parena backed tool to view the graph of our sprints?' -- wants a PARENA-built visuali…** — obs `2026-08-24T23:33:42Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK: 'same functionality as jupyter but its going to have a compiler you know?' -- empha…** — obs `2026-08-24T23:31:08Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, clarifying obs 23:29:xxZ ('build the parena apis as that'): 'but they will apply to SARENA_NOTEBOOK'…** — obs `2026-08-24T23:30:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'so build the parena apis as that' -- build PARENA's own APIs (editor/plugin surface?) using the sam…** — obs `2026-08-24T23:30:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK: 'that is the same affordance' -- confirming TYLER title cards and the notebook's ti…** — obs `2026-08-24T23:30:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK UI inspiration: 'look at the tyler episodes' + 'they have all these weird title card…** — obs `2026-08-24T23:30:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK UI framing: 'whatever parena native title card ui you want' -- gives creative latitu…** — obs `2026-08-24T23:30:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK note-rendering mechanism: 'if you want to do a note you put some parena code to rend…** — obs `2026-08-24T23:29:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK: 'there should be note rendering built in' -- markdown/text-note rendering alongside…** — obs `2026-08-24T23:29:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, SARENA_NOTEBOOK render targets sequencing: HTML first, 'SDL native second' -- SDL2-based native rend…** — obs `2026-08-24T23:29:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, elaborating SARENA_NOTEBOOK (obs 23:28:29Z): 'build our libplot shit into it' + 'html first' -- plot…** — obs `2026-08-24T23:29:10Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, new project idea: 'super bare bones jupyter replacement gui parena compile and run whatever the back…** — obs `2026-08-24T23:28:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, elaborating the Erlang-scheduler northstar just logged (obs 2026-08-24T23:13:18Z): 'our game will ha…** — obs `2026-08-24T23:14:10Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, clarifying the federated-process-operation architecture just decided (obs 2026-08-24T23:13:12Z): 'no…** — obs `2026-08-24T23:13:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, architecture decision (resolves the deferred EduScript/PARENA question from earlier this session): t…** — obs `2026-08-24T23:13:12Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'i think there is a mistake' / 'the parena work' -- flagging a possible error somewhere in the PAREN…** — obs `2026-08-24T23:02:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, escalation: 'prime directive of this thread is that milestone and then a fatbaby pr about it once cl…** — obs `2026-08-24T22:58:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: prioritization -- 'turbo tools first tho' -- turbo-sed/turbo-grep/turbo-awk (PARENA-native, PATH-rep…** — obs `2026-08-24T22:57:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: sequencing clarification on the SAND-plugin/vim-highlighting ask (obs 2026-08-24T22:56:57Z) -- 'mod …** — obs `2026-08-24T22:57:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants a SAND editor plugin that ports PARENA's vim syntax highlighting (existing, from 2026-08-23 as…** — obs `2026-08-24T22:56:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: floated killing the emily-agent RSI cron (says it needs more engineering) but explicitly deferred th…** — obs `2026-08-24T22:55:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants PATH symlink magic to replace system sed/awk/grep with turbo-sed/turbo-grep/turbo-awk (PARENA-…** — obs `2026-08-24T22:55:07Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants turbo-sed/turbo-grep/turbo-awk to be actual tool names (likely PARENA stdlib/tooling, continui…** — obs `2026-08-24T22:54:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: turbo-sed turbo-grep turbo-awk** — obs `2026-08-24T22:54:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: continuing to hammer on parena** — obs `2026-08-24T22:54:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, extended thread during the compiler-fix work (2026-08-23 ~17:15-17:25Z): 'we need to start building …** — obs `2026-08-23T17:12:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, new thread during PARENA compiler work (2026-08-23 ~17:1X-17:2X): 'sqlite light cache' / 'we can cac…** — obs `2026-08-23T17:07:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'ensure we have stdlibs for fourier transforms' -- wants an FFT stdlib package for PARENA. Not scope…** — obs `2026-08-23T17:04:30Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, continuing the REDGARDEN mapeditor burst (2026-08-23 ~16:18Z): 'parena mods' / 'wc3' / 'its really h…** — obs `2026-08-23T16:16:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time, rapid burst during the PARENA/observation-watcher incident response (2026-08-23 16:06-16:18Z, many f…** — obs `2026-08-23T16:16:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants vim syntax highlighting for PARENA (.prn files) -- 'also we need syntax highlighting for vim p…** — obs `2026-08-23T16:06:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: wants grep/sed/awk (and the Bash tool's use of them in this session) replaced with PARENA-native 'tu…** — obs `2026-08-23T16:02:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(一批,累積記錄):(1) 問能否把 REDGARDEN 演化成基本的幾何編輯器,取代 Blender 做低多邊形編輯,甚至含自動綁骨;能否把小數運算卸載到 GPU,並用類似量子計算的方式偵測誤差;提到用…** — obs `2026-08-21T14:07:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 詢問 REDGARDEN 挖洞藏東西機制(S189-56b,尚未開工)進度 → 'via mods' → 'via parena' → 'buying a shovel lets you dig th…** — obs `2026-08-21T10:49:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'continue adding all the posix stuff that is reasonable into stdlib' → 'but real parena backed' → 'n…** — obs `2026-08-21T10:34:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 'write the fatbaby newswire pr' / 'as a blog post' / 'okemily blog' / 'check okemily blog' -- 發布 PAR…** — obs `2026-08-21T10:17:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(針對 ci-status 工具的里程碑意義):「file a press release」→「parena tool in production toolchain」——這是 PARENA 第一個真正進…** — obs `2026-08-21T10:02:42Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(緊接著上一則版本號政策的具體化):「start pushing the artifacts to releases in github」→「for parena」→「anand pitviper」(an…** — obs `2026-08-21T09:37:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:「whenever a build passes release it as a minor version」→「like a . bump」→「i will handle big bumpos to …** — obs `2026-08-21T09:37:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:提供了 GitHub PAT,已透過 emily key set GITHUB_TOKEN 存進 EMILY/var/emily-secrets.env(gitignored、0600、export 格…** — obs `2026-08-21T08:33:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(釐清前一則「need a github token」旁白的具體指示):「ensure emily cli key add has github access token」——具體、可執行:確認/設定 e…** — obs `2026-08-21T07:52:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(MJOLNIR/Firebase 佈建過程中的旁白):「i guess we need to get you a github token」——目前沒有具體、可執行的後續指示(沒說要拿來做什麼、哪個 r…** — obs `2026-08-21T07:51:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(緊接著上一則 MJOLNIR build 訊息):「provision our firebase shit pls via cli」——要求透過 CLI(gcloud/firebase CLI)佈建 F…** — obs `2026-08-21T07:50:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「can you use your gcloud cloud cli prouess to get mjolnir building」——要求用 gcloud CLI 讓 MJOLNIR (Andro…** — obs `2026-08-21T07:50:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:「dont just add node...unless thats exactly what you should do」/「node needs to be written in prn」——語意不…** — obs `2026-08-20T23:13:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:「ghost of lincol,n」→「great president」→「and all the rest」——連結到既有、尚未開始的 S179-04(LEGO minifigure → 真實 Br…** — obs `2026-08-20T23:11:39Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:「instead of calling out to c for all of the pentest tools」+「can we enqueueu the dep stdlibs」——目標是讓 pe…** — obs `2026-08-20T21:54:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time:「gontinue building SAND editor」→「deps first」→「cli first」→「tests」→「first」→「ladybug first」——確認優先序:SAND …** — obs `2026-08-20T21:38:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(批次):「docker APIS」/「parena underneath」/「into EMILY os」/「PARENA」/「mod plugin surface first」/「then the i…** — obs `2026-08-20T21:33:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「sudo scripts 19 and 20 ran」——已驗證兩者真的成功(dpkg 確認 libsdl2-ttf-dev/fonts-noto-color-emoji/fonts-jetbrai…** — obs `2026-08-20T21:30:46Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time(批次): antigravity/gemini CLI 相關——「please help me getting antigravity cli working」/「adapt start and run…** — obs `2026-08-20T21:15:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「continue marching towards our goals with all 200 legions」+「please help me getting antigravity cli w…** — obs `2026-08-20T21:14:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (batch): 完成 beetle 改名後,founder 追加要求把 PARENA 的 BDD 測試框架(firefly/firefly-ladybug/firefly-gomega alias/s…** — obs `2026-08-20T21:09:21Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time (batch): 「how can we start posting to moltbook safely?」/「do we need a relay server for openclaw or so…** — obs `2026-08-20T21:06:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「make sure we are writing new PARENA tests in ginkgo and gomega」——要求新的 PARENA 測試要用 Ginkgo/Gomega 風格(…** — obs `2026-08-20T21:00:19Z`. CURATED: 2026-09-25.
+- [ ] **GitHub API 恢復正常,補上剛才因 rate limit 延遲的 CI 確認: PARENA commit 1b2805c(csv.prn/defstruct mangle 修復)CI completed success;long…** — obs `2026-08-20T20:59:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新需求: 「add fuzz testing primatives to the stdlib」——要求把 fuzz testing 原語加進 PARENA stdlib。記錄待評估規劃。GitHub …** — obs `2026-08-20T20:57:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「clean builds」「clean builds first」(重申多次)「then custody」(語意不明確,可能指 FIELDOFFICE 的 territory custody 概念,…** — obs `2026-08-20T20:53:01Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清前一則: 「we can have a local master and worker node」——確認前一則指的是樹莓派硬體數量:目前手邊只用 1 台,但實際上有 2 台可用,可以組一個真正的本…** — obs `2026-08-20T20:51:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,語意不明確: 「for now we jsu tt have the 1 but really we have 2」——內容過於破碎,無法確定所指(可能是樹莓派硬體數量、或其他計數),如實記錄不猜測,繼…** — obs `2026-08-20T20:51:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「also we need kubernetetes to work on reaspberry pi too」——RPi Arch distro 再加需求:要能跑 Kubernetes(推測輕量版如…** — obs `2026-08-20T20:51:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「for raspberrypi model 2 b or whatever the totally ubiquitios oen is」+「we need it installable with a…** — obs `2026-08-20T20:51:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「we ineed the installable arch」+「built on PARENA」——重申 Arch-based 可安裝發行版構想,且要求整個發行版建置在 PARENA 之上。真實、大…** — obs `2026-08-20T20:51:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「we need the installable arch emily os」——把先前的樹莓派/Arch Linux 發行版構想重新框成『可安裝的 Arch-based Emily OS』。記錄併入…** — obs `2026-08-20T20:50:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充+簡化: 「feel free to ship a parena fversion of longma to our repo」→「to our forked repo」→「with bazel」→…** — obs `2026-08-20T20:50:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,大量新指示: 「add bazel and makefile primatives incliding tries and merkel tries all of it to make buioildi…** — obs `2026-08-20T20:48:07Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清: 「imean parena」+「expand hthe standard libs to make it possible」——確認 SKULDMARK 相關功能要做成 PARENA stdli…** — obs `2026-08-20T20:42:30Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「using skuldmark」——確定性建置構想再補充,可能是用 SKULDMARK(25 字元金融工具識別碼格式,含 checksum)風格的識別碼方案做建置產物的版本/指紋標記。具體結合方式待…** — obs `2026-08-20T20:42:06Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「check the linux build for pitviper for an example」——確定性建置的參考範例是 PITVIPER 現有的 Linux build 設定。記錄併入前一則…** — obs `2026-08-20T20:41:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新需求: 「ensure PARENA has a separate deterministic construct build」——要求 PARENA 要有一個獨立、確定性(reproducible)…** — obs `2026-08-20T20:41:49Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「stdlibs missing first into stdlibs」+「obviously parena clis is a prereq for all continued work」+「con…** — obs `2026-08-20T20:39:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「the rotation i still weird with the gbuggy」——旋轉問題不只直升機,buggy(沙灘車/越野車)也有同樣的旋轉異常。併入同一個 SHANKPIT 載具旋轉 …** — obs `2026-08-20T20:38:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「also the rotation is sweird」——直升機旋轉行為也有問題,併入同一個 SHANKPIT 直升機改進待辦。現在批次更新 BACKLOG.md。** — obs `2026-08-20T20:38:42Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充 SHANKPIT 直升機具體細節: 「we enneeed those dope hot drops」(想要很酷的空降/hot drop 機制)+「i dont have the ability …** — obs `2026-08-20T20:38:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「with PARENAS」——確認 SHANKPIT 直升機改進、GOLDENBAND/Bedrock Racers 迷你摩托車/卡丁車都要用 PARENA 做。回到 LONGMA csv.prn …** — obs `2026-08-20T20:38:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,批量新任務: 「continue marching towards our stated goals」(重申)→「be sure to clone down and check out longma i…** — obs `2026-08-20T20:38:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重要修正: 「but implemented pure PARENA」——澄清 CSV/LONGMA 功能不是 FFI 綁定既有 Go 二進位檔(不是 pentest/gfd 那種『呼叫外部真實工具』模…** — obs `2026-08-20T20:33:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「same clie api」(=same cli api)——資料科學工具的 CLI 介面形狀要跟 LONGMA 一樣(Cobra 風格子指令)。回到 Bool/F64 參數判定分支實作。** — obs `2026-08-20T20:32:39Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充方法論: 「like longma」——資料科學工具要比照 LONGMA 的模式(fork 真實既有工具,再把功能綁進 PARENA stdlib/CLI),不是憑空發明。併入前一則記錄。** — obs `2026-08-20T20:32:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新需求: 「build data science utilks into PARENA cli」——要求把資料科學相關工具加進 PARENA CLI(呼應既有 STDLIB.md 的 array/lin…** — obs `2026-08-20T20:32:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,查證完成: 「build the longma functionality into the PARENA stdlibs」+「you are gonna need to clone it down」—…** — obs `2026-08-20T20:31:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「check out LONGMA just forked」——提到一個叫 LONGMA 的新 repo/fork,本 session 目前為止完全沒出現過這個名字。開始查證 LONGMA 是否已經存…** — obs `2026-08-20T20:31:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「we can do really special stiuff with csvs」——延伸 native csv 構想,認為可以做出特別的功能(具體內容待補)。記錄併入前一則。現在輪詢 CI 確認…** — obs `2026-08-20T20:28:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新 stdlib 需求: 「add json and yml and csv to the stdlib」→「i knnow csv is already in dataframe」→「do we ne…** — obs `2026-08-20T20:28:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新基礎設施需求: 「bring BAZEL as the build system for all projects that PARENAS tocuches」——要求 Bazel 成為所有跟 PAR…** — obs `2026-08-20T20:27:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重申: 「all the wood behind PARENAS cli arrow」——全力投入 PARENA CLI(domain 5)。真實查證發現:domain 5『CLI Runner』的字面…** — obs `2026-08-20T20:25:26Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,優先權再次改變: 「PARENA cli first」+「we need to constantly add and requeue dependencies into the stdlib」+「tha…** — obs `2026-08-20T20:24:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重要澄清,WOTAN 其實是既有系統: 「all in on n WOTAN as the brand for all the vs for the IDUNA digital polity」+「bui…** — obs `2026-08-20T20:24:27Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,確認方向+新概念: 「continue marching towards our stated goals (shipping custom game map modes to REDGARDEN)」—…** — obs `2026-08-20T20:23:57Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,排序: 「GFD first the fps liobby」——日夜機制功能性差異工作,GFD 的 FPS lobby 先做,SHANKPIT 之後。記錄排序,commit 規劃文件。** — obs `2026-08-20T20:22:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補完日夜循環功能細節: 「different shit happens day vs knighht night like wc3」+「shankpit has it visually but the …** — obs `2026-08-20T20:22:46Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「implemented into PARENAS as a plugin first redgarden feature」——確認地圖編輯器/mod-api 應該是 REDGARDEN 的第一個真正…** — obs `2026-08-20T20:22:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「use it as a reference」——SHANKPIT 既有的日夜循環實作(如果有)要當作參考範本,用在其他地方(推測含 REDGARDEN)建置類似系統時參考。併入前一則記錄,現在…** — obs `2026-08-20T20:21:55Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新任務: 「build day night cycle into a mod」+「shankpit day night cycle」——要求把日夜循環系統做成一個 mod(對應 SHANKPIT)。真實…** — obs `2026-08-20T20:21:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,改變順序: 「except probbably mostly the same」(軟化剛才的 WC3-反向比喻)+「except PARENA」(強調要用 PARENA)+「plan any missi…** — obs `2026-08-20T20:21:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,設計色彩: 「like the reverse of warcraft 3」——形容『自訂模式』構想:WC3 的世界編輯器讓一個 RTS 引擎孕育出 DOTA(MOBA);REDGARDEN 反過來,本…** — obs `2026-08-20T20:21:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「ship redgarden map editor」+「allowing building custom modes」——確認要出貨 REDGARDEN 的地圖編輯器,且要能讓玩家/建置者自訂…** — obs `2026-08-20T20:20:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再次改變優先順序: 「redgardenn first tho」——推翻剛才選定的 METALVERSE,改成 REDGARDEN 優先。這是連續第三次改變方向(REDGARDEN map editor…** — obs `2026-08-20T20:20:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,持續重申: 「PARENA」「API ffirst」「mod api first」「PARENA」——維持既有排序不變。gfd.prn 已經存在完整設計,含 Bool 跟 F64 兩個目前 resolv…** — obs `2026-08-20T20:19:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充部署目標: 「built into GFD fps lobby」——確認 METALVERSE 面板要接進 apps/lobby 的『Architect's Orb』終端機(STDLIB.md 自己…** — obs `2026-08-20T20:19:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,回答優先權問題: 選擇『on METALVERSE』——不是 REDGARDEN mapeditor 也不是 PARENA CLI,而是 METALVERSE(STDLIB.md 的 gfd.prn 章…** — obs `2026-08-20T20:19:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新指示: 「sstart working on PARENA cli」——要求開始做 PARENA 自己的 CLI(NORTHSTAR.md/VS0 DoD 定義的 domain 5『CLI runne…** — obs `2026-08-20T20:18:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「make sure we are using our BDD library for test」——重申測試要用既有的 BDD 風格函式庫(firefly/gomega/scarab),目前 PAR…** — obs `2026-08-20T20:18:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,收斂順序: 「any ymissing ststdlibdeps sure」(=any missing stdlib deps sure)→「fillemin」(=fill em in)→「check …** — obs `2026-08-20T20:18:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,大量新構想(明確要求 log all of it): 「and then we need an installable raspberrypi distro」→「debian if your a noo…** — obs `2026-08-20T20:18:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充+明確排序: 「add medusa as a playable hero to redgarden」+「MOD API FIRST」——要求把 Medusa 加進 REDGARDEN 當可玩英雄(…** — obs `2026-08-20T20:15:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,加強: 「and lets put some wood behind the arrow of REDGARDEN」——重申要真的投入資源在 REDGARDEN mod-api 這件事上,確認 defs…** — obs `2026-08-20T20:15:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清: 「pivot but not really」+「enqueue all the requests」——澄清剛才的 REDGARDEN mod-api 急迫性不是要求立刻放下手上的事,而是要確保所…** — obs `2026-08-20T20:15:26Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,標記急迫: 「lets get the modapi into REDGARDEN rightaway」——要求把 mod-surface API 接進 REDGARDEN(MOBA 遊戲),語氣帶「r…** — obs `2026-08-20T20:15:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,放寬 TS compiler 範圍: 「or at least in examples」+「and the dep stdlibs in stdlibs」——如果完整 TS compiler 太大,至少…** — obs `2026-08-20T20:14:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新構想: 「WE NEED A TS COMPILER in the stdlib」——要求把一個真正的 TypeScript 編譯器做成 PARENA stdlib 模組(不只是 PARENA 輸出 …** — obs `2026-08-20T20:14:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,JS/V16 願景細節補充: 「WHEN WE NEED WTO WRITE JS WRITE BOTH VCVANILLA AND TS」——要求未來 JS 目標輸出要同時支援純 JS 和 TypeS…** — obs `2026-08-20T20:14:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「PARENA SYNTAX」——延伸 JS/V16 願景,強調要用 PARENA 自己的語法(S-expression),不是 JS 語法。併入既有記錄,回到 defstruct 驗證。** — obs `2026-08-20T20:14:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,持續補充 JS engine(V16)願景細節: 「or whatever the fuck 46 does we will do it better」+「js can run on parena at…** — obs `2026-08-20T20:13:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,玩笑命名: 「ours is v16」——如果之後真的做 JS 引擎,命名玩笑性地叫 V16(V8 的雙倍)。純命名色彩,不影響工作,回到 defstruct。** — obs `2026-08-20T20:13:10Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,持續擴大願景: 「lets do all the BS optimizations that v8 does」——延伸剛才的 JS engine 構想,希望做到 V8 等級的最佳化(JIT、inline…** — obs `2026-08-20T20:13:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,兩個新的大範圍構想: 「make sure we do tree shaking and all that bullshit」——要求 PARENA 的建置要有真正的 tree shaking(死碼消除…** — obs `2026-08-20T20:12:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,連結既有設計: 「reinfoorce our mesh network packet radio goals」+「so it synergizes」+「continue as such」——要求新的藍…** — obs `2026-08-20T20:11:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再補充: 「but the top level deps」——進一步釐清:一般性的剪貼簿/藍牙/WiFi 基礎 API(primitive bindings)應該放在 stdlib 頂層(供其他套件依賴…** — obs `2026-08-20T20:11:16Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充範圍: 「under pentest where it makes sense」——確認藍牙/WiFi API 應該放在 stdlib/pentest/ 底下(呼應既有 wireless.prn =…** — obs `2026-08-20T20:11:07Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新 stdlib 需求(文字有點破碎): 「build alkl of the clipper apis into the stdlib btlte wifi all of it」+「into the …** — obs `2026-08-20T20:10:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「continue marching towards our stated goals」——確認繼續往 mod-surface API 完整可編譯的方向推進,下一個目標是 defstruct(稍早已確…** — obs `2026-08-20T20:09:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder確認優先權: pentest stdlib 優先於 linked list 和 blog renderer 升級。開始建置 stdlib/pentest/*。** — obs `2026-08-20T20:00:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,根因確認完畢(讀完 IDUNA/internal/blog/render.go 全文): toParagraphs() 是刻意設計的『窮人版 markdown』——依空行分段包 <p>,並對每段內容整段…** — obs `2026-08-20T19:58:14Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,確認真實根因 + 修復方向: 「fix it on the render side somehow」+「do an initial templating passs or something」+「usi…** — obs `2026-08-20T19:57:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,回報真實 render bug: 「you have been writing a lot of blog posts with html tags raw in the render somehow」…** — obs `2026-08-20T19:57:10Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新 stdlib 需求: 「add linked list to te stdlib」——要求把 linked list 加進 PARENA stdlib(vec/map 已有,linked list …** — obs `2026-08-20T19:56:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,語言設計問題: 「fo we need structs to help us with composable tests and fakes?」——問 PARENA 是否需要 defstruct(一般記…** — obs `2026-08-20T19:55:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,持續連結: 「this has to do with templates and the meta norn loop and tehe zero points theorems」——把 PHP 樣板語…** — obs `2026-08-20T19:49:52Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,PHP 構想再延伸: 「our in house PHP implementation that includes PARENA can be written in PARENA」——構想自建的 in-…** — obs `2026-08-20T19:49:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,連結既有概念: 「this ties intop our norn zero opoints meta loop」——把 PHP/PARENA 內嵌構想連結到既有的 NORN(HQ-SPEC 系列 re…** — obs `2026-08-20T19:46:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「like php is the ultimate template langiageuage」——延伸剛才的玩笑構想,PHP 本身作為『終極樣板語言』的角度來看待 PARENA-in-PHP …** — obs `2026-08-20T19:46:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,PHP 構想繼續發散(玩笑性質): 「like maklike make themn m write parena inline in the php files」+「thats hilarious」—…** — obs `2026-08-20T19:46:32Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,PHP 構想延伸(仍在探索階段): 「the parena compiler and also we can make some bullshit so parena runs on php but h…** — obs `2026-08-20T19:46:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新的大範圍構想: 「we are going o need to build our own in house php 5 or 7 or whatever」+「with parena compiled…** — obs `2026-08-20T19:45:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,明確授權: 「i dont know」+「figure it out」——把剛才『PARENA 編譯成 Go 模組 vs Go 呼叫進 PARENA』這個架構問題完全授權交給我判斷,之後真的動手做 TI…** — obs `2026-08-20T19:44:49Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,開放式架構思考: 「maybe parena compiles into go modules? or go calles into parena mayybe both」——思考 fatbaby 修復…** — obs `2026-08-20T19:44:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「yes fatbaby is mission critical」+「but fix it with parena if possible」——確認 S189-41 發現的 fatbaby 下游問題(…** — obs `2026-08-20T19:44:25Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補完自我更新機制細節: 「it receives and validates an updated as a mod plugin」+「and it compiles it and swaps it i…** — obs `2026-08-20T19:43:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充自我更新構想: 「like it has parena compiler built in」——具體化剛才的自動更新問題:PITVIPER 內建 PARENA 編譯器本身,讓它能自己拉新的 PARE…** — obs `2026-08-20T19:43:02Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新問題: 「can we make the pitviper client self updating with parena?」——詢問能否讓 PITVIPER client 自動更新,而且用 PAR…** — obs `2026-08-20T19:42:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「or at least use the bdd framework」——放寬/概括前一則指示,重點是 BDD(行為驅動開發)風格測試,firefly/gomega 只是實現方式之一。沒有新範圍。** — obs `2026-08-20T19:41:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,SAND 補充細節(尚未動工,記錄供未來實作參考): 「building the SAND editor」+「use ginkgo and gomega」——要求 SAND 的測試套件使用 Ginkgo…** — obs `2026-08-20T19:41:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「continuing hammering on PARENA」——確認要求回到 PARENA defenum 實作,fatbaby 管線健康檢查做完最後一步(確認 dashboard/newssit…** — obs `2026-08-20T19:41:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充要求: 「fix the acronyum」+「make it self referential if you can」——要求把 SAND 做成一個真正、完整的縮寫(不只是鬆散片段),且盡量做成自…** — obs `2026-08-20T19:37:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充命名邏輯: 「S EXPRESSION AND NOT DUMBSHIT」——確認 SAND 這個名字的由來跟『S-expression』(PARENA 自己的核心語法,呼應 NORTHSTAR.m…** — obs `2026-08-20T19:37:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,推翻剛發布的命名: 「just call it the SAND editor」——在 Tyler 的『Naming JEWEL』文章才剛發布上線幾分鐘後,創辦人再次改名,這次不再強調甲蟲主題,直接要求…** — obs `2026-08-20T19:37:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,關鍵澄清,大幅提高可行性: 「build the go parena plugins」——確認架構跟 editor/plugin.prn 完全一樣的模式:不是要 PARENA 本身憑空長出 HTTP/J…** — obs `2026-08-20T19:36:24Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,擴大範圍: 「a true TINA desk engine」+「in PARENA」——要求把 TINA 自動發布規則做成一個真正的『TINA desk engine』(類似交易桌分析引擎的概念),而…** — obs `2026-08-20T19:36:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「full disclousures as usual」——要求新的 TINA 自動發布規則沿用既有的完整揭露/免責聲明慣例(呼應既有的『TINA: CAMELS — What We Won't…** — obs `2026-08-20T19:35:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新自動化需求: 「and start publishing TINA stories based on press releases that come through on the same day …** — obs `2026-08-20T19:35:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新任務: 「check all the fatbaby data pipelines」+「make sure they are healthy and collecting press releases…** — obs `2026-08-20T19:35:29Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再次確認: IRONCLAD 維持被否決,不會使用。已經改用 GPT-2 生成 + TYLER 實際命名的方案,不受影響,繼續照計畫寫部落格文章。** — obs `2026-08-20T19:34:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「do the blog post on the new editor name」+「make it good」——確認 GPT-2 生成的 4 個結果已經全部跑完(不是真正的甲蟲名候選,而是這個 f…** — obs `2026-08-20T19:34:23Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,持續重申方向: 「keep hammering on parena stdlib」+「marching to self hgosted」(=self-hosted)+「and the editor」——…** — obs `2026-08-20T19:33:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新研究任務: 「look into the exotic auttocurriculum stuff」+「our training pipeline for REDGARDEN」+「add any mi…** — obs `2026-08-20T19:32:55Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,確認方向: 「keep pushing on defenum」——確認繼續 PARENA mod-surface API 下一個真正阻礙:defenum(讓 editor/events.prn 的 Ed…** — obs `2026-08-20T19:32:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,標記為 critical bug,明確要求立即中斷手上工作切換過去: 「there is a copy paste bug - like i can copy the text out but when…** — obs `2026-08-20T18:00:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,結構安排: 「into a followup naming blog post if the other one is already done」+「not sure if the tone mixes…** — obs `2026-08-20T17:17:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充生成鏈細節: 「chain the feedback on the 4 seeds on the fib up to whatever is roughly 250」——確認生成長度沿費波那契數列遞…** — obs `2026-08-20T17:15:26Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充 GPT-2 生成參數: 「pon a fib for characters returned」(推測=put on a fibonacci for characters returned)+「4 …** — obs `2026-08-20T17:15:15Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,推翻先前命名: 「IRONCLAD sucks have tyler name it」——否決 IRONCLAD 這個名字,明確要求由 TYLER(角色/劇本引擎)來命名,不是我直接選。「call ou…** — obs `2026-08-20T17:15:06Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「have tyler name it in the blog post if its not named already」——若 IRONCLAD 這個 fork 還沒命名,要讓 TYLER 角色在…** — obs `2026-08-20T17:14:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,佇列處理順序指示: 「then all the rest in reverse ofrder lifo more or less」+「deps order」+「name that bitch first…** — obs `2026-08-20T17:14:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補完+重新排序: 「and then do another tyler followup blog spotlight on PARENA and what it brings to the ecosy…** — obs `2026-08-20T17:13:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「read the keynoat state of the ecosystem blog」(keynoat=keynote 打字錯誤)——要求閱讀『State of the Ecosystem』(以…** — obs `2026-08-20T17:13:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 「continue hammering on PARENA」(重申優先權,持續進行)+「then do a followup to the product update with tyler」——PA…** — obs `2026-08-20T17:12:55Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,連續訊息: (1)「but the native PARENA implementation of an ide we can use to work with our vps with」——重申 IR…** — obs `2026-08-20T17:12:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清 IRONCLAD 的定位: 「for the ide」+「same stated goals as pitviper exactly」——確認 IRONCLAD 是專門給『用 PARENA 寫的 …** — obs `2026-08-20T17:12:11Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新命名決定: 「choose a beetle name for the fork」+「instead of pitviper (ANAGRAM OF SHANKPIT)」——確認『rewrite pi…** — obs `2026-08-20T17:12:02Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,提高 vim copy-paste bug 重要性: 「if we have to drop into a bare metal copy paste must work this tool unstu…** — obs `2026-08-20T17:11:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,精確化: 「its kind of pointless except it does work not in vim」——澄清 copy-paste 其實在 PITVIPER 一般情況下有效,問題精確侷…** — obs `2026-08-20T17:10:36Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新回報,解釋剛才的『~』(其實是在測試 copy-paste): 「oh wait copy paste doesnt work in vim」——複製貼上在 PITVIPER 裡的 vim 中不能用。…** — obs `2026-08-20T17:10:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充使用情境: 「instead of git bash for if i have to copy paste」——說明 PITVIPER 在其工作流程裡取代 Git Bash 的角色,特別是需要複製…** — obs `2026-08-20T17:10:08Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,加強前一則: 「i use that shit in my main workflow now」——確認 PITVIPER 已經是創辦人日常主要工作流程的一部分,提高『不能弄壞』的重要性。持續遵守,現有…** — obs `2026-08-20T17:09:54Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,務實提醒: 「i still need pitviper to work」——提醒 PARENA 重寫的長期願景不能犧牲 PITVIPER 現有的真實可用性,呼應稍早『dont broke what c…** — obs `2026-08-20T17:09:48Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充範圍: 「before rewriting」+「if we have crazy deps for pitviper」——確認『wrap all the deps in parena modules…** — obs `2026-08-20T17:09:41Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新要求: 「wrap all the deps in parena modules」——要求把相依套件包裝成真正的 PARENA module。先確認現況:VS0 目前是否真的處理 (module ..…** — obs `2026-08-20T17:09:30Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,節奏/魄力提醒: 「1 step forward 2 steps back」+「consider 2 steps forward」+「2 steps frward」——鼓勵不要只走保守的一小步又退回去,…** — obs `2026-08-20T17:09:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,授權範圍擴大: 「fill in any parena implementation gaps as needed as you work iteratively minding deps」+「itic…** — obs `2026-08-20T17:08:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清規模,大幅縮小: 「right into effing PARENA in examples」+「built with bazel」+「of course」——確認『port it』其實是指:把剛才…** — obs `2026-08-20T17:08:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,推進指令: 「you have a working implementation port it」——要求把現有『可運作的實作』(推測指 PITVIPER 現有的 Go/SDL2/vterm 實作)真的…** — obs `2026-08-20T17:08:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,澄清規模,解除疑慮: 「with the mod surface as the first feature」——確認『rewrite pitviper in pure parena』是長期願景的具體化,…** — obs `2026-08-20T17:07:59Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重大新指示(規模疑似很大): 「rewrite pitviper in pure parena」——要求把 PITVIPER 整個(目前是約 690 行的 Go SDL2 終端機模擬器)改寫成純 PAR…** — obs `2026-08-20T17:07:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,確認方向: 「continue with the mod surface into pitviper」——確認繼續 mod-surface API 的下一個真正阻礙:函式型別參數(handler : (…** — obs `2026-08-20T17:06:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「just make up the color scheme whatever is standard for that style syntaxes」——語法高亮的配色不用特別設計,採用該語系…** — obs `2026-08-20T16:59:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新功能需求: 「make sure we are set up to do full syntax highlighting in pitviper start with PARENA syntax」—…** — obs `2026-08-20T16:59:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新的具體回報: 「also the color changing in claude is only sometimes firing」——Claude Code 在 PITVIPER 裡的顏色變化(A…** — obs `2026-08-20T16:58:42Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充視覺參考: 「like its an old web dev trick」+「or even in photoshop」——澄清剛才的字元陰影想法是指經典的 CSS text-shadow 雙層陰影…** — obs `2026-08-20T16:57:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新的視覺打磨想法: 「use shaders to add crisp white and dark grey shgadows to the tops and bottoms of the lette…** — obs `2026-08-20T16:57:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,字型辨識自問自答,已解決: 「but im still not seeing what im guessing is the jet brains font unless this is the jet…** — obs `2026-08-20T16:57:19Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重要設計限制,補進 S189-27: 「im still just seeing the bare bones font which i love i want that to be defautlt …** — obs `2026-08-20T16:56:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,收斂最終優先權: 「but fix the glyph issues first」+「with PARENA」+「so do that mod work」——在這一串 vim/tmux/scroll 診…** — obs `2026-08-20T16:56:08Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,關鍵澄清,排除 GFD bar 假設: 「usually when the screen is full it scrolls not in pitviper」+「in ssh」——確認情境是純 SSH…** — obs `2026-08-20T16:55:50Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,更多細節: 「also when i am typing commands the pane doesnt scroll」+「we are in tmux」——確認情境是 tmux 裡面用 vim,底部…** — obs `2026-08-20T16:55:35Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充更精確的症狀描述: 「i cant see the command si type they are like below the window」——確認不是『看不到』而是『渲染位置跑到視窗可視範圍…** — obs `2026-08-20T16:55:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新的具體 vim 渲染回報: 「vim works except i cant see the part where its telling me quit without saving or what…** — obs `2026-08-20T16:55:09Z`. CURATED: 2026-09-25.
+- [ ] **Founder確認: 對剛才發現的 vterm.Screen.Resize() 真實 out-of-bounds crash 風險(scrollRegTop/scrollRegBot 在 resize 後沒有跟著更新,垂直縮小視窗時可能索…** — obs `2026-08-20T16:54:31Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,把先前針對 vterm/ncurses 修復的『make it a mod』指示,擴大成一條通用政策: 「make all improvements as api mod plugin surface …** — obs `2026-08-20T16:52:45Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充更具體的重現條件: 「yea when you scale pitviper window vertical it breaks it」——確認稍早 S189-32 記錄的『放大視窗後畫面不重繪』真…** — obs `2026-08-20T16:52:31Z`. CURATED: 2026-09-25.
+- [ ] **已完成: FATBABY_NEWSWIRE 新聞稿「PARENA Eats the Codebase From the Outside In」發布到 OKEMILY blog(https://okemily.com/blog/parena…** — obs `2026-08-20T16:47:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,提高優先權: 「prioritize the press release about PARENA and the stdlib and the philosophy and BAZEL and the…** — obs `2026-08-20T16:46:06Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,延伸 todo affordance 想法: 「havhave like y pull tup the special slash command that chats into your own pe…** — obs `2026-08-20T16:45:20Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,肯定目前運作模式: 「like when i chat right now i can take notes」+「thats cool」+「pave the cow pats」(=pave the co…** — obs `2026-08-20T16:44:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新指示: 「we need to build todo affordances into GFD nmnud gui」(推測 nmnud = mud 打字錯誤)——要求在 GoblinFoxDragon…** — obs `2026-08-20T16:44:30Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新指示: 「then do a FATBABY NEWSWIRRE press release to the blog about PARENA」——要求在 #target/mod-surface 這波…** — obs `2026-08-20T16:43:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補完流程最後一步: 「and then main line the mod on by default once we know it works」——確認完整流程:先做成可關閉的 mod → 驗證確實…** — obs `2026-08-20T16:43:00Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充架構方向: 「make it a mod」+「we can turn on」+「to fix it first」——連起來讀是:vterm/tmux/ncurses 渲染修復不要直接寫死進 PITV…** — obs `2026-08-20T16:42:56Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,叮嚀: 「dont broke what currently works doing weird shit」——提醒現在做的 #target/inline-c 新功能不能破壞既有已經在跑的東西,呼應本 …** — obs `2026-08-20T16:42:47Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再次重申優先權: 「again mod surface」+「parena」——確認現在正在做的 PARENA emit.c #target/inline-c FFI 機制(mod-surface API…** — obs `2026-08-20T16:42:40Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重要澄清,可能降低整批 bug 回報的可信度: 「im on an old version maybe we fixed it」——創辦人意識到自己本地跑的 PITVIPER 可能是舊版本,稍早這一整串…** — obs `2026-08-20T16:42:34Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再補充: 「yea vim in tmux no worky good in pitviper」——vim 在 tmux 裡於 PITVIPER 中運作不良,持續同一條 tmux/ncurses 渲染問…** — obs `2026-08-20T16:42:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「im not sure if its cause i am messing with the size of the window」——對剛才的『放大視窗後畫面不重繪』回報自己也不確定是否是自…** — obs `2026-08-20T16:41:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time回報,可能是即時阻斷性問題: 「i tried to expand the screen and now nothing is redrawing」——創辦人剛才嘗試放大/調整 PITVIPER 視窗大小…** — obs `2026-08-20T16:41:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再次確認: 「yea tmux with the ncurses stuff or something is rough」——維持同一條線索(tmux/ncurses 在 PITVIPER 裡體驗不佳)…** — obs `2026-08-20T16:41:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,語氣轉為非阻斷性反思: 「but if a frame is so flashy we dont... right now its an affordance for me」+「ideally it w…** — obs `2026-08-20T16:40:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,提出根因假設: 「when the stuff animates it flashes around the screen i think its cause we dont have those gl…** — obs `2026-08-20T16:39:52Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「the tmux integration is a bit like flashy」——進一步描述 tmux 相關的閃爍/flashy 視覺問題,持續同一條線索。** — obs `2026-08-20T16:39:33Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充: 「its tmux is part of it」——確認稍早的 GPU shader/閃爍問題跟 tmux 有關,呼應更早已回報的「tmux with claude code is causin…** — obs `2026-08-20T16:39:22Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新問題: 「can we use shaders on the gpu to reduce the flickering」——詢問能否用 GPU shader 降低 PITVIPER 畫面閃爍,呼應稍早…** — obs `2026-08-20T16:39:17Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,降低急迫性: 「like it kinda works dont get me wrong」+「we can ship it like this」+「copy past works i think」——…** — obs `2026-08-20T16:38:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,確認排序: 「fix it with parena」+「mod surface first then the improvements」——確認 vterm/ncurses 相關修復最終要用 PAREN…** — obs `2026-08-20T16:38:05Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,擴大回報範圍(同一串 htop 討論延伸): 「i think we are missing some interprative interpolation tech or something」+「i …** — obs `2026-08-20T16:37:53Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time回報真實 bug: 「htop doesnt animate at all on pitviper」——htop 在 PITVIPER 裡完全不會動畫更新,比之前「text is kind of craz…** — obs `2026-08-20T16:37:37Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,收斂優先權: 「keep crunching on PARENA」+「especially the PITVIPER integration」——在剛才一連串快速發散的指示(crystal glyph …** — obs `2026-08-20T16:36:12Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新指示: 「add imagemagic all those apis to PARENA stdlib」——要求把類似 ImageMagick 的影像處理 API(resize/crop/conver…** — obs `2026-08-20T16:36:01Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充縮圖處理細節: 「you can just slam the images down to tiny」+「crop them if you can」——針對剛才的 promptoverse thum…** — obs `2026-08-20T16:35:51Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time回報真實 bug: 「you can prompt it for new shit but it wasnt working earlier」——回報 promptoverse 的 prompt/生成新內…** — obs `2026-08-20T16:35:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新指示: 「use the thumbnail creation pipeline to create like a fibonacci scale of little compressed versi…** — obs `2026-08-20T16:35:43Z`. CURATED: 2026-09-25.
+- [ ] **Founder補充澄清 crystal/main.go 符號渲染的分階段目標: 「yes once we get the symbols working with image assets like textures we can the…** — obs `2026-08-20T16:35:04Z`. CURATED: 2026-09-25.
+- [ ] **Founder澄清回覆兩點: (1)「use annotations and promptoverse」= 針對 crystal/main.go 的符號渲染,改用 promptoverse(既有 AI 圖片生成/discovery pip…** — obs `2026-08-20T16:34:13Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,新問題(能力詢問): 「are you able to use your magic gcloud context to provision the firebbase stuff we need fo…** — obs `2026-08-20T16:32:38Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,語意不明確待澄清: 「use annotations and promptoverse」——出現在剛才 crystal/main.go 字型渲染 bug 討論串中,但 promptoverse(IDUN…** — obs `2026-08-20T16:32:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time回報真實 bug: 「ok none of my stuff for crystal/main.go is working except like」+「moneysign」+「and f」——在 PITV…** — obs `2026-08-20T16:32:28Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,重申排序: 「all api mod surface first」+「PARENA all of it」——重申並加強稍早已有的「plugin system first」「mod surface fir…** — obs `2026-08-20T16:28:18Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,再次澄清: 剛才「sepia ish theme」其實指的是 Solarized(創辦人自己確認:「solarized?」「solarized light??」),並補充第三個規格點:「and the …** — obs `2026-08-20T16:28:03Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time,補充規格細節: PITVIPER GUI IDE 元件用「sepia 色調」調色盤,終端機本體維持純黑不動(創辦人:「use that popular sepia ish theme for color…** — obs `2026-08-20T16:27:44Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: 要求 PITVIPER 的 affordances(GUI popout 面板/widget)要套用 EmilyOS 的 styleguide** — obs `2026-08-20T16:26:58Z`. CURATED: 2026-09-25.
+- [ ] **Founder real-time: PITVIPER 仍然看不到 compacting 對話的顏色閃爍動畫和 loading bar（可能是另一種自訂 glyph 動畫，跟先前修好的 Braille spinner bug 是同類但不同…** — obs `2026-08-20T16:21:05Z`. CURATED: 2026-09-25.
+- [ ] **創辦人補充:「i think tmux with claude code is causing some of the display weirdness idunno the colors dump out sometimes」——PI…** — obs `2026-08-20T16:14:37Z`. CURATED: 2026-09-25.
+- [ ] **創辦人補充精確診斷:「all the claude little star animations are ?」「in PITVIPER」——確認先前回報的「Claude Code 動畫渲染異常」根因跟稍早修好的 box-drawing 問…** — obs `2026-08-20T16:11:36Z`. CURATED: 2026-09-25.
+- [ ] **創辦人真實回報,連續多則:「somehow claud code renders weird in pitviper」→「like the text is kind of crazy randomly updating」→「i think…** — obs `2026-08-20T15:57:53Z`. CURATED: 2026-09-25.
+- [ ] **創辦人真實回報:「the wasm mud gui is still a blank screen」——本 session 稍早完成的 GFD web(WASM)client 工作(WebSocket relay + nginx wss …** — obs `2026-08-20T15:55:55Z`. CURATED: 2026-09-25.
+- [ ] **Stalwart Mail Server 研究(創辦人:「start doing the research into STALWART email servers」,無法即時上網查證,依既有知識提供基於訓練資料的真實摘要,標註可能過時):…** — obs `2026-08-20T15:00:45Z`. CURATED: 2026-09-25.
+- [ ] **Google Cloud Shell API 已在 project-d24a71e9-2daf-4b2d-917 上啟用(gcloud services enable cloudshell.googleapis.com,確認成功)。創辦人…** — obs `2026-08-20T14:54:54Z`. CURATED: 2026-09-25.
+- [ ] **創辦人:「where we at with that google terminal based ide? i literally need you to do it」→ AskUserQuestion 確認為 Google Cloud …** — obs `2026-08-20T14:53:25Z`. CURATED: 2026-09-25.
+- [ ] **創辦人:「and vault integration for password management」→「its built into iduna already」——真實查證確認 IDUNA 已有真實 Vault 系統(internal…** — obs `2026-08-20T14:40:25Z`. CURATED: 2026-09-25.
+- [ ] **創辦人具體點名,連續多則:「backtrack」→「or whatever the newest swiss army knife bootable linux」(即 Kali Linux,BackTrack 的後繼者,真實、業界標準的滲…** — obs `2026-08-20T14:38:43Z`. CURATED: 2026-09-25.
+- [ ] **創辦人即時指令:「std libs for full pen test tools」——PARENA stdlib 新增滲透測試工具套件。比照本 session 已建立的判斷,FFI 綁定真實、標準、合法的既有工具(nmap 掃描、真實 …** — obs `2026-08-20T14:38:24Z`. CURATED: 2026-09-25.
+- [ ] **創辦人即時指令,PARENA networking stdlib 延續:「also we need any networking primatives for a vpn and beyond」+「also our domains are…** — obs `2026-08-20T14:35:09Z`. CURATED: 2026-09-25.
+- [ ] **創辦人:「we need to build a FIRE TTS model into pitviper」→ AskUserQuestion 確認是真實、具體的 F5-TTS(SWivid/F5-TTS,2024 真實開源 flow-ma…** — obs `2026-08-20T14:32:43Z`. CURATED: 2026-09-25.
+- [ ] **創辦人真實新方向,大規模、獨立於目前 PARENA/PITVIPER 工作:「and then also github is a single point of failure」→「we need to start building ou…** — obs `2026-08-20T14:29:30Z`. CURATED: 2026-09-25.
+- [ ] **創辦人即時指令,PARENA stdlib 延續:「PARENA should help address mempry issues」(呼應 region 型別系統本身就是記憶體安全的核心賣點,已經是 PARENA 的既有定位,非新套件)…** — obs `2026-08-20T14:23:48Z`. CURATED: 2026-09-25.
+- [ ] **創辦人揭示 PITVIPER 真正的整體願景:「basically i am extending my IDE which is actually this VPS」——PITVIPER 不只是終端機模擬器,而是把這台 VPS 本身當成「…** — obs `2026-08-20T14:19:15Z`. CURATED: 2026-09-25.
+- [ ] **創辦人即時指令,連續多則,PITVIPER 字形渲染主題延續:「ensure pitviper can render all utf8 characters」+「import a nice font like fira pro」+「i t…** — obs `2026-08-20T14:17:34Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令:「build all emojis into pitviper」——延續剛才的 box-drawing 字形修復。真實架構限制:PITVIPER 目前的字形系統是單色、程式化畫線的點陣圖(8x13,box-drawing …** — obs `2026-08-20T14:01:34Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令:「add testing to the stdlib」——PARENA 自己的測試框架(比照 Go testing 套件的極簡精神),讓 PARENA 程式(含未來的 stdlib 套件本身)可以寫真正的單元測試。緊接在 …** — obs `2026-08-20T13:56:22Z`. CURATED: 2026-09-26.
+- [ ] **創辦人重大轉向指令,連續多則:「i think PARENA can save it」(針對 PITVIPER tmux/字形 bug)→「all in on PARENA stdlibs and only build out the o…** — obs `2026-08-20T13:34:40Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令:「give pitviper quality of life improvements inspired by photoshop keybindings」→「like for zoom and stuff」→「anyth…** — obs `2026-08-20T13:18:39Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令,延續同一 thread:「then crunch on PARENA until we can dog food it into pitviper to fix our issue」+「SSH is going to be…** — obs `2026-08-20T13:17:59Z`. CURATED: 2026-09-26.
+- [ ] **Gemini CLI Vertex AI 設定進度:.bashrc 已加入 GOOGLE_GENAI_USE_VERTEXAI/GOOGLE_CLOUD_PROJECT(project-d24a71e9-2daf-4b2d-917,與 p…** — obs `2026-08-20T13:16:47Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令,兩則:(1)「we can do some fancy stuff like v8 with our compiler i bet to make it groovy」——V8 風格 JIT 編譯的構想,套用在 PAREN…** — obs `2026-08-20T13:03:06Z`. CURATED: 2026-09-26.
+- [ ] **創辦人持續澄清「map builder affordances」的真正需求:「like the actual affordances of how the actual editor interface gets build and th…** — obs `2026-08-20T12:41:59Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令:「can we build map builder affordances into the stdlib if thats a thing?」經 AskUserQuestion 確認為關卡/世界地圖編輯器(terrain…** — obs `2026-08-20T12:40:23Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指令(延續同一 PARENA thread):「and matplotlib」——比照先前 numpy/scipy/pandas 對應套件(array/linalg/stats/dataframe)的模式,新增 matplotl…** — obs `2026-08-20T12:34:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, dense burst, same PARENA/PITVIPER thread: "we need the building blocks for the sql drivers" -> "we c…** — obs `2026-08-20T12:29:10Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, AskUserQuestion resolved 'something currently broken in PITVIPER' -- "pitviper is weird right now it…** — obs `2026-08-20T12:24:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: resolves NORTHSTAR's own previously-open 'editor shell: Electron/Tauri/GTK/SDL2+ImGui/ncurses+Tree-s…** — obs `2026-08-20T12:22:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Erlang-scope AskUserQuestion resolved 'OTP ergonomics only' -- gen-server/supervisor/ETS-style stdli…** — obs `2026-08-20T12:15:16Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: resolved codec-scope AskUserQuestion with 'FFI-bind real libs' (matches linalg's own BLAS/LAPACK pre…** — obs `2026-08-20T12:10:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, same PARENA thread, new direction: "and full audio apis" -> "we are going to build djsoftware in PAR…** — obs `2026-08-20T12:10:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: PARENA stdlib planning wraps up with the previously-flagged 'net -- not designed' gap now resolved f…** — obs `2026-08-20T12:06:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, same PARENA thread: "SDL2 is built in" (sdl2 ships as a built-in/core-tier stdlib package, no import…** — obs `2026-08-20T12:05:54Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: PARENA stdlib expansion continues -- "also the stdlibs we need for the editor" (parena/plugin, paren…** — obs `2026-08-20T12:05:07Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: PARENA STDLIB — "do any remaining dependency planning." Concrete gap: expr's bindings:&Map and awk's…** — obs `2026-08-20T12:03:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: PARENA regex should span multiple engine packages (regex/nfa linear-guarantee, regex/pcre full Perl-…** — obs `2026-08-20T12:00:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: PARENA stdlib should include elite-level regex support -- "also ensure we have like elite elite elit…** — obs `2026-08-20T11:59:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok where are the build artifacts?' -> 'for PARENA?' -> 'i see a bazel build.' Real gap found: PAREN…** — obs `2026-08-20T11:55:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'add any mor stdlib we think we will need for the vs0 of the mod api for GFD look at that northstar …** — obs `2026-08-20T11:53:40Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'add any more stdlib you can think of that would be needed to port gpt2alpinec' -- wants STDLIB.md e…** — obs `2026-08-20T11:50:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further stdlib extension: 'and pandas build pandas into the standard library' -- wants a pandas-equi…** — obs `2026-08-20T11:47:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'build system' -- confirms Bazel as PARENA's build system specifically. Logged per Principle 18. No …** — obs `2026-08-20T11:46:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'continue PARENA build it with BAZEL' -- wants PARENA development to continue, with Bazel as the bui…** — obs `2026-08-20T11:46:18Z`. CURATED: 2026-09-26.
+- [ ] **SHANKPIT CI STILL shows failure on the fix commit (3506e55) at the same 'Build Windows Client' step, despite the fix be…** — obs `2026-08-20T11:42:13Z`. CURATED: 2026-09-26.
+- [ ] **MJOLNIR CI investigation: confirmed this is NOT an independent code bug -- it's the exact same, already-known Firebase …** — obs `2026-08-20T11:34:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, PARENA stdlib extension: 'can we build scipy and numpy into the standard language of PARENA?' -> 'wh…** — obs `2026-08-20T11:30:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, emphatic repeat: 'FIX THE BRAWLPIT BUILD TOO' (all caps) -- second time asking (first was 'fix the b…** — obs `2026-08-20T11:21:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'design the standard librry' -- concrete PARENA stdlib design task, NORTHSTAR.md already flagged thi…** — obs `2026-08-20T11:19:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'iterate' -- wants a new installment in the 'Building at Infinity' series after I read the existing …** — obs `2026-08-20T11:19:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, correcting the earlier title: 'building at infinity rather' -- means the real existing post 'Buildin…** — obs `2026-08-20T11:19:29Z`. CURATED: 2026-09-26.
+- [ ] **Checked for 'Building the Plane Through Stillness' -- not found. Searched all 175 blog posts (title/slug/full record) a…** — obs `2026-08-20T11:15:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'read building the plane through stillness on the okemily blog' -- a specific existing blog post ref…** — obs `2026-08-20T11:15:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, reacting to the self-hosting note: 'not c' / 'silly.' Read as emphasis/confirmation, not a correctio…** — obs `2026-08-20T11:15:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok but after we have a compiler we also need to write parena in parena' -- a real, well-understood …** — obs `2026-08-20T11:15:09Z`. CURATED: 2026-09-26.
+- [ ] **PARENA spec fully read (docx, python-docx extraction). Real, concrete, well-specified language design, not vague chatbo…** — obs `2026-08-20T11:05:24Z`. CURATED: 2026-09-26.
+- [ ] **Found the real 'LANGUAGE SPEC FOUND' artifact: PARENA repo (emilyspringerton/PARENA) contains a real 3MB Word document,…** — obs `2026-08-20T11:04:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'clone me down skootz' -- confirmed PARENA repo exists (emilyspringerton/PARENA). Checking if 'skoot…** — obs `2026-08-20T11:03:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'PARENA' -> 'upstream in github.' Clarifies (doesn't contradict) the AskUserQuestion answer: build P…** — obs `2026-08-20T11:03:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, PARENA resolved: 'New -- build it from scratch' (AskUserQuestion). PARENA is a new language+native-A…** — obs `2026-08-20T11:03:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, PARENA now sounds like build-from-scratch, not an existing found project -- contradicts earlier 'LAN…** — obs `2026-08-20T11:00:51Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'parena is the native API does that make sense' -- clarifies PARENA is a native (C-level?) scripting…** — obs `2026-08-20T11:00:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, PARENA characterization: 'its like EDU scripts scary older sister' -- colorful description suggestin…** — obs `2026-08-20T10:59:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more PARENA direction: 'then northstar that bitch and build it pure before we have to think about ho…** — obs `2026-08-20T10:59:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, clear sequencing directive: 'backlog doump sprint plan everything' -> 'then crunch on only PARENA' -…** — obs `2026-08-20T10:58:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new thread, excited/all-caps: 'LANGUAGE SPEC FOUND' -> 'PARENA UPSTREAM' -> 'ITS AN EDITOR AND A LAN…** — obs `2026-08-20T10:55:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: sudo-queue/18 has been run ('good call just ran it assume its fixed until you hear otherwise'). Logg…** — obs `2026-08-20T10:55:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, real bug report on the just-shipped GFD web work: 'web GFD is a blank screen.' Confirms the honest l…** — obs `2026-08-20T10:47:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, camp/minion balance tuning ask: 'more minions spawned early game and after they spawn' -- likely wan…** — obs `2026-08-20T10:46:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more King visual elaboration: 'and spells or something' / 'more threatening' -- Kings should have vi…** — obs `2026-08-20T10:46:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'the 4 kings need health bars and name tags' -- direct, scoped follow-up to the Four Kings rendering…** — obs `2026-08-20T10:46:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, final elaboration on the Flow upkeep-tax bounty: 'so if the winning team gets careless there can be …** — obs `2026-08-20T10:46:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirming: 'as a come back mechanism' -- matches my own read of the Flow-upkeep-tax ask (bounty-sty…** — obs `2026-08-20T10:45:57Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new economy mechanic for REDGARDEN + GFD Battlegrounds: 'also add an upkeep tax on flow... the more …** — obs `2026-08-20T10:45:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ping-system design refinement, ties into an EXISTING built system: 'and especially if im winning im …** — obs `2026-08-20T10:44:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further ping-system design notes, still ideation-phase: 'party of the leaky gistalt for sure' (possi…** — obs `2026-08-20T10:44:11Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, elaborating the ping-system idea, self-flagged uncertain: 'in the ai' -> 'both heuristically and in …** — obs `2026-08-20T10:44:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'in the ai' -- no clear standalone context (possibly a fragment of the ping-system message, e.g. bot…** — obs `2026-08-20T10:43:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, two more real feature asks queued behind the in-progress buff-HUD fix: 'also my team is unaware of t…** — obs `2026-08-20T10:43:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'so you can have the ui match for both GFD and REDGARDEN' -- confirms the buff-HUD fix (and by exten…** — obs `2026-08-20T10:43:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new feature ask: 'go ahead and add the damage log to REDGARDEN' -- a real combat/damage log feed (wh…** — obs `2026-08-20T10:43:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, style direction for the buff-HUD fix: 'remember the duck possibly telekenetic interface for the buff…** — obs `2026-08-20T10:43:05Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new bug report from live play: 'i killed the purple king and couldnt even tell if i got a buff.' Pur…** — obs `2026-08-20T10:42:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'fix the brawlpit build' -- concrete instruction on S188-03's queued BRAWLPIT CI failure. Logged per…** — obs `2026-08-20T10:26:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'im ready to answer some of your questions about the ecowar econemy etc' -- explicit invitation to a…** — obs `2026-08-20T10:21:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: '15 and 15' -- no clear context, logging verbatim per Principle 18 rather than guessing at meaning. …** — obs `2026-08-20T10:21:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, status check questions: 'is slurp done?' -> answer: no, S187-03/S188-05 (Drive slurp feature, frog a…** — obs `2026-08-20T10:20:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, softening/refining the crystal-integration scope: 'but the crystal output can be used to provide a m…** — obs `2026-08-20T10:19:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, scope-defining detail on the crystal/terrain-seeding ask: 'you will have to add systems and entities…** — obs `2026-08-20T10:19:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more detail on the crystal/terrain-seeding ask: 'like let the crystal run for like 100 generations a…** — obs `2026-08-20T10:19:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new thread while GFD-web relay work is in progress: 'can we quickly generate some terrain and npcs u…** — obs `2026-08-20T10:19:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, emphasis: 'live demos that are more than just demos.' Reinforces 'ensure GFD web is live' -- wants a…** — obs `2026-08-20T10:17:58Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirming WOTAN's identity: 'there is a wotan site on okemily its like an esports hype page' -> 'st…** — obs `2026-08-20T10:17:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining GFD web exposure: 'ensure GFD web is live on okemily - link it from WOTAN' -- not the gener…** — obs `2026-08-20T10:16:54Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, via a different channel -- the actual GFD Battlegrounds in-game chat, relayed through IDUNA's chat_m…** — obs `2026-08-20T10:12:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, S187-03 concrete steps: 'ok i need an agent with the slurp permission' -> 'name the agent frog' -> '…** — obs `2026-08-20T10:02:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'github upstream ECOWAR created' -- new empty repo, same pattern as EXODUS's creation earlier this s…** — obs `2026-08-20T10:00:07Z`. CURATED: 2026-09-26.
+- [ ] **GFD-web research complete (Explore agent). Key findings: a real Emscripten WASM build of the actual GFD GUI client alre…** — obs `2026-08-20T09:58:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, priority clarification: 'so to be clear get the 4 kings working in whatever version you fork first.'…** — obs `2026-08-20T09:58:23Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further ECOWAR/hard-fork clarification: 'we want to hard fork the GFD version interface wise and we …** — obs `2026-08-20T09:57:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, rationale for the ECOWAR HARD FORK: 'in order to maintain easy hackability' -- forking into a fully …** — obs `2026-08-20T09:57:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, escalating the ECOWAR scoping (SECTION 176, NORTHSTAR.md §29): 'build ECOWAR' / 'separate lobby' / '…** — obs `2026-08-20T09:56:59Z`. CURATED: 2026-09-26.
+- [ ] **CI sweep complete across all 12 repos with GitHub Actions: 3 real failures found -- BRAWLPIT (f27f221a), SHANKPIT mainl…** — obs `2026-08-20T09:56:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more build-failure reports, less certain: 'the build is failing for mainline shankpit?' (uncertain) …** — obs `2026-08-20T09:56:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, two build failures surfacing from the 'check all the recent builds' instruction: 'the build is faili…** — obs `2026-08-20T09:56:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, two more details on GFD web exposure: 'use the regular iduna styleguide' (visual design should match…** — obs `2026-08-20T09:56:03Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'right into the footer' -- continuing the GFD-web-exposure ask, sounds like a link/embed for GFD's w…** — obs `2026-08-20T09:55:54Z`. CURATED: 2026-09-26.
+- [ ] **Four Kings investigation complete (Explore agent, thorough, file:line-verified). VERDICT: real bug, not deploy-lag or d…** — obs `2026-08-20T09:55:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, TOP PRIORITY override: 'top priority right now is to figure out the 4 kings situation and get GFD we…** — obs `2026-08-20T09:55:29Z`. CURATED: 2026-09-26.
+- [ ] **SHANKPIT bot investigation, final synthesis (grounded in real code, not speculation): found select_ctf_bot_intent() (pa…** — obs `2026-08-20T09:55:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining the SHANKPIT bot hypothesis: 'but maybe there is some level of understanding i dont know wh…** — obs `2026-08-20T09:54:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more detail on the SHANKPIT bot issue, converging on a real hypothesis: 'they need to get a bit more…** — obs `2026-08-20T09:54:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, scoping the AI cross-pollination experiment: 'mainline shankpit is ok to experiment on, we have 460 …** — obs `2026-08-20T09:53:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, two new threads: (1) bug report -- 'the shankpit bots are really twitchy and weird.' (2) exploratory…** — obs `2026-08-20T09:53:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, alternative hypothesis for the Four Kings discrepancy: 'maybe its an issue of documentation' -- i.e.…** — obs `2026-08-20T09:52:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, additional investigation lead for the Four Kings discrepancy: 'be sure to reference the possibly kin…** — obs `2026-08-20T09:52:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new bug report: 'where are the 4 kings anywhere? i played redgarden and i played gfd battlegrounds i…** — obs `2026-08-20T09:51:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, completing the slurp-button workflow spec: 'enqueues it in the background' / 'regular resiliency pat…** — obs `2026-08-20T09:51:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, CORRECTING my prior 'per agent directories = stick with service account' reading: 'the back office s…** — obs `2026-08-20T09:50:53Z`. CURATED: 2026-09-26.
+- [ ] **Research complete on the chess/Osaka-Garage/METALVERSE ask (Explore agent, read-only, no code changed). Key findings: (…** — obs `2026-08-20T09:50:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, major new feature ask: chess. 'also chess' / 'metalverse vs0 bots from osaka garage in FGD into 1v1 …** — obs `2026-08-20T08:01:23Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, pushing back on S187-04 being marked too-vague-to-scope: 'but i had also specified idempotent and lo…** — obs `2026-08-20T08:01:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, resolving the Google-login-vs-service-account fork from my last question: 'i guess we need per agent…** — obs `2026-08-20T08:01:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'did we figure out how to set up iduna google logins once im logged in with fran?' Checked, not buil…** — obs `2026-08-20T07:49:57Z`. CURATED: 2026-09-26.
+- [ ] **Answering two founder real-time questions with real findings, not guesses: (1) MJOLNIR SSH capability -- confirmed zero…** — obs `2026-08-20T07:16:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirming (not changing) existing behavior: 'to be clear pitviper needs to launch its own window no…** — obs `2026-08-20T07:12:07Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'oh that was on a different gcp i think' -- the Firebase console setup may be under a different GCP …** — obs `2026-08-20T07:10:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, Firebase thread continued: 'for the record i started setting it up on the console' / 'but i dont kno…** — obs `2026-08-20T07:09:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time question: 'also the human blocked firebase stuff - dont you have extended gcloud capabilities now tha…** — obs `2026-08-20T07:09:40Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time question: does MJOLNIR have SSH capabilities? Logged per Principle 18, checking MJOLNIR's codebase ne…** — obs `2026-08-20T07:09:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'from BRAWLPIT' -- clarifies Raccoon is an existing character from the BRAWLPIT repo, not a persona …** — obs `2026-08-20T07:05:05Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, four in a row: (1) 'make sure i have a play bat and an sdl i think i already said that but i dunno h…** — obs `2026-08-20T07:05:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'but it better not be the only way to paste something in pitviper' -- confirms middle-mouse-paste is…** — obs `2026-08-20T07:03:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further clipboard requirement: middle-mouse paste (X11-primary-selection-style: select text with the…** — obs `2026-08-20T07:02:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, copy-paste caveat: 'if copy paste has any quirks because of how terminal interrupts work etc' -- fla…** — obs `2026-08-20T07:02:51Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining the PITVIPER README scope: 'do go crazy detail on how to drive the terminal in the readme' …** — obs `2026-08-20T07:02:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure we are ready to go build passing installable client just like we have for all our games pitv…** — obs `2026-08-20T07:02:14Z`. CURATED: 2026-09-26.
+- [ ] **Smoke-testing the new apple signature after deploying signAppleBody -- this observation's own auto-filed apple should c…** — obs `2026-08-20T06:59:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, general guidance for this session's rapid-fire work: 'lets not bike shed too much but do try to make…** — obs `2026-08-20T06:58:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, self-flagged as uncertain: 'we need to do log streaming and then like idempotent commands or somethi…** — obs `2026-08-20T06:58:11Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, restating/confirming the Drive-ingest ask concretely: ensure a page exists in IDUNA's admin Back Off…** — obs `2026-08-20T06:57:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, NEW STANDING ORDER: all Apples must be signed with an anchor emoji (⚓) and a UTF-8 snowman (☃) going…** — obs `2026-08-20T06:57:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, stream-of-consciousness: 'i could just upload it but i need to find the mouse' / 'hmm' -- reads as f…** — obs `2026-08-20T06:56:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'double click enforced check emily os' -- read as: the Ingest action should require a double-click (…** — obs `2026-08-20T06:56:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, scoping the Drive-ingest ask further: UI affordances needed are (1) list the files (from IDUNA's exi…** — obs `2026-08-20T06:56:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'make her fran' -- unclear referent, logging verbatim per Principle 18 rather than guessing. Possibl…** — obs `2026-08-20T06:54:33Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, resolving the Google Doc/Drive access ask: the account needs to log in with Google (OAuth), and foun…** — obs `2026-08-20T06:54:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: for the Google Doc/Drive attachment (mentioned earlier, then explicitly tabled) -- founder now says …** — obs `2026-08-20T06:53:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, additional requirement on the PITVIPER-on-Windows ask: copy/paste has to work on Windows too (separa…** — obs `2026-08-20T06:53:11Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, resolving the Windows-path worry from the prior clarification: 'git bash figures it out' -- founder'…** — obs `2026-08-20T06:53:05Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further constraint on the PITVIPER SSH ask: it has to work on Windows too, not just Linux. Combined …** — obs `2026-08-20T06:52:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, clarifying the PITVIPER SSH ask: have it use the regular/default ssh key location (~/.ssh, standard …** — obs `2026-08-20T06:52:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, priority override ('above all else'): get PITVIPER SSH working. Prior BACKLOG entry (S127 area, SECT…** — obs `2026-08-20T06:52:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: flagged that the other Claude session (PID 2584, reboot-recovery session running in tmux pts/1, star…** — obs `2026-08-20T06:52:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: wants any data-science infrastructure needed exposed as real IDUNA APIs, backed by Python or whateve…** — obs `2026-08-20T04:46:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: wants an Emiree gear-status analysis over the last 16 days, analyzing git commits and Apples as a ti…** — obs `2026-08-20T04:45:10Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: naming resolved — METALVERSE is now what the founder is calling the GFD FPS lobby client (apps2/batt…** — obs `2026-08-20T04:44:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: suggests trying the broker proxy (fatbaby-broker.service, :8679) instead of hitting gpt2-serve direc…** — obs `2026-08-20T04:44:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: retry the fine-tuned Emily GPT-2 generation for a follow-up brainstorming blog post — wait up to 4 m…** — obs `2026-08-20T04:41:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (email integration continued) weighing the real tradeoff — either build real privacy guards around a…** — obs `2026-08-20T04:21:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (privacy/scope continued) email integration should be treated as a queryable source for now (on-dema…** — obs `2026-08-20T04:21:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: explicit privacy boundary — do NOT automatically log email contents into Apples or anywhere else. Ap…** — obs `2026-08-20T04:20:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: emailed the invented-language spec to emilyspringerton@gmail.com — once email read access works (app…** — obs `2026-08-20T04:20:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (email integration continued) wants a real 'emily key gmail-smtp' (or similar) CLI command to secure…** — obs `2026-08-20T04:19:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (email integration continued) offers to provide a password and use SMTP instead of the existing OAut…** — obs `2026-08-20T04:18:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (email integration continued) make it work for the GCP account we have attached; use Gary's email sp…** — obs `2026-08-20T04:18:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: we need to get the email integration fixed** — obs `2026-08-20T04:18:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: use Prompt-o-verse to generate textures for the destructible city being built in GFD's FPS 'lobby ed…** — obs `2026-08-20T04:17:56Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (accounts/funnel continued) build toward a feedback loop — get logins working on Prompt-o-verse firs…** — obs `2026-08-20T04:12:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (EmilyOS continued) exploring whether EmilyOS is 'the bare metal of our stack' — same framing patter…** — obs `2026-08-20T04:09:33Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (GFD web client repo continued) floats EmilyOS as a possible alternate home for the web client, but …** — obs `2026-08-20T04:09:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (GFD web client continued) delegates exact repo placement to Claude's judgment — 'build that into wh…** — obs `2026-08-20T04:08:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, urgent ('we need it yesterday'): GFD GUI client (with login) needs a web build — WASM or similar, fo…** — obs `2026-08-20T04:08:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: noting they need to go find/locate the invented-language spec themselves (action item for founder, n…** — obs `2026-08-20T04:07:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: self-corrected — METALVERSE isn't a new subdirectory/repo after all, it's a conceptual name for the …** — obs `2026-08-20T04:07:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (Construct/multiverse continued) most game clients don't have real logins yet, they self-mint connec…** — obs `2026-08-20T04:06:20Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (Construct/multiverse portal continued) arcade cabinets as the in-world affordance to jump between d…** — obs `2026-08-20T04:06:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (naming continued) acknowledges 'the construct' will collide with existing stack vocabulary but want…** — obs `2026-08-20T04:05:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: naming resolved — 'osaka garage' (mentioned earlier re: PITVIPER/multiverse portal) is being renamed…** — obs `2026-08-20T04:05:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (poker tournaments continued) poker tournaments can be built into the GFD MUD GUI client, same as th…** — obs `2026-08-20T04:04:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: recalls a card game inside an old Square Enix game (unsure which one, maybe FFIX) as a possible refe…** — obs `2026-08-20T04:04:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: build out tournaments into the GFD MUD GUI client** — obs `2026-08-20T04:04:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (Prompt-o-verse into newssite continued) specifically article thumbnails — AI-generated images with …** — obs `2026-08-20T04:03:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: bring in the tech from Prompt-o-verse into newssite somehow (unspecified which part — image generati…** — obs `2026-08-20T04:03:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (newssite sort continued) quick UI toggle to flip between different sort orderings** — obs `2026-08-20T04:03:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (newssite sort ordering continued) should have a settings option to configure sort ordering — defaul…** — obs `2026-08-20T04:02:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (newssite freshness continued) unsure whether published/ingested dates actually match the real PR da…** — obs `2026-08-20T04:02:11Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (newssite vision continued) build interactivity and widgets into the main site to expand functionali…** — obs `2026-08-20T04:01:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (newssite freshness complaint continued) product framing — newssite should be a hybrid of a Bloomber…** — obs `2026-08-20T04:00:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (FatBaby freshness check continued) expecting to see fresh data on some newssite pages specifically …** — obs `2026-08-20T03:59:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (freshness check context) we are mid market week — relevant baseline for what 'fresh' should look li…** — obs `2026-08-20T03:58:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: check all of FatBaby's (PRRJECT_FATBABY) data for freshness — full message, completing the earlier c…** — obs `2026-08-20T03:58:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'and check all' — message appears cut off/incomplete, not enough context to act on yet** — obs `2026-08-20T03:58:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (HUD config interface continued) founder thinks the underlying plumbing for a GUI-configurable HUD/l…** — obs `2026-08-20T03:57:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (GFD HUD continued) buffs need to be positioned above the combat log, not just 'right side tiles' — …** — obs `2026-08-20T03:57:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (GFD graphics continued, important correction) use the ORIGINAL 'Duck, Reportedly Telekinetic' FFXI-…** — obs `2026-08-20T03:56:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (GFD graphics continued) scope also includes spell visual styles / overall game artistry, not just e…** — obs `2026-08-20T03:55:51Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue expanding GFD's MUD_GUI client graphics too — same FFXI 'Duck, Reportedly Telekinetic' refe…** — obs `2026-08-20T03:55:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: validate the CarePyre mesh-network research (CarePyre's real source material so far is a single ReLU…** — obs `2026-08-20T03:44:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued) card draw needs to be rolling/non-depleting like Clash Royale's deck cycle …** — obs `2026-08-20T03:39:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued) design rule — any affordance that doesn't involve directly moving your hero…** — obs `2026-08-20T03:38:54Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (context note) simple tower models already exist in the codebase — relevant to ecowar's RTS building…** — obs `2026-08-20T03:37:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (clarifying prior) real 3D models will eventually be sourced/built for these use cases — Prompt-o-ve…** — obs `2026-08-20T03:36:58Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (clarifying prior) Prompt-o-verse reference-art use case includes something like a 3D card object fo…** — obs `2026-08-20T03:36:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: use the Prompt-o-verse pipeline to generate reference art wherever needed for upcoming implementatio…** — obs `2026-08-20T03:36:46Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued) base tier name is 'Normal', not 'Common'; ecowar card concepts/art can be f…** — obs `2026-08-20T03:36:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued) confirms 'Rare' as the obvious/base tier name** — obs `2026-08-20T03:35:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar cards continued) Prompt-o-verse-style selection algo for card pack pulls — marble-bag weight…** — obs `2026-08-20T03:35:30Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar design continued) card packs purchasable with Flow (the in-universe currency)** — obs `2026-08-20T03:33:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar design continued) deckbuilding — some of the 22 cards are hero-specific, others are generic/…** — obs `2026-08-20T03:33:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar design continued) full feature set — MOBA-style choose-your-skills-to-upgrade for expressive…** — obs `2026-08-20T03:33:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (ecowar continued) ecowar will have hero mechanics** — obs `2026-08-20T03:31:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: build ecowar as its own separate binary, same model as the other REDGARDEN-family games (online matc…** — obs `2026-08-20T03:31:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: comb TRAPX/EMILY/REDGARDEN wikis and docs to develop a comprehensive 'ecowar' RTS model as a new nor…** — obs `2026-08-20T03:30:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, SHANKPIT story mode spec consolidated: advance the entities fought in story mode using REDGARDEN's s…** — obs `2026-08-19T01:46:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'continue on shankpit story mode' / 'advance the entities fought in story mode' -- new direction, se…** — obs `2026-08-19T01:45:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining the cross-client-login ask from the previous observation: specifically 'unify' SHANKPIT's o…** — obs `2026-08-19T00:24:56Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, DragonsNShit graphics quality thread: (1) core ask -- iterate DragonsNShit's interface/graphics qual…** — obs `2026-08-19T00:24:16Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok have tyler and the gang in a podcast as a blog post do a deep dive on promptoverse stats - subje…** — obs `2026-08-18T22:14:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure all emily cli functionality is documented in the readme' -- follow-up to the just-shipped do…** — obs `2026-08-18T21:27:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: after a long stretch of garbled/bell-character input (stuck key or input device issue, not deliberat…** — obs `2026-08-18T19:51:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'northstar it' -- wants a NORTHSTAR doc for the LEGO/bricks.json birthday-gift initiative, matching …** — obs `2026-08-18T05:19:30Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, personal context for the LEGO/bricks.json initiative: 'for my daughter' / 'for her birthday' -- this…** — obs `2026-08-18T05:19:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more LEGO-initiative context (still deferred, logged): 'and then later we will need to use promptove…** — obs `2026-08-18T05:19:07Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, MAJOR new initiative (fundamentally different scale from other asks -- logged, explicitly NOT attemp…** — obs `2026-08-18T05:18:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, REPEATED (standalone this time, taken as confirmed go-ahead): 'feel free to create a whole sprite ge…** — obs `2026-08-18T05:18:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, offering expanded scope: 'feel free to create a whole sprite generation subsystem for promptoverse i…** — obs `2026-08-18T05:15:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, potential real bug: 'we are still failing to refresh our token' / 'also are all of our token calls g…** — obs `2026-08-18T05:11:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'figure it out' -- explicit permission to proceed on judgment without more clarifying questions. Int…** — obs `2026-08-18T05:11:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, unclear referent (logged, will clarify at the status checkpoint): 'add that as an emily os metainstr…** — obs `2026-08-18T05:10:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, major new separate task: 'translate the largest claudemd files to traditional chinese to compress to…** — obs `2026-08-18T05:09:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'find claire northstar' -- likely 'find Claude northstar', searching for a NORTHSTAR-style doc speci…** — obs `2026-08-18T05:09:07Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, generalizing the CLAUDE.md documentation instruction: 'ensure claire.md metainstructions are added t…** — obs `2026-08-18T05:08:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, expanding the systemd request: 'ensure all our systemd jobs for mission critical proceesxses (all of…** — obs `2026-08-18T05:08:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure our new cron jobs like the thumbnail job are installable to systemd via cli and are actually…** — obs `2026-08-18T05:07:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, final detail: 'but section by section not snapping all 3 sections in at once' -- when a single poll …** — obs `2026-08-18T05:06:43Z`. CURATED: 2026-09-26.
+- [ ] **MAJOR CLARIFICATION on the earlier 'flicker' mystery: founder, real-time: 'ok the live reload kind of snaps a bunch in …** — obs `2026-08-18T05:06:24Z`. CURATED: 2026-09-26.
+- [ ] **Decision: NOT firing the remaining 5 FFXI garage-gang generations right now -- the background drain from the duck reque…** — obs `2026-08-18T05:05:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, clarifying the FFXI batch: 'FFXI i guess is the style im not sure how nano banana is gonna handle it…** — obs `2026-08-18T05:02:31Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new independent request: 'do a run of all the heroes from the gang in the garage as FFXI style rende…** — obs `2026-08-18T05:02:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'topic pages should also live reload' -- likely referring to subject pages (topic/subject used inter…** — obs `2026-08-18T05:01:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'then do the rest in mixed LIFO FIFO depending on build order ask emily prime to prioritize as a rol…** — obs `2026-08-18T04:57:57Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, sequencing correction: 'write them as heroes into the TYLER hero bible first' / 'then add lore' -- b…** — obs `2026-08-18T04:57:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, gameplay requirement: 'give them uinque b abilities like up b and b (whatever our b is for parisol u…** — obs `2026-08-18T04:57:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further hint: 'and particle effects' -- wants particle effects too as part of the pixel art characte…** — obs `2026-08-18T04:56:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, technique hint: 'use shaders' -- likely: apply a pixelation/color-quantization shader at render time…** — obs `2026-08-18T04:56:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, tooling hint: 'use google apis to get intellgence from the images if necessary' -- if needed, use Go…** — obs `2026-08-18T04:55:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'can we add pixel art to the brawlpit engine? use the 5 pixel art generated (or skip baseball man if…** — obs `2026-08-18T04:55:47Z`. CURATED: 2026-09-26.
+- [ ] **Flicker investigation results: real Playwright/Chromium MutationObserver watching both the index page (35s + a separate…** — obs `2026-08-18T04:49:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, major pivot: 'nope you are context limited use appleas and git to dive deeper into the promptoverse …** — obs `2026-08-18T04:47:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'livereload is fixed but flicker is not' -- confirms polling now works (not static), but visual flic…** — obs `2026-08-18T04:45:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirming format + one more detail to include: 'as a blog post' (confirmed) and 'we upgraded our wh…** — obs `2026-08-18T04:43:30Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'can we please use the full promptoverse thread from start to end as a counter argument to LLMs are …** — obs `2026-08-18T04:43:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, fragment (logged, unclear scope): 'updating the vs0 description at the top' -- possibly the index pa…** — obs `2026-08-18T04:38:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok where is my social funnel? at least a login button at the top?' -- this was already built (site-…** — obs `2026-08-18T04:38:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, frustrated: 'LIVE RELOAD STILL BROKEN WTF BRO' -- correctly calling out that the subject/style-page …** — obs `2026-08-18T04:31:11Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further clarifying the variants design (matches what's being built): 'if the subject and style tag e…** — obs `2026-08-18T04:26:03Z`. CURATED: 2026-09-26.
+- [ ] **CRITICAL correction, arrived mid-build: 'to be clear we need to keep both and i think for seo reasons we should condens…** — obs `2026-08-18T04:25:20Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, direct go-ahead: 'add that feature to the cli whatever affordance makes sense to get that functional…** — obs `2026-08-18T04:23:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, concrete content-correction request: 'i need to gen lil wayne papercraft with a red hoodie instead o…** — obs `2026-08-18T04:22:23Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, fragment (unclear, logged not acted on, staying on live-reload verification): 'ok we need a forced f…** — obs `2026-08-18T04:22:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder asking again 'where is my pinup power mtg card on promptoverse?' -- reconfirms the root-cause diagnosis: it IS …** — obs `2026-08-18T04:19:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, continuing the crossover-style-family idea (logged, staying on live-reload fix): 'use existing subje…** — obs `2026-08-18T04:18:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, generalizing the crossover-style idea (logged, staying on live-reload fix): 'all the crossover style…** — obs `2026-08-18T04:18:40Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, another style idea (logged, staying on live-reload fix): 'Final Fantasy crossover style' -- another …** — obs `2026-08-18T04:18:36Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new taxonomy idea (logged, not acted on -- staying on the live-reload fix per 'prioritize above all …** — obs `2026-08-18T04:18:11Z`. CURATED: 2026-09-26.
+- [ ] **MAJOR FINDING, real root cause of the recurring live-reload complaints: setInterval/insertNewCards/GALLERY_POLL_MS exis…** — obs `2026-08-18T04:18:05Z`. CURATED: 2026-09-26.
+- [ ] **MTG crossover result: 'Pinup Power' did NOT carry over -- the generated card got an unrelated fictional name ('Kirads F…** — obs `2026-08-18T04:17:10Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, rapid burst: 'but we need the context to shmerar over from the Tops cards how do we do that?' -- rea…** — obs `2026-08-18T04:16:40Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, reframing 'Pinup Power' from bug to feature: 'how can we generate more pinup power content?' -- two …** — obs `2026-08-18T04:13:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, real bug report: 'check promptoverse for pinup girl - 2 different tops cards have settled on the the…** — obs `2026-08-18T04:13:20Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more GFD/Waynizm context (still deferred, not acted on): 'use the lil wayne stained glass output for…** — obs `2026-08-18T04:10:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, more GFD worldbuilding fragments arriving mid live-reload-emergency, still not acted on per the expl…** — obs `2026-08-18T04:08:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, unrelated GFD worldbuilding request arriving during the live-reload emergency: 'Add Waynizm as a rel…** — obs `2026-08-18T04:08:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ALL CAPS, third report: 'LIVE RELOAD IS STILL BROKEN PRIORITIZE THAT ABOVE ALL ELSE' -- previous fix…** — obs `2026-08-18T04:07:14Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok but where is the funnel? like in the footer or the header or something a login button?' -- real …** — obs `2026-08-18T04:01:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time direction 'you should be able to get iduna gcloud logins working' -- checked: GOOGLE_CLIENT_ID is not…** — obs `2026-08-18T03:30:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new but separate feature request: 'ok there are like these meta tags like SURREAL that are not yet c…** — obs `2026-08-18T03:28:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, narration/color, not a new instruction: 'i started making a supercar mashup in that prompt but it wa…** — obs `2026-08-18T03:26:56Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, clarifying the mashup nomination widget example: 'i mean on the iduna page you can create the john w…** — obs `2026-08-18T03:26:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, UI detail for mashup nomination widget: 'on the supercar page you can pull up a search tag auto comp…** — obs `2026-08-18T03:25:54Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'build out mashup nomination as a social tool' -- narrows the 'build out social features' ask to a s…** — obs `2026-08-18T03:23:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, concrete infra direction for social features: 'you should be able to get iduna gcloud logins working…** — obs `2026-08-18T03:22:46Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'build out the social features' -- direct go-ahead to build S176-27 (Reddit-style voting for candida…** — obs `2026-08-18T03:22:33Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) 'ok we built a sick gallery plugin can we backlog extracting it from promptoverse?' -- wants the…** — obs `2026-08-18T03:17:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'livereload seems broken - prioritize that fix' -- upgrades the earlier uncertain report to a priori…** — obs `2026-08-18T01:44:37Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, session-limit closing instruction: 'we are near our session limit do a full product launch press rel…** — obs `2026-08-18T01:36:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, possible live bug report (uncertain): 'live reload seems broken not sure fi it is' -- concerning the…** — obs `2026-08-18T01:35:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new feature idea then explicit deferral: 'for example each of the tree speaking untanslated french g…** — obs `2026-08-18T01:31:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, continuing the big-bang/ontology musing thread (not a task selection): 'and then there is infinite p…** — obs `2026-08-18T01:30:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, musing/uncertain, not a concrete request: 'i dunno where on the ontology taxonomy stack that data li…** — obs `2026-08-18T01:29:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, another tentative big-bang domain candidate: 'i guess just landscapes is an example maybe' -- landsc…** — obs `2026-08-18T01:28:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, big-bang topic discovery thread: 'maybe we can use gpt2 in a novel chaos laiden capacity' -- propose…** — obs `2026-08-18T01:28:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, another big-bang seed-domain candidate (tentative): 'like for example propaganda might be a good one…** — obs `2026-08-18T01:28:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, continuing the big-bang seed-domain thread: 'like we cant do it for licensing but big banging Mario …** — obs `2026-08-18T01:27:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, new direction (separate thread, after the mashup engine build): 'ok when we started you big banged a…** — obs `2026-08-18T01:26:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, walking back the marble-bag concern: 'maybe i just need to be patient' -- lowers urgency on the Rena…** — obs `2026-08-18T01:24:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, real concern about the marble-bag weighted-random selection: 'i dont understand why our marble bag i…** — obs `2026-08-18T01:24:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, NEW feature request (separate from the in-progress mashup work, queued for after): 'emily promptover…** — obs `2026-08-18T01:23:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, excited about the render-side payoff: 'can you imagine displaying the mashups at the buttom of the s…** — obs `2026-08-18T01:17:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'also we are going to need the exact same everything for hybrid styles' -- mirror the LLM-judgment m…** — obs `2026-08-18T01:17:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, design note tying two deferred/in-progress threads together: 'social features will give us an escape…** — obs `2026-08-18T01:16:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'it should run once an hour to detect hybrids' -- concrete scheduling requirement for the LLM-judgme…** — obs `2026-08-18T01:15:54Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further extending the graph-context idea (exploratory, not blocking current build): 'especially as t…** — obs `2026-08-18T01:15:33Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, closing remark on the graph-context idea: 'it can probably detect consistency or context issues' -- …** — obs `2026-08-18T01:14:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining the LLM-judgment mashup query design: 'especially if we ocasionally feed in the full graph …** — obs `2026-08-18T01:14:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, two terse fragments during the LLM-judgment mashup build, meaning not fully certain: 'fractal datase…** — obs `2026-08-18T01:13:40Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, finalizing scope for LLM-judgment mashup detection: 'as we dont have any free claude credits to use'…** — obs `2026-08-18T01:13:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, continuing the ontology-solved-by-LLM-query thread: 'lean on claude' / 'or gemini api for now' -- sp…** — obs `2026-08-18T01:13:09Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, reopening the deferred mashup/ontology work (S176-29): 'i think the ontology problem could be solved…** — obs `2026-08-18T01:12:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure our semantics blog post is prioritized' -- resolves the earlier ambiguous fragment ('and the…** — obs `2026-08-18T01:04:43Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ontology thread, final confirming example: 'disney owning rapunzel icecream in 2026 may not at all b…** — obs `2026-08-18T01:03:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ontology thread, closing the Rapunzel content-warning example: 'thats a highly time context sensitiv…** — obs `2026-08-18T01:02:59Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ontology thread, concrete supporting example: 'the rapunzel icecream query triggered a content warni…** — obs `2026-08-18T01:02:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, ontology thread continued (now written up, not just logged): 'identifying zero points in terms of wh…** — obs `2026-08-18T01:02:20Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'and then also blog posted about' -- fragment, appears cut off mid-thought. Likely continuing the pa…** — obs `2026-08-18T01:00:16Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup/article-dedup thread, further confirming nuance (no design change, S176-29 stays deferred): '…** — obs `2026-08-18T00:59:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, immediately following approval to build article-normalization dedup: 'president wearing a tuxedo may…** — obs `2026-08-18T00:59:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery thread: 'duck wearing a tuxedo is the same subject as a duck wearing a tuxedo' -- t…** — obs `2026-08-18T00:58:46Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery — further confirming example (feature already deferred, S176-29): 'duck tuxedo' !==…** — obs `2026-08-18T00:58:21Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery — final scoping answer via AskUserQuestion: deferred entirely for now, not building…** — obs `2026-08-18T00:57:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery — critical correction to my in-progress design: pure lexical/word-bag matching is w…** — obs `2026-08-18T00:57:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery follow-up: word-order variants of the same hybrid subject (e.g. 'Dragon Fox' and 'F…** — obs `2026-08-18T00:55:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, mashup discovery follow-up: mashup detection must be dynamic/retroactive - a subject like 'Fractal R…** — obs `2026-08-18T00:52:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: native mashup discovery - e.g. querying 'Fractal Raccoon' should surface that mashup as a cross-link…** — obs `2026-08-18T00:52:02Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, continuing the governance/access-control thread for future account-gated features: 'iduna gated' (no…** — obs `2026-08-18T00:42:52Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, policy decision for the future account-gated proposal/voting system: 'all promotion approvals run th…** — obs `2026-08-18T00:42:16Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further clarifying the account-gated features cluster (voting): topic proposal and tag proposal shou…** — obs `2026-08-18T00:41:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, further clarifying the (not-yet-built) subject voting feature: gate voting behind Google OAuth IDUNA…** — obs `2026-08-18T00:40:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, backup tooling scoping answered via AskUserQuestion: (1) new GCS bucket in the existing project-d24a…** — obs `2026-08-18T00:37:39Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) copy the whole style-discovery pattern (marble bag, rare tier, pity, GPT-2 brainstorm, promote) …** — obs `2026-08-18T00:36:00Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: need a cron/background process that generates thumbnail + optimized JPEG versions of Prompt-o-verse …** — obs `2026-08-18T00:22:03Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: tool broken, 'bad key error' then 'no image data in response' -- diagnosed live as NOT an auth/key p…** — obs `2026-08-17T23:48:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time (continued burst): (1) requeue command to re-pick queued styles with fixed selection logic, confirmed…** — obs `2026-08-17T23:44:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time (promptoverse taxonomy expansion, extended burst): (1) styles judged 'too subject-specific' (like 202…** — obs `2026-08-17T23:25:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) develop a new tool to expand styles by prompting GPT-2 with a comma-separated style list like 'p…** — obs `2026-08-17T23:17:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: add Whiteboard, Paper-craft, Anime, Kawaii as top-level hardcoded promptoverse styles to potentially…** — obs `2026-08-17T22:48:05Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) make the promptoverse gallery home page live-update when new nodes are published, same as live-m…** — obs `2026-08-17T22:37:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: subject pages work but the images are broken links** — obs `2026-08-17T22:22:56Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: promptoverse should keep a local variable estimating retry backoff across invocations -- if 2-3 runs…** — obs `2026-08-17T22:11:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: when draining the promptoverse queue we need a longer wait between requests** — obs `2026-08-17T22:05:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) queue has duplicates not getting deduped, new promptoverse add inputs always fail because drainQ…** — obs `2026-08-17T21:56:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) emily promptoverse add should dedupe -- not re-prompt for a style already generated for a subjec…** — obs `2026-08-17T21:50:45Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: (1) update emily.cli README with all commands including promptoverse; (2) 'added' timestamps showing…** — obs `2026-08-17T21:42:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'cancel previous requests for a run of swimsuit models and do a run of racially ambiguous swimsuit m…** — obs `2026-08-17T21:34:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'if taxonomies have at least 2 leaf nodes make the taxonomy tag like a duck wearing a tuxedo clickab…** — obs `2026-08-17T21:33:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'run gen requestws fifo so duck is after the previous request' -- real infrastructure gap: emily pro…** — obs `2026-08-17T21:29:44Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'then do a run of a duck wearing a tuxedo' -- new Subject, same benign whimsical register as prior d…** — obs `2026-08-17T21:27:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'then do a run of swimsuit models' -- declining to generate this subject for the public Prompt-o-ver…** — obs `2026-08-17T21:25:23Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'give me an emily cli promptoverse add command - like emily promptoverse add ducks 6' -- wants a rea…** — obs `2026-08-17T21:20:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'then do a smaller of ducks' -- a third Subject variant, ducks (likely a callback to REDGARDEN's Duc…** — obs `2026-08-17T21:19:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'including the 1920 tobacco card' -- adds the historical tobacco-card style (node 01, labeled '1910s…** — obs `2026-08-17T21:13:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'have master chief be the next category after baseball cards' + 'do a limited run 5-10 styles.' Conc…** — obs `2026-08-17T21:13:19Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, thought-out-loud through an alternative and rejected it, confirming current approach: considered 'co…** — obs `2026-08-17T21:12:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirms the plan (no change): 'for SEO taxonomy pages we want the leaf nodes like we have now' + 't…** — obs `2026-08-17T21:11:03Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'we dont necessarily need separate pages for the 2 different mediums -- like renaissance oil paintin…** — obs `2026-08-17T21:10:18Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, converges the plan: 'what we have is good for baseball cards but we need a second category, vastly d…** — obs `2026-08-17T21:09:46Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'now we need to add a level -- stained glass is top level -- right now its all baseball cards but it…** — obs `2026-08-17T21:09:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure there is a link to the new tool from the okemily footer like we have wotan login etc' -- add…** — obs `2026-08-17T21:01:49Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'if you got some data but are now rate limited just proceed with what you have and circle back for t…** — obs `2026-08-17T20:53:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, four-part direction, same burst: (1) 'give me an emily cli key command to set my github key into the…** — obs `2026-08-17T20:50:07Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'prompt-o-verse will be the upstream git repo i cant create it we need to get you a git service acco…** — obs `2026-08-17T20:45:24Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'focusing on fun ideas for new ai users' -- recalibrates the 20-prompt list away from a dry historic…** — obs `2026-08-17T20:44:29Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'hallucinate 20 top level prompts and build it out' -- scaling VS0 MVP up from 6 to 20 real top-leve…** — obs `2026-08-17T20:44:04Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ok vs0 mvp it i want to see the output' -- greenlighting Prompt-o-verse VS0 for real: run the disco…** — obs `2026-08-17T20:43:33Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time context led to a major empirical success: tested Vertex AI's Gemini image generation endpoint (aiplat…** — obs `2026-08-17T20:40:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'i think we can get a god API key for google cloud to let us provision users or service accounts to …** — obs `2026-08-17T20:38:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'need to circle back to see if the google cloud has sorted itself out or what -- one of the main way…** — obs `2026-08-17T20:37:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time (result of empirical test): tested the existing OAuth-personal Gemini CLI credential directly -- conf…** — obs `2026-08-17T20:37:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'gemini api key is so hard to get i tried for like 2 hours the other day' -- real, demonstrated fric…** — obs `2026-08-17T20:37:12Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'lets see if we can use nano banana api to go from top level to the gen data' -- proposing a concret…** — obs `2026-08-17T20:35:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'ensure all is ingested and planned and then iterate' -- closing signal on the Prompt-o-verse real-t…** — obs `2026-08-17T20:33:55Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, refining the graph-via-shared-tags idea: 'there are third level prompts that are going to more natur…** — obs `2026-08-17T20:32:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, confirming the collapse: 'so any top level prompt can probably be expressed via a third level featur…** — obs `2026-08-17T20:32:08Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: concrete example of gap detection -- 'we identify the third level labeled gen output and we identify…** — obs `2026-08-17T20:31:56Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, resolving the tension just raised: 'or its a way to fill in data that the gen data does not randomly…** — obs `2026-08-17T20:31:22Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time, self-questioning mid-thought: 'all the photos in the unreal [engine] style, those top level prompts …** — obs `2026-08-17T20:31:10Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse data-model refinement -- the expanded/tier-2 description shouldn't be stored as one l…** — obs `2026-08-17T20:30:03Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse extension -- run GPT-2 (the existing gpt2-alpine-c infra in this monorepo) on differe…** — obs `2026-08-17T20:27:38Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'there is a great deal of variation -- we can generate multiple gens from a top level prompt with va…** — obs `2026-08-17T20:25:53Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: pipeline clarification -- 'we have the label (top level prompt), then the gen data, then we can labe…** — obs `2026-08-17T20:25:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'its a multi layered dataset' -- reinforces the taxonomy's hierarchical depth (top-level category ->…** — obs `2026-08-17T20:25:01Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: sharpened the core data-model insight for Prompt-o-verse across 3 fragments -- 'it's like a reverse …** — obs `2026-08-17T20:24:28Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: asked me to interpolate between the two stated Prompt-o-verse framings (categorize-all-information m…** — obs `2026-08-17T20:24:10Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse refinement — a single EZ-level category like '80s mall portrait' isn't one fixed expa…** — obs `2026-08-17T20:23:06Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse — 'the affordance is the gallery/playground to give humans an interface.' Clarifies t…** — obs `2026-08-17T20:21:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse mission stated most plainly yet — 'the main mission is to categorize all information.…** — obs `2026-08-17T20:21:32Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: Prompt-o-verse addition — a 'weird/meta' category of surreal transformation prompts (example given: …** — obs `2026-08-17T20:20:57Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: new northstar concept 'Prompt-o-verse' — reframe of Google's 'organize the world's information' miss…** — obs `2026-08-17T20:19:47Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standing reaffirmation, no new substantive content)** — obs `2026-08-17T12:34:42Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standing reaffirmation, no new substantive content)** — obs `2026-08-17T12:25:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standing reaffirmation, no new substantive content)** — obs `2026-08-17T11:38:51Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standing reaffirmation, no new substantive content)** — obs `2026-08-17T11:17:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: con (garbled 'continue' — standing 'keep working the backlog autonomously' reaffirmation, no new sub…** — obs `2026-08-17T11:17:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: exotic training refers to autocurriculum (clarifying the 'ensure ops for our exotic training' ask --…** — obs `2026-08-17T10:47:34Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: ensure ops for our exotic training (verify REDGARDEN's exotic/novel RL training processes -- autocur…** — obs `2026-08-17T10:46:41Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standing 'keep working the backlog autonomously' reaffirmation, no new substantive content)** — obs `2026-08-17T10:46:17Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: CONTINUEQ (garbled continue — standing 'keep working the backlog autonomously' reaffirmation, no new…** — obs `2026-08-16T10:40:50Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'CPMGIUNE' (garbled all-caps voice-to-text artifact, same pattern as 'CMTIMIE' -- read as mangled 'C…** — obs `2026-08-16T10:22:26Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'CMTIMIE' (garbled all-caps voice-to-text artifact, consistent with this session's pattern of mangle…** — obs `2026-08-16T10:11:27Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'and another blog as the duck' -- wants another hero-persona blog post, this time as Duck (a REDGARD…** — obs `2026-08-16T10:01:13Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: ok continue (standard reaffirmation, keep working the backlog queue autonomously; Gunnr hero-stats b…** — obs `2026-08-16T09:59:35Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'and a blog pody pld' / 'pls' (garbled, read as 'and a blog post please') -- wants another blog post…** — obs `2026-08-16T09:55:48Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously)** — obs `2026-08-16T09:55:25Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (standard reaffirmation, keep working the backlog queue autonomously; 10v10 training thread…** — obs `2026-08-16T00:05:26Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:while true do continue——重申標準'持續運作'模式,不停下等許可,繼續backlog隊列(10v10訓練背景跑著,同時處理其他項目)** — obs `2026-08-15T18:56:49Z`. CURATED: 2026-09-26.
+- [ ] **自我修正:剛才Apple #13608跟REDGARDEN commit都誤稱這是'首次'真正end-to-end --autocurriculum訓練——實際上2026-08-11已經跑過一次(500K timesteps,75% wi…** — obs `2026-08-14T23:39:45Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:CONTINUE——訓練持續正常(135168/200000),轉向動手修復 S166-01/S160-05(已完整診斷,1104筆/11檔ticker,兩處程式碼修復)** — obs `2026-08-14T22:31:02Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充串:(1) especially Live/Breaking等即時頁面要優先確保當前內容 (2) ALL newswires都要涵蓋,不只PR Newswire (3) also skuldmark(這次修復也要考慮SK…** — obs `2026-08-14T21:23:20Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示補充:確保所有fatbaby top-level nav項目都有當前內容——重申並擴大先前nav過舊的要求,不只是earnings widget一項** — obs `2026-08-14T21:23:09Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:then continue——S175-03已規劃到需founder拍板的節點,不擅自選方案動工,轉回一般backlog picking找其他可獨立推進的項目** — obs `2026-08-14T21:02:59Z`. CURATED: 2026-09-26.
+- [ ] **創辦人即時指示:continue(打字片段'tinue'/'bitch'/'continue'——催促繼續,無新實質內容)** — obs `2026-08-14T20:30:58Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: continue (keep working the backlog queue)** — obs `2026-08-14T01:58:15Z`. CURATED: 2026-09-26.
+- [ ] **Founder real-time: 'use the field to help in case u are confused' -- noted, unclear specific referent; logging as-is fo…** — obs `2026-08-13T22:52:48Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: the 'Building at Infinity' blog post should be written as the Paimon persona (REDGARDEN hero)** — obs `2026-08-13T22:52:19Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants another 'Building at Infinity' blog post (existing series/title, check okemily.com blog for pr…** — obs `2026-08-13T22:51:41Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: reprioritize -- after finishing the current task (newssite PR-indexing fix), do the all-repos status…** — obs `2026-08-13T22:46:55Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: need to get 'HX' set up with a GitHub upstream (repo name/scope unclear, needs clarification when pi…** — obs `2026-08-13T22:41:12Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: check on a previous long-running REDGARDEN AI training run that was in progress before the reboot --…** — obs `2026-08-13T22:30:21Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: all REDGARDEN shop items except Blink Dagger and Donkey (legacy) need a big Flow price increase** — obs `2026-08-13T22:27:40Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: wants current-status updates (READMEs/status sections) refreshed across all repos, not just REDGARDE…** — obs `2026-08-13T22:16:41Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: add a startup ceremony that calls gpt2 with a test prompt once it's confirmed stable/healthy, and al…** — obs `2026-08-13T22:11:08Z`. CURATED: 2026-09-27.
+- [ ] **Founder real-time: any future updates to the startup/reboot process (systemd units, runbook changes) should be queued t…** — obs `2026-08-13T22:09:24Z`. CURATED: 2026-09-27.
