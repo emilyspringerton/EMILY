@@ -1,6 +1,6 @@
 ## 2026-12-25
 
-- docs(backlog): fine-tuned GPT-2 runs via `emily gpt2 start`; checkpoint measured as barely different from base (S26-04 stays open); C engine fixes waiting on gpt2-alpine-c branch `claude/fix-c-engine` (S26-04a). (sess-20261225-1231-bcf1ed43)
+- docs(backlog): fine-tuned GPT-2 runs via `emily gpt2 start`; checkpoint measured as barely different from base (S26-04 stays open); C engine fixes merged and released as gpt2-alpine-c v0.1.0 (S26-04a). (sess-20261225-1231-bcf1ed43)
 
 ## 2026-11-26
 
