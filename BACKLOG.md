@@ -1439,6 +1439,14 @@ produce an Emily-domain language model for local inference and RSI entropy sourc
   Pipeline validated end-to-end. Full fine-tune requires Colab T4 GPU.
   2026-06-16: Git LFS set up; emily-ft.bin + model.bin + model.safetensors pushed to GitHub LFS (Apple #589).
   2026-06-16: Local 300-step LoRA run started (PID 58912, 578 corpus records, bfloat16 CPU). IN PROGRESS.
+  2026-12-25 (founder: "get the fine tuned emily GPT2 running ... via the emily cli"): `emily gpt2 start` + `generate`
+  work on a cloud box (2 CPU, no GPU), 60 tokens in 2-3 s. The committed checkpoint is NOT a real fine-tune: no weight
+  tensor differs from base by more than 0.3%, perplexity 64.1 vs 69.1 base on 111 EMILY-doc records, output reads like
+  plain GPT-2. This item is still the real work. Session sess-20261225-1231-bcf1ed43. Apple pending (no IDUNA access).
+- [ ] **S26-04a: merge the gpt2-alpine-c C engine fixes** — softmax never applied exp (all attention weights wrong) and
+  tokenizer.bin used the wrong IDs for single-byte tokens. Fixed, tested and matching PyTorch on gpt2-alpine-c branch
+  `claude/fix-c-engine` (3e0f6b8); a merge to main publishes a release, so it waits for the founder. Entropy re-measured:
+  base 2.8681, emily-ft 2.9548 (+0.09 nats); the S26-04/S26-05 figures came from the broken engine.
 
 - [x] **S26-05: Validate entropy source** — Base: H_mean=4.4877, fine-tuned (emily-ft.bin 300-step): H_mean=4.6602 (+0.17 nats). NORTHSTAR milestone 3 updated. Target ≥0.5 nats not yet met — Colab T4 full fine-tune (S26-04) needed to reach target. RSI entropy source functional. Apple #3093 | 2026-06-23
 
