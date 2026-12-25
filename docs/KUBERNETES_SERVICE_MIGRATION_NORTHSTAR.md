@@ -1,5 +1,7 @@
 # NORTHSTAR — a real, staged, monorepo-wide Kubernetes migration plan
 
+> **History, not instructions (2026-12-25).** The cluster this plans for is gone. Where Emily runs now: `docs/WHERE_EMILY_LIVES.md`.
+
 Real, direct answer to kanban priority-queue card `K8S-0000`: *"evaluate all of our services in
 systemd and create a staged kubernetes service migration plan."* Companion to
 `PRRJECT_FATBABY/docs/northstar/KUBERNETES_MIGRATION.md` (that doc's own Phase 5 already covers

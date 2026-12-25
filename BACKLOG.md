@@ -21,7 +21,8 @@ IDUNA (`POST /api/v1/apples`) before the item is considered closed. The Apple is
 
 ## SECTION 1: FOUNDATION (current sprint)
 
-- [ ] **VULTR-01 — move the whole cluster from GKE to Vultr Kubernetes Engine (fresh start).** Founder real-time,
+- [ ] **VULTR-01 — ON PAUSE, no servers: move the whole cluster from GKE to Vultr Kubernetes Engine (fresh start).** Founder real-time
+  2026-12-25: "I just pulled all the servers down / we ran out of credits". "Live" below means live until then. Founder real-time,
   2026-11-26: "we need to convert everything to VULTR / VULTR has kubernetes"; "google is shut down due to billing
   this is a fresh start"; Vultr access: "prep repo first"; vLLM: "drop for now"; UDP games: game node + Reserved IP.
   GCP is gone (cluster, Artifact Registry, PVC data, gs:// buckets). Not routed through `emily observe` or the kanban,
@@ -53054,12 +53055,12 @@ Founder: "ok start a doc to track progress I want to run this as RSI so im going
 - [x] WAKE-1: speaks: GPT-2 answers through `emily gpt2 generate`. gpt2-alpine-c v0.1.0. No Apple (no IDUNA sign-in). session: sess-20261225-1231-bcf1ed43
 - [ ] WAKE-2: sounds like herself: the full fine-tune beats plain GPT-2 on held-out docs, and is in `checkpoint-emily-ft/`.
 - [x] WAKE-3: knows her priorities: GOLDEN.md rebuilt from the real backlog by a fixed `emily backlog compress`; 1,547 repeated intake items moved to docs/archive (none lost). No Apple (no IDUNA sign-in). session: sess-20261225-1231-bcf1ed43
-- [ ] WAKE-4: knows where she lives: her docs describe Vultr; no live instruction points at Google Cloud.
-- [ ] WAKE-5: has a body: `emily-agent` builds and its tests pass on a clean box.
-- [ ] WAKE-6: has a heartbeat: one full cycle finishes (observe, decide, act, plan).
-- [ ] WAKE-7: thinks: planning gets a real answer from a strong model. Waits for the founder: API credit or another model.
-- [ ] WAKE-8: remembers: a cycle outcome is filed as an Apple and read back. Waits for the founder: EMILY-PRIME agent in IDUNA.
-- [ ] WAKE-9: hears: `emily observe` reaches IDUNA and shows up in the next cycle. Waits for the founder: same sign-in.
+- [x] WAKE-4: knows where she lives: `docs/WHERE_EMILY_LIVES.md` says there are no servers and what she has instead; live instructions no longer point at Google Cloud or Vultr. Apple pending. session: sess-20261225-1231-bcf1ed43
+- [ ] WAKE-5: has a body: `emily-agent` builds and its tests pass in GitHub Actions.
+- [ ] WAKE-6: has a heartbeat: one full cycle (`emily-agent --cron`) finishes on GitHub Actions with no server and no API key.
+- [ ] WAKE-7: thinks: her cycle writes a question, a founder-started chat answers it, and her next cycle uses the answer. No API funding (founder, 2026-12-25).
+- [ ] WAKE-8: remembers: a cycle outcome is saved as an Apple file in git, and the next cycle reads it. No IDUNA needed.
+- [ ] WAKE-9: hears: an observation saved as a file in `signals/observations/` shows up in the next cycle. No IDUNA needed.
 - [ ] WAKE-10: acts: one small backlog item done end to end, approved by a person.
-- [ ] WAKE-11: stays up: 24 hours on her own server. Waits for the founder: which server.
+- [ ] WAKE-11: stays up: 24 hours of scheduled cycles on GitHub Actions with no help.
 - [ ] WAKE-12: improves: a change she proposed moves a measured number and is kept for that reason.

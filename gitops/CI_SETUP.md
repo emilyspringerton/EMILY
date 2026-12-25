@@ -1,5 +1,7 @@
 # CI -> GCP auth (Workload Identity Federation)
 
+> **History, not instructions (2026-12-25).** Google Cloud was shut down on 2026-11-26, so nothing below works any more. Where Emily runs now: `docs/WHERE_EMILY_LIVES.md`.
+
 K8S-CD-01: lets GitHub Actions build+push images to Artifact Registry with no stored key --
 GCP trusts GitHub's own OIDC token directly. **Live as of 2026-10-05** (created for real, from
 Cloud Shell with the founder's own `roles/owner` session, not just documented):

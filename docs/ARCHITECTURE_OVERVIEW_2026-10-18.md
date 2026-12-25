@@ -40,6 +40,7 @@ dw2_server, ruleset 2), EMPIRE (wasm sim, IDUNA wazero referee), DEADWEIGHT (car
   through the server's hash checks (WOTAN `scripts/bedrockracers-online-test.mjs`, 10/10).
 
 ## 6. Runtime and deployment
+**Out of date since 2026-11-26: there is no cluster and there are no servers. See `docs/WHERE_EMILY_LIVES.md`. What follows is how it was.**
 One GKE cluster, namespace `emily`; images in Artifact Registry; the `parena-gitops` sync Deployment bumps tags (some manual, e.g.
 `DEADWEIGHT2_TAG`). WOTAN is static HTML/CSS, no build step; wasm and JS outputs are committed because the deploy image is built from tracked
 files. A push to WOTAN `main` deploys to production. The Gateway routes `/api` (WebSockets included) to IDUNA. Deploy IDUNA first, then WOTAN.

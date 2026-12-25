@@ -10,6 +10,9 @@ Key references:
 - `docs/THE_EMILY_WAY.md`: Core operating principles.
 - `context/golden-docs-index.md`: Registry of system specs and North Star docs.
 
+**No servers are running (2026-12-25): read `docs/WHERE_EMILY_LIVES.md` first.** While IDUNA is down, log founder direction and
+finished work in `BACKLOG.md` and `CHANGELOG.md` instead of `emily observe` and Apples.
+
 ## Operating Protocols (The Emily Way)
 
 1. **Founder Direction**:

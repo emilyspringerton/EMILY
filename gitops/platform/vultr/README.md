@@ -1,5 +1,7 @@
 # Vultr Kubernetes Engine — the cluster after GCP
 
+> **History, not instructions (2026-12-25).** No Vultr cluster was ever created, and the Vultr boxes were taken down on 2026-12-25. Kept for the day servers come back. Where Emily runs now: `docs/WHERE_EMILY_LIVES.md`.
+
 **Why:** GCP was shut down for billing on 2026-11-26. Nothing survived: not the GKE cluster `prrject-fatbaby`, not
 Artifact Registry, not the PVC data, not the `gs://` buckets. Founder: *"we need to convert everything to VULTR /
 VULTR has kubernetes"*. This is a **fresh start**, not a data migration.

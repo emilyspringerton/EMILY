@@ -5,6 +5,9 @@ HTTP service on port 8086, executes RSI (Recursive Self-Improvement) cron cycles
 triages FatBaby observations, issues directed tasks to the obs-watcher loop, files Apples to IDUNA
 after each cycle, and sends FCM push notifications to MJOLNIR on critical events.
 
+**There are no servers right now (2026-12-25).** Read `docs/WHERE_EMILY_LIVES.md` before following any step below that
+needs IDUNA, a VM or a cluster. Waking her up is tracked in `BACKLOG.md` SECTION 673.
+
 ## What Lives Here
 
 | Path | What it is |
@@ -24,14 +27,11 @@ after each cycle, and sends FCM push notifications to MJOLNIR on critical events
 
 ```
 ANTHROPIC_API_KEY   — required for all LLM calls (haiku + sonnet)
-IDUNA_BASE_URL      — IDUNA runs in Kubernetes now (GKE namespace `emily`, svc/iduna, no
-                      ingress) — in-cluster use http://iduna.emily.svc.cluster.local:8080;
-                      from outside, http://localhost:<port> after
-                      `kubectl port-forward -n emily svc/iduna <port>:8080`. See root
-                      CLAUDE.md's "Kubernetes Operations" section.
+IDUNA_BASE_URL      — IDUNA has no server right now, so leave this unset. See
+                      docs/WHERE_EMILY_LIVES.md.
 IDUNA_AGENT_NAME    — EMILY-PRIME
 IDUNA_AGENT_SECRET  — M2M credential
-APPLES_GIT_DIR      — /home/fatbaby/APPLES (triggers auto-sync after each Apple POST)
+APPLES_GIT_DIR      — a local clone of the APPLES repo (triggers auto-sync after each Apple POST)
 FCM_PROJECT_ID      — Firebase project for MJOLNIR push notifications
 FCM_SERVICE_ACCOUNT_JSON — path to service account JSON
 GMAIL_CLIENT_ID     — for CEO escalation emails (optional)
@@ -72,7 +72,8 @@ patches sprint to `complete`/`blocked` + FCM push.
    real-time direction is present, in which case route it through `emily observe` first (see
    `docs/THE_EMILY_WAY.md` Principle 18), then log it into BACKLOG.md before working it.
 3. Do the work.
-4. Post Apple to IDUNA (`emily apples post` auto-tags with the active `emily session`).
+4. Post Apple to IDUNA (`emily apples post` auto-tags with the active `emily session`). While IDUNA is down, write
+   "Apple pending" on the item instead.
 5. Mark `[x]` with Apple ID; hand-written BACKLOG.md entries should also carry the session tag
    (`emily session current`) for traceability.
 6. `git add BACKLOG.md && git commit && git push`.
@@ -102,7 +103,7 @@ append a row to `EMILY/context/golden-docs-index.md` so Emily Prime picks it up 
 ```
 Then commit and push EMILY:
 ```bash
-cd /home/fatbaby/EMILY && git add context/golden-docs-index.md && git commit -m "golden-index: add NAME" && git push
+git add context/golden-docs-index.md && git commit -m "golden-index: add NAME" && git push
 ```
 
 ## RSI AGI Loop

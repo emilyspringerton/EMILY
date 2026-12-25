@@ -1,5 +1,7 @@
 # VM Reboot Runbook
 
+> **History, not instructions (2026-12-25).** The VM this runbook reboots is gone. Where Emily runs now: `docs/WHERE_EMILY_LIVES.md`.
+
 Written 2026-07-15 ahead of a planned reboot for pending OS updates
 (`/var/run/reboot-required` was set; uptime was 27 days). Updated
 2026-07-19 after the next reboot surfaced 8 new systemd units (added

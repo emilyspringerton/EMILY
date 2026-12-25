@@ -1,5 +1,6 @@
 ## 2026-12-25
 
+- docs: `docs/WHERE_EMILY_LIVES.md` is the one page on hosting: no servers since today (Vultr credits ran out), Emily to run on free GitHub Actions with git as her memory. CLAUDE.md, GEMINI.md and the golden index point to it; dead-cluster docs are marked as history; `scripts/check_where_emily_lives.sh` tests it. SECTION 673 re-scoped to need no server, API key or IDUNA. full-system-context rebuilt from all current golden docs. (sess-20261225-1231-bcf1ed43)
 - fix(backlog): GOLDEN.md rebuilt (it was from 2026-06-14 and said 9 open items). 1,547 intake items that repeated another item moved to `docs/archive/backlog-repeats-2026-12-25.md`: 4,065 open items became 2,518. SECTION 673 added: waking Emily up. (sess-20261225-1231-bcf1ed43)
 - docs(backlog): fine-tuned GPT-2 runs via `emily gpt2 start`; checkpoint measured as barely different from base (S26-04 stays open); C engine fixes merged and released as gpt2-alpine-c v0.1.0 (S26-04a). (sess-20261225-1231-bcf1ed43)
 
