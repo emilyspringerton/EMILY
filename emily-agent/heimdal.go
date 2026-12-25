@@ -245,11 +245,9 @@ func (ac *AutonomousCycle) runHeimdalCycle(ctx context.Context, push PushFunc) s
 	}
 
 	// Fetch recent Apple context once for the whole batch (≤200 tokens).
-	appleCtxStr := ""
-	if appleCtxCtx, appleCtxCancel := context.WithTimeout(ctx, 8*time.Second); true {
-		appleCtxStr = ac.iduna.FetchAppleContext(appleCtxCtx, 10)
-		appleCtxCancel()
-	}
+	appleCtxCtx, appleCtxCancel := context.WithTimeout(ctx, 8*time.Second)
+	appleCtxStr := ac.iduna.FetchAppleContext(appleCtxCtx, 10)
+	appleCtxCancel()
 
 	processed := 0
 	for i, sprint := range sprints {
@@ -301,21 +299,18 @@ func (ac *AutonomousCycle) runHeimdalCycle(ctx context.Context, push PushFunc) s
 			"roadmap_id": item.ID,
 		})
 
-		var appleID int64
-		if appleCtx, appleCancel := context.WithTimeout(ctx, 10*time.Second); true {
-			id, appleErr := ac.iduna.PostApple(appleCtx, ApplePayload{
-				SourceRepo: "emily",
-				RunID:      fmt.Sprintf("heimdal-sprint-%d-%s", sprint.ID, time.Now().UTC().Format("20060102T150405Z")),
-				AppleType:  "improvement",
-				Title:      appleTitle,
-				Body:       appleBody,
-				Metadata:   json.RawMessage(meta),
-			})
-			appleCancel()
-			if appleErr != nil {
-				log.Printf("heimdal: post apple for sprint %d: %v", sprint.ID, appleErr)
-			}
-			appleID = id
+		appleCtx, appleCancel := context.WithTimeout(ctx, 10*time.Second)
+		appleID, appleErr := ac.iduna.PostApple(appleCtx, ApplePayload{
+			SourceRepo: "emily",
+			RunID:      fmt.Sprintf("heimdal-sprint-%d-%s", sprint.ID, time.Now().UTC().Format("20060102T150405Z")),
+			AppleType:  "improvement",
+			Title:      appleTitle,
+			Body:       appleBody,
+			Metadata:   json.RawMessage(meta),
+		})
+		appleCancel()
+		if appleErr != nil {
+			log.Printf("heimdal: post apple for sprint %d: %v", sprint.ID, appleErr)
 		}
 
 		// Patch sprint status in IDUNA
