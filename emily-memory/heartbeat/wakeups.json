@@ -1,6 +1,15 @@
 {
  "wake_ups": [
   {
+   "at": "2026-12-25T17:43:30Z",
+   "by": "push",
+   "ok": true,
+   "did": "Used the answer to question 6 about HUD-OTHERS. Asked question 7 about BIGOWAR-DNA",
+   "question": 7,
+   "asking": "BIGOWAR-DNA: in the simulator hunting one colour loses to taking anything; make the colour worth the walk. session: claude-20261222-bigo-war",
+   "run": "https://github.com/emilyspringerton/EMILY/actions/runs/51823755911"
+  },
+  {
    "at": "2026-12-25T16:44:09Z",
    "by": "push",
    "ok": true,

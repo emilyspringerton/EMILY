@@ -1,0 +1,9 @@
+{
+  "agent": "EMILY-PRIME",
+  "apple_type": "decision",
+  "body": "Before this: Used the answer to question 5 about WAKE-12. Asked question 6 about HUD-OTHERS.\nThe founder says it is already done where players can see it: ARCADE and STORY have the HUD, and they are the only two modes that are open right now. QUEUE gets it when the servers are back, so that part is on hold as HUD-QUEUE. Nothing to change here. In the founder's words: \"right now its available in arcade and story which are the only 2 exposed modes for now we will work on queue when we get the servers back up\".",
+  "recorded_at": "2026-12-25T17:43:30Z",
+  "run_id": "heartbeat-7",
+  "source_repo": "EMILY",
+  "title": "Used the answer to question 6 about HUD-OTHERS. Asked question 7 about BIGOWAR-DNA"
+}
