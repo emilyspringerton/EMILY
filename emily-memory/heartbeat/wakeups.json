@@ -1,6 +1,15 @@
 {
  "wake_ups": [
   {
+   "at": "2026-12-25T21:37:14Z",
+   "by": "timer",
+   "ok": true,
+   "did": "still waiting for an answer to question 7",
+   "question": 7,
+   "asking": "BIGOWAR-DNA: in the simulator hunting one colour loses to taking anything; make the colour worth the walk. session: claude-20261222-bigo-war",
+   "run": "https://github.com/emilyspringerton/EMILY/actions/runs/51851593088"
+  },
+  {
    "at": "2026-12-25T17:43:30Z",
    "by": "push",
    "ok": true,
