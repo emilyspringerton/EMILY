@@ -1,9 +1,10 @@
 {
-  "cycle": 1,
-  "question": 1,
-  "last_heard": "2026-06-13T040156Z-rsi-token-report.json",
+  "cycle": 2,
+  "question": 2,
+  "last_heard": "2026-12-25T134300Z-founder-pages-on.json",
   "asked": [
-    "WAKE-2"
+    "WAKE-2",
+    "WAKE-5"
   ],
-  "last_change_at": "2026-12-25T13:48:38.76414239Z"
+  "last_change_at": "2026-12-25T13:49:42.426532621Z"
 }
