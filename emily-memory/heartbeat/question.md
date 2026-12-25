@@ -1,13 +1,13 @@
-# Question 4
+# Question 5
 
-item: WAKE-11
-asked: 2026-12-25T15:24:27Z
+item: WAKE-12
+asked: 2026-12-25T15:56:48Z
 
-WAKE-11: stays up: 24 hours of scheduled cycles on GitHub Actions with no help.
+WAKE-12: improves: a change she proposed moves a measured number and is kept for that reason.
 
 What is the smallest change that would move this item, and how will we know it worked?
 
-Last thing I did: Used the answer to question 3 about WAKE-10.
+Last thing I did: Used the answer to question 4 about WAKE-11.
 
 ---
-To answer: write `answer.md` next to this file. First line `answers: 4`, then the answer. Push, and I wake up.
+To answer: write `answer.md` next to this file. First line `answers: 5`, then the answer. Push, and I wake up.
