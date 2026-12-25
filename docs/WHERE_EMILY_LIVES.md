@@ -10,11 +10,12 @@
 
 | Part of her | Where it is | Cost |
 |---|---|---|
-| Body: `emily-agent --cron`, one cycle per run | meant for a scheduled GitHub Actions job in this public repo; **not built yet** (BACKLOG WAKE-5, WAKE-6) | $0 |
+| Body: `emily-agent --cron`, one cycle per run | `.github/workflows/emily-heartbeat.yml`, every 3 hours and whenever she gets an answer or news. With no API key she runs `emily-agent/keyless.go`. | $0 |
 | Priorities | `GOLDEN.md`, rebuilt from `BACKLOG.md` by `emily backlog compress` | $0 |
-| Memory | files in git: `emily-memory/`, `var/`, and Apples as files (**file-only Apples not built yet**, WAKE-8) | $0 |
-| Voice | the fine-tuned GPT-2 in `gpt2-alpine-c`, run with `emily gpt2 start`. It has her vocabulary; it cannot plan. | $0 |
-| Thinking | a Claude chat that the founder starts by saying "go". There is no funded API key. | $0 extra |
+| Memory | files in git: `emily-memory/heartbeat/` (state, decisions, Apples as JSON files), `emily-memory/cycle-log.md` | $0 |
+| Hearing | any JSON file with a `summary` added to `signals/observations/` as `YYYY-MM-DDTHHMMSSZ-name.json` | $0 |
+| Voice | the fine-tuned GPT-2 in `gpt2-alpine-c`, run with `emily gpt2 start`, and in the browser at https://emilyspringerton.github.io/gpt2-alpine-c/. It cannot plan. | $0 |
+| Thinking | she asks one question at a time in `emily-memory/heartbeat/question.md`; a Claude chat that the founder starts by saying "go" writes `answer.md`. There is no funded API key. | $0 extra |
 
 ## Rules while there is no server
 

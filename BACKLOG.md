@@ -53056,11 +53056,13 @@ Founder: "ok start a doc to track progress I want to run this as RSI so im going
 - [ ] WAKE-2: sounds like herself: the full fine-tune beats plain GPT-2 on held-out docs, and is in `checkpoint-emily-ft/`.
 - [x] WAKE-3: knows her priorities: GOLDEN.md rebuilt from the real backlog by a fixed `emily backlog compress`; 1,547 repeated intake items moved to docs/archive (none lost). No Apple (no IDUNA sign-in). session: sess-20261225-1231-bcf1ed43
 - [x] WAKE-4: knows where she lives: `docs/WHERE_EMILY_LIVES.md` says there are no servers and what she has instead; live instructions no longer point at Google Cloud or Vultr. Apple pending. session: sess-20261225-1231-bcf1ed43
-- [ ] WAKE-5: has a body: `emily-agent` builds and its tests pass in GitHub Actions.
-- [ ] WAKE-6: has a heartbeat: one full cycle (`emily-agent --cron`) finishes on GitHub Actions with no server and no API key.
-- [ ] WAKE-7: thinks: her cycle writes a question, a founder-started chat answers it, and her next cycle uses the answer. No API funding (founder, 2026-12-25).
-- [ ] WAKE-8: remembers: a cycle outcome is saved as an Apple file in git, and the next cycle reads it. No IDUNA needed.
-- [ ] WAKE-9: hears: an observation saved as a file in `signals/observations/` shows up in the next cycle. No IDUNA needed.
+- [x] WAKE-5: has a body: `emily-agent` builds and its tests pass in GitHub Actions. DONE 2026-12-25: green in `.github/workflows/emily-agent.yml`. Apple pending. session: sess-20261225-1231-bcf1ed43
+- [x] WAKE-6: has a heartbeat: one full cycle (`emily-agent --cron`) finishes on GitHub Actions with no server and no API key. DONE 2026-12-25: `emily-agent/keyless.go`, run by `.github/workflows/emily-heartbeat.yml` (run 51794818433); before it, a cycle with no key ran but its ACT step failed. Apple pending. session: sess-20261225-1231-bcf1ed43
+- [x] WAKE-7: thinks: her cycle writes a question, a founder-started chat answers it, and her next cycle uses the answer. No API funding (founder, 2026-12-25). DONE 2026-12-25: she asked question 1, a chat answered it, her next cycle recorded the decision and moved on (run 51794925730). She records answers; she does not carry them out yet (WAKE-10). Apple pending. session: sess-20261225-1231-bcf1ed43
+- [x] WAKE-8: remembers: a cycle outcome is saved as an Apple file in git, and the next cycle reads it. No IDUNA needed. DONE 2026-12-25: Apples are files in `emily-memory/heartbeat/apples/`, and each cycle names the last one. Apple pending. session: sess-20261225-1231-bcf1ed43
+- [x] WAKE-9: hears: an observation saved as a file in `signals/observations/` shows up in the next cycle. No IDUNA needed. DONE 2026-12-25: `signals/observations/2026-12-25T134300Z-founder-pages-on.json` showed up in cycle 2. Apple pending. session: sess-20261225-1231-bcf1ed43
 - [ ] WAKE-10: acts: one small backlog item done end to end, approved by a person.
 - [ ] WAKE-11: stays up: 24 hours of scheduled cycles on GitHub Actions with no help.
 - [ ] WAKE-12: improves: a change she proposed moves a measured number and is kept for that reason.
+- [ ] WAKE-13: talks to anyone: Emily's chat page answers in her own voice on a real phone. Live since 2026-12-25 at https://emilyspringerton.github.io/gpt2-alpine-c/ with the old model; the chat-tuned model replaces it when it is trained.
+- [ ] WAKE-14: her models are on Hugging Face, uploaded by `gpt2-alpine-c/.github/workflows/huggingface.yml`, with an honest model card.
