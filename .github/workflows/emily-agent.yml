@@ -1,0 +1,43 @@
+# Builds Emily's agent and runs her tests on every change (BACKLOG WAKE-5).
+# Free: this repo is public and uses a standard GitHub runner.
+name: Emily agent
+
+on:
+  push:
+    branches: [main]
+    paths: ['emily-agent/**', '.github/workflows/emily-agent.yml']
+  pull_request:
+    paths: ['emily-agent/**', '.github/workflows/emily-agent.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Build and test
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: EMILY
+      # enrichworker.go imports gpt2-alpine-c/pkg/towerprint through a Go workspace.
+      - uses: actions/checkout@v4
+        with:
+          repository: emilyspringerton/gpt2-alpine-c
+          path: gpt2-alpine-c
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+          cache-dependency-path: EMILY/emily-agent/go.sum
+      - name: Workspace
+        run: go work init ./EMILY/emily-agent ./gpt2-alpine-c
+      - name: Build
+        run: go build -o emily-agent ./EMILY/emily-agent
+      - name: Vet
+        run: cd EMILY/emily-agent && go vet .
+      - name: Test
+        env:
+          EMILY_ROOT: ${{ github.workspace }}/EMILY
+        run: cd EMILY/emily-agent && go test ./...
