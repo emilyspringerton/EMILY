@@ -1,4 +1,5 @@
 ## 2026-12-25
+- RSI review 2: she has never woken on her own timer (all 5 heartbeat runs were started by a push), so WAKE-11 is next with a countable test; WAKE-19 (reports back on her chat page) added; answered her question 4. No keys or passwords found in her training text. (sess-20261225-1231-bcf1ed43)
 - RSI review: WAKE-2 (sounds like herself) and WAKE-14 (Hugging Face) done; WAKE-17 (pause deploys to machines that are gone) and WAKE-18 (her chat page looks things up) added; answered her question 3. (sess-20261225-1231-bcf1ed43)
 
 - feat(agent): Emily runs without a server or an API key. `emily-agent/keyless.go` + `.github/workflows/emily-heartbeat.yml`: every 3 hours, and whenever she gets an answer or a new observation, she hears what's new, uses the answer to her last question, asks the next one from GOLDEN.md, files an Apple as JSON and commits only if something changed. First two cycles ran today.
