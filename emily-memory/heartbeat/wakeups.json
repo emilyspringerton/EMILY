@@ -1,6 +1,15 @@
 {
  "wake_ups": [
   {
+   "at": "2026-12-25T16:44:09Z",
+   "by": "push",
+   "ok": true,
+   "did": "Used the answer to question 5 about WAKE-12. Asked question 6 about HUD-OTHERS",
+   "question": 6,
+   "asking": "HUD-OTHERS: the same HUD for QUEUE, STORY and the rest, if the founder likes it. session: claude-20261222-apocalypse-city",
+   "run": "https://github.com/emilyspringerton/EMILY/actions/runs/51816489270"
+  },
+  {
    "at": "2026-12-25T16:39:41Z",
    "by": "push",
    "ok": true,

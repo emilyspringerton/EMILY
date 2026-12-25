@@ -1,13 +1,14 @@
 {
-  "cycle": 5,
-  "question": 5,
+  "cycle": 6,
+  "question": 6,
   "last_heard": "2026-12-25T134300Z-founder-pages-on.json",
   "asked": [
     "WAKE-2",
     "WAKE-5",
     "WAKE-10",
     "WAKE-11",
-    "WAKE-12"
+    "WAKE-12",
+    "HUD-OTHERS"
   ],
-  "last_change_at": "2026-12-25T15:56:48.967475908Z"
+  "last_change_at": "2026-12-25T16:44:09.406109355Z"
 }
