@@ -1,15 +1,13 @@
-# Question 2
+# Question 3
 
-item: WAKE-5
-asked: 2026-12-25T13:49:42Z
+item: WAKE-10
+asked: 2026-12-25T13:50:46Z
 
-WAKE-5: has a body: `emily-agent` builds and its tests pass in GitHub Actions.
+WAKE-10: acts: one small backlog item done end to end, approved by a person.
 
 What is the smallest change that would move this item, and how will we know it worked?
 
-Last thing I did: Used the answer to question 1 about WAKE-2.
-
-I heard: Founder real-time: there are no servers any more, the credits ran out. GitHub Pages is on and the HF_TOKEN secret is set. Emily's chat page is live at https://emilyspringerton.github.io/gpt2-alpine-c/
+Last thing I did: Used the answer to question 2 about WAKE-5.
 
 ---
-To answer: write `answer.md` next to this file. First line `answers: 2`, then the answer. Push, and I wake up.
+To answer: write `answer.md` next to this file. First line `answers: 3`, then the answer. Push, and I wake up.

@@ -1,0 +1,9 @@
+{
+  "agent": "EMILY-PRIME",
+  "apple_type": "decision",
+  "body": "Before this: Used the answer to question 1 about WAKE-2. Heard 1 new observation(s). Asked question 2 about WAKE-5.\nAlready done, so nothing to change: the agent builds and all six test packages pass on GitHub (`.github/workflows/emily-agent.yml`). WAKE-5 to WAKE-9 are now ticked in the backlog. What is left for you is WAKE-2, WAKE-10, WAKE-11 and WAKE-12.",
+  "recorded_at": "2026-12-25T13:50:46Z",
+  "run_id": "heartbeat-3",
+  "source_repo": "EMILY",
+  "title": "Used the answer to question 2 about WAKE-5. Asked question 3 about WAKE-10"
+}
