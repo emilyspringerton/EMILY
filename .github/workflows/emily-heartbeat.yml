@@ -1,11 +1,14 @@
 # Emily wakes up, runs one cycle of her agent, saves what changed and sleeps (BACKLOG WAKE-6).
 # Free: public repo, standard runner. No server and no API key: emily-agent/keyless.go.
 # She may only write under emily-memory/. To stop her: Actions > Emily heartbeat > Disable workflow.
+# She wakes every 3 hours. The timer knocks twice an hour because GitHub can start timed runs late or
+# drop them; scripts/heartbeat_due.py lets her sleep through the knocks she doesn't need.
+# Every wake-up leaves a line in emily-memory/heartbeat/wakeups.json, and her chat page shows it.
 name: Emily heartbeat
 
 on:
   schedule:
-    - cron: '17 */3 * * *'
+    - cron: '17,47 * * * *'
   workflow_dispatch:
   push:                       # an answer or something new to hear wakes her right away
     branches: [main]
@@ -29,31 +32,44 @@ jobs:
         with:
           path: EMILY
           ref: main
+      - name: Is it time?
+        id: time
+        run: python3 EMILY/scripts/heartbeat_due.py EMILY/emily-memory/heartbeat/wakeups.json | tee -a "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.time.outputs.due == 'true'
         with:
           repository: emilyspringerton/gpt2-alpine-c
           path: gpt2-alpine-c
       - uses: actions/setup-go@v5
+        if: steps.time.outputs.due == 'true'
         with:
           go-version: '1.25'
           cache-dependency-path: EMILY/emily-agent/go.sum
       - name: Build
+        if: steps.time.outputs.due == 'true'
         run: go work init ./EMILY/emily-agent ./gpt2-alpine-c && go build -o emily-agent ./EMILY/emily-agent
       - name: One cycle
+        id: cycle
+        if: steps.time.outputs.due == 'true'
         env:
           EMILY_ROOT: ${{ github.workspace }}/EMILY
+          EMILY_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           set -o pipefail
           timeout 420 ./emily-agent --cron 2>&1 | tee cycle.log
           grep -o '\[keyless cycle.*' cycle.log >> "$GITHUB_STEP_SUMMARY"
-      - name: Save
+      - name: Save                 # also when the cycle failed: then only her wake-up line
+        if: ${{ !cancelled() && steps.time.outputs.due == 'true' && steps.cycle.outcome != 'skipped' }}
         working-directory: EMILY
+        env:
+          CYCLE: ${{ steps.cycle.outcome }}
         run: |
-          git add emily-memory
-          if git diff --cached --quiet; then echo "Nothing new, so nothing to save."; exit 0; fi
           git config user.name "Emily Springerton"
           git config user.email "emilyspringerton@gmail.com"
+          if [ "$CYCLE" = success ]; then git add emily-memory; else git add emily-memory/heartbeat/wakeups.json; fi
+          if git diff --cached --quiet; then echo "Nothing new, so nothing to save."; exit 0; fi
           MSG="$(sed -n 's/.*\[keyless cycle [0-9]*\] //p' ../cycle.log | head -1)"
-          git commit -q -m "heartbeat: ${MSG}" -m "session: heartbeat-${GITHUB_RUN_ID}"
+          git commit -q -m "heartbeat: ${MSG:-this cycle failed, see wakeups.json}" -m "session: heartbeat-${GITHUB_RUN_ID}"
+          [ "$CYCLE" = success ] || { git checkout -q -- . && git clean -qfd emily-memory; }   # drop a half-done cycle
           for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
           exit 1

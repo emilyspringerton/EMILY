@@ -10,7 +10,7 @@
 
 | Part of her | Where it is | Cost |
 |---|---|---|
-| Body: `emily-agent --cron`, one cycle per run | `.github/workflows/emily-heartbeat.yml`, every 3 hours and whenever she gets an answer or news. With no API key she runs `emily-agent/keyless.go`. | $0 |
+| Body: `emily-agent --cron`, one cycle per run | `.github/workflows/emily-heartbeat.yml`, every 3 hours and whenever she gets an answer or news. Each wake-up leaves a line in `emily-memory/heartbeat/wakeups.json`. With no API key she runs `emily-agent/keyless.go`. | $0 |
 | Priorities | `GOLDEN.md`, rebuilt from `BACKLOG.md` by `emily backlog compress` | $0 |
 | Memory | files in git: `emily-memory/heartbeat/` (state, decisions, Apples as JSON files), `emily-memory/cycle-log.md` | $0 |
 | Hearing | any JSON file with a `summary` added to `signals/observations/` as `YYYY-MM-DDTHHMMSSZ-name.json` | $0 |

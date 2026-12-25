@@ -2262,7 +2262,7 @@ func main() {
 	// With no API key, --cron runs the file-only cycle in keyless.go instead.
 	for _, arg := range os.Args[1:] {
 		if arg == "--cron" && os.Getenv("ANTHROPIC_API_KEY") == "" {
-			res, err := RunKeylessCycle(cfg.EmilyRoot, time.Now())
+			res, err := WakeUp(cfg.EmilyRoot, time.Now(), os.Getenv("GITHUB_EVENT_NAME"), os.Getenv("EMILY_RUN_URL"))
 			if err != nil {
 				log.Fatalf("keyless cycle %d: %v", res.Cycle, err)
 			}

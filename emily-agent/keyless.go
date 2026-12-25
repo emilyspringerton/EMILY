@@ -11,7 +11,8 @@
 // OBSERVE reads new files in signals/observations/ and her last Apple. DECIDE takes an
 // answer if there is one, else keeps waiting, else picks the top item of GOLDEN.md.
 // ACT records the decision or asks the next question. PLAN files an Apple and updates the
-// cycle log. A cycle where nothing changed writes nothing, so it makes no commit.
+// cycle log. A cycle where nothing changed writes nothing here; wakeups.go adds one line for
+// every wake-up, quiet or not.
 
 package main
 
