@@ -1,0 +1,45 @@
+# One cycle of Emily's agent, then sleep (BACKLOG WAKE-6). No server, no API key.
+# Read-only for now: she cannot change the repo until a cycle is known to be sane.
+name: Emily heartbeat
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/emily-heartbeat.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: emily-heartbeat
+
+jobs:
+  cycle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: EMILY
+      - uses: actions/checkout@v4
+        with:
+          repository: emilyspringerton/gpt2-alpine-c
+          path: gpt2-alpine-c
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25'
+          cache-dependency-path: EMILY/emily-agent/go.sum
+      - name: Build
+        run: go work init ./EMILY/emily-agent ./gpt2-alpine-c && go build -o emily-agent ./EMILY/emily-agent
+      - name: One cycle
+        env:
+          EMILY_ROOT: ${{ github.workspace }}/EMILY
+          EMILY_STATE_DIR: ${{ github.workspace }}/state
+        run: timeout 420 ./emily-agent --cron
+      - name: What she did
+        if: always()
+        run: |
+          ls -la state || true
+          tail -c 3000 state/cycles.jsonl 2>/dev/null || true
+          git -C EMILY status --short | head -20
