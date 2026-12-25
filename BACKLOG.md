@@ -52972,7 +52972,10 @@ Founder: "i want a hybrid of both games i want the shooter but lets bring in the
 - [ ] APOC-BALANCE: enough bot matches to compare the heroes; THE MORRIGAN, MICHAEL and GUNNR look strong, DOC WHEEL and BELETH weak. session: claude-20261222-apocalypse-city
 - [x] APOC-LOOKS (done in SECTION 668, SHANKPIT 8d396cb; No Apple (emily CLI not installed).): bodies for the heroes; they look like the ordinary player. session: claude-20261222-apocalypse-city
 - [ ] APOC-NET: the same as BIGOWAR-2, now with heroes: the server owns the match, bots in empty seats. session: claude-20261222-apocalypse-city
-- [ ] HUD-OTHERS: the same HUD for QUEUE, STORY and the rest, if the founder likes it. session: claude-20261222-apocalypse-city
+- [x] HUD-OTHERS: the same HUD for STORY and the rest of what players can reach. DONE, says the founder 2026-12-25: "right now its available in arcade and story which are the only 2 exposed modes for now we will work on queue when we get the servers back up". Not re-checked in the game by this chat. Apple pending. session: sess-20261225-1231-bcf1ed43
+- [ ] HUD-QUEUE: the same HUD for QUEUE, once there are servers again.
+
+On hold until the servers are back: HUD-QUEUE.
 
 ## SECTION 664 — Founder real-time 2026-12-22: BRAWLPIT starts minimized
 
