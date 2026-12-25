@@ -1,13 +1,13 @@
-# Question 7
+# Question 8
 
-item: BIGOWAR-DNA
-asked: 2026-12-25T17:43:30Z
+item: BIGOWAR-5
+asked: 2026-12-25T22:28:35Z
 
-BIGOWAR-DNA: in the simulator hunting one colour loses to taking anything; make the colour worth the walk. session: claude-20261222-bigo-war
+BIGOWAR-5: trained bots, the slow decisions first. session: claude-20261222-bigo-war
 
 What is the smallest change that would move this item, and how will we know it worked?
 
-Last thing I did: Used the answer to question 6 about HUD-OTHERS.
+Last thing I did: Used the answer to question 7 about BIGOWAR-DNA.
 
 ---
-To answer: write `answer.md` next to this file. First line `answers: 7`, then the answer. Push, and I wake up.
+To answer: write `answer.md` next to this file. First line `answers: 8`, then the answer. Push, and I wake up.
