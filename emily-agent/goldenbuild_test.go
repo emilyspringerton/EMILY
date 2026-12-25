@@ -201,6 +201,20 @@ func TestMaybeRebuild_TriggersWhenContentChanges(t *testing.T) {
 	}
 }
 
+func TestMaybeRebuild_KeepsContextWhenASourceIsMissing(t *testing.T) {
+	g, _ := buildTestCompiler(t, "changed content")
+	g.sources = append(g.sources, GoldenSource{Name: "ELSEWHERE", Path: t.TempDir() + "/not-here.md"})
+	if err := os.WriteFile(g.outPath, []byte("the full context"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := g.MaybeRebuild(context.Background()); err != nil {
+		t.Fatal(err)
+	}
+	if out, _ := os.ReadFile(g.outPath); string(out) != "the full context" {
+		t.Errorf("context overwritten with a partial build: %q", out)
+	}
+}
+
 func TestPureCompress_ExtractsHeadersAndLeadLines(t *testing.T) {
 	text := "# Title\nFirst line under title.\nIgnored second line.\n\n## Sub\nLead line under sub.\n"
 	out := pureCompress("DOC", text, 900)

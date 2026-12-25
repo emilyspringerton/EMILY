@@ -2259,7 +2259,16 @@ func main() {
 
 	// --cron: run one autonomous cycle and exit (designed for cron scheduling)
 	// --daemon: run autonomous cycles continuously at the configured interval
+	// With no API key, --cron runs the file-only cycle in keyless.go instead.
 	for _, arg := range os.Args[1:] {
+		if arg == "--cron" && os.Getenv("ANTHROPIC_API_KEY") == "" {
+			res, err := RunKeylessCycle(cfg.EmilyRoot, time.Now())
+			if err != nil {
+				log.Fatalf("keyless cycle %d: %v", res.Cycle, err)
+			}
+			log.Printf("[keyless cycle %d] %s", res.Cycle, res.Outcome)
+			return
+		}
 		if arg == "--cron" || arg == "--daemon" {
 			srv, err := NewServer(cfg)
 			if err != nil {

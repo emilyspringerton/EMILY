@@ -151,13 +151,15 @@ func (g *GoldenDocCompiler) MaybeRebuild(ctx context.Context) error {
 	for _, src := range g.sources {
 		raw, err := os.ReadFile(src.Path)
 		if err != nil {
-			continue
+			// Building now would drop this source from the context for good. A box
+			// with only some of the repos must leave the fuller file alone.
+			log.Printf("goldenbuild: %s is not on this machine, keeping the existing context", src.Name)
+			return nil
 		}
 		h := contentHash(raw, src.Budget)
 		entry, ok := cache.Entries[src.Path]
 		if !ok || entry.Hash != h {
-			anyChanged = true
-			break
+			anyChanged = true // keep looking: a later source may be missing
 		}
 	}
 	if !anyChanged {
