@@ -1,6 +1,15 @@
 {
  "wake_ups": [
   {
+   "at": "2026-12-31T21:04:24Z",
+   "by": "timer",
+   "ok": true,
+   "did": "still waiting for an answer to question 8",
+   "question": 8,
+   "asking": "BIGOWAR-5: trained bots, the slow decisions first. session: claude-20261222-bigo-war",
+   "run": "https://github.com/emilyspringerton/EMILY/actions/runs/53038016558"
+  },
+  {
    "at": "2026-12-31T14:39:13Z",
    "by": "timer",
    "ok": true,
